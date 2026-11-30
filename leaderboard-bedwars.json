@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-11-30T04:58:06.542348+00:00",
-  "lastUpdated": 1796014448351,
+  "updatedAt": "2026-11-30T16:33:05.594900+00:00",
+  "lastUpdated": 1796056138609,
   "cached": true,
   "players": [
     {
@@ -138,26 +138,15 @@
       "Rank": 12
     },
     {
-      "Account ID": "FACD62C2F5808FEF",
-      "Player Name": "nach12",
-      "Games Won": 4,
-      "Games Lost": 6,
-      "Kills": 70,
-      "Deaths": 13,
-      "Score": 578,
-      "Skin": 1,
-      "Rank": 13
-    },
-    {
       "Account ID": "3D7A5DDF0E8013F7",
       "Player Name": "EqaqeG",
       "Games Won": 37,
       "Games Lost": 53,
       "Kills": 1055,
-      "Deaths": 202,
-      "Score": 563,
+      "Deaths": 203,
+      "Score": 560,
       "Skin": 21,
-      "Rank": 14
+      "Rank": 13
     },
     {
       "Account ID": "B8632D8976F987AC",
@@ -168,16 +157,27 @@
       "Deaths": 19,
       "Score": 560,
       "Skin": 2,
+      "Rank": 14
+    },
+    {
+      "Account ID": "FACD62C2F5808FEF",
+      "Player Name": "nach12",
+      "Games Won": 4,
+      "Games Lost": 6,
+      "Kills": 70,
+      "Deaths": 14,
+      "Score": 540,
+      "Skin": 1,
       "Rank": 15
     },
     {
       "Account ID": "E89F172F48FA9468",
       "Player Name": "MTRAB",
       "Games Won": 43,
-      "Games Lost": 32,
+      "Games Lost": 33,
       "Kills": 827,
-      "Deaths": 184,
-      "Score": 506,
+      "Deaths": 185,
+      "Score": 503,
       "Skin": 86,
       "Rank": 16
     },

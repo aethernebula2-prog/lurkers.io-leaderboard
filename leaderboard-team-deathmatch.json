@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-11-30T04:58:06.729453+00:00",
-  "lastUpdated": 1796014543464,
+  "updatedAt": "2026-11-30T16:33:06.495978+00:00",
+  "lastUpdated": 1796056252458,
   "cached": true,
   "players": [
     {
@@ -30,11 +30,11 @@
     {
       "Account ID": "1BBBBCC2E57236C3",
       "Player Name": "Dolgoon",
-      "Games Won": 10,
-      "Games Lost": 8,
-      "Kills": 803,
-      "Deaths": 46,
-      "Score": 1801,
+      "Games Won": 11,
+      "Games Lost": 13,
+      "Kills": 919,
+      "Deaths": 58,
+      "Score": 1630,
       "Skin": 5,
       "Rank": 3
     },
@@ -64,10 +64,10 @@
       "Account ID": "1EEA4A65BD99F437",
       "Player Name": "denied",
       "Games Won": 11,
-      "Games Lost": 32,
-      "Kills": 1344,
-      "Deaths": 127,
-      "Score": 1083,
+      "Games Lost": 33,
+      "Kills": 1345,
+      "Deaths": 129,
+      "Score": 1067,
       "Skin": 0,
       "Rank": 6
     },
@@ -99,8 +99,8 @@
       "Games Won": 12,
       "Games Lost": 22,
       "Kills": 988,
-      "Deaths": 134,
-      "Score": 772,
+      "Deaths": 135,
+      "Score": 767,
       "Skin": 8,
       "Rank": 9
     },
@@ -160,17 +160,6 @@
       "Rank": 14
     },
     {
-      "Account ID": "ABC920483AE3583",
-      "Player Name": "Elmerizzz",
-      "Games Won": 4,
-      "Games Lost": 21,
-      "Kills": 442,
-      "Deaths": 98,
-      "Score": 467,
-      "Skin": 74,
-      "Rank": 15
-    },
-    {
       "Account ID": "3A97871453D7B062",
       "Player Name": "8OVEXSIM",
       "Games Won": 2,
@@ -179,7 +168,7 @@
       "Deaths": 29,
       "Score": 452,
       "Skin": 41,
-      "Rank": 16
+      "Rank": 15
     },
     {
       "Account ID": "20C8107FAE342449",
@@ -190,7 +179,7 @@
       "Deaths": 52,
       "Score": 448,
       "Skin": 86,
-      "Rank": 17
+      "Rank": 16
     },
     {
       "Account ID": "FACD62C2F5808FEF",
@@ -201,6 +190,17 @@
       "Deaths": 19,
       "Score": 441,
       "Skin": 1,
+      "Rank": 17
+    },
+    {
+      "Account ID": "ABC920483AE3583",
+      "Player Name": "Elmerizzz",
+      "Games Won": 5,
+      "Games Lost": 23,
+      "Kills": 467,
+      "Deaths": 113,
+      "Score": 431,
+      "Skin": 74,
       "Rank": 18
     }
   ]
