@@ -1,0 +1,126 @@
+{
+  "bedwars": {
+    "game": "Lurkers.io",
+    "gamemode": "Bedwars",
+    "updatedAt": "2026-12-01T07:24:46.879511+00:00",
+    "lastUpdated": 1796109884963,
+    "cached": false,
+    "players": [
+      {
+        "Account ID": "8FA53E7F81F3E8DA",
+        "Player Name": "BlueFrogyPRIMExD",
+        "Games Won": 7,
+        "Games Lost": 1,
+        "Kills": 70,
+        "Deaths": 26,
+        "Score": 356,
+        "Skin": 89,
+        "Rank": 1
+      },
+      {
+        "Account ID": "7688F4197BAD69F4",
+        "Player Name": "Kaloz110",
+        "Games Won": 5,
+        "Games Lost": 3,
+        "Kills": 35,
+        "Deaths": 22,
+        "Score": 221,
+        "Skin": 40,
+        "Rank": 2
+      },
+      {
+        "Account ID": "B789B916E95883F4",
+        "Player Name": "OHISASIBURI",
+        "Games Won": 4,
+        "Games Lost": 2,
+        "Kills": 16,
+        "Deaths": 12,
+        "Score": 199,
+        "Skin": 10,
+        "Rank": 3
+      },
+      {
+        "Account ID": "6D841CCB48E24F2A",
+        "Player Name": "WeiHan",
+        "Games Won": 4,
+        "Games Lost": 5,
+        "Kills": 43,
+        "Deaths": 41,
+        "Score": 149,
+        "Skin": 91,
+        "Rank": 4
+      },
+      {
+        "Account ID": "133148890C0B4CEF",
+        "Player Name": "Manjiro",
+        "Games Won": 4,
+        "Games Lost": 5,
+        "Kills": 31,
+        "Deaths": 33,
+        "Score": 138,
+        "Skin": 79,
+        "Rank": 5
+      },
+      {
+        "Account ID": "D1833878C54DC6A0",
+        "Player Name": "MOPLE",
+        "Games Won": 3,
+        "Games Lost": 3,
+        "Kills": 11,
+        "Deaths": 13,
+        "Score": 134,
+        "Skin": 90,
+        "Rank": 6
+      },
+      {
+        "Account ID": "41CAB31A2E951180",
+        "Player Name": "buscoa",
+        "Games Won": 4,
+        "Games Lost": 4,
+        "Kills": 10,
+        "Deaths": 38,
+        "Score": 76,
+        "Skin": 79,
+        "Rank": 7
+      },
+      {
+        "Account ID": "74D40E88B22F78A",
+        "Player Name": "AvimI08",
+        "Games Won": 11,
+        "Games Lost": 16,
+        "Kills": 0,
+        "Deaths": 21,
+        "Score": 40,
+        "Skin": 35,
+        "Rank": 8
+      },
+      {
+        "Account ID": "BCAC513A8EB67637",
+        "Player Name": "WouahhMarax",
+        "Games Won": 9,
+        "Games Lost": 14,
+        "Kills": 0,
+        "Deaths": 14,
+        "Score": 39,
+        "Skin": 2,
+        "Rank": 9
+      }
+    ]
+  },
+  "ctf": {
+    "game": "Lurkers.io",
+    "gamemode": "Capture The Flag",
+    "updatedAt": "2026-12-01T07:24:47.081753+00:00",
+    "lastUpdated": 1796109886152,
+    "cached": false,
+    "players": []
+  },
+  "team-deathmatch": {
+    "game": "Lurkers.io",
+    "gamemode": "Team Deathmatch",
+    "updatedAt": "2026-12-01T07:24:47.385895+00:00",
+    "lastUpdated": 1796109886327,
+    "cached": false,
+    "players": []
+  }
+}
