@@ -1,8 +1,130 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-01T07:24:47.385895+00:00",
-  "lastUpdated": 1796109886327,
+  "updatedAt": "2026-12-02T05:10:10.747928+00:00",
+  "lastUpdated": 1796188210717,
   "cached": false,
-  "players": []
+  "players": [
+    {
+      "Account ID": "1EEA4A65BD99F437",
+      "Player Name": "denied",
+      "Games Won": 3,
+      "Games Lost": 4,
+      "Kills": 212,
+      "Deaths": 15,
+      "Score": 1456,
+      "Skin": 2,
+      "Rank": 1
+    },
+    {
+      "Account ID": "3D52CCD78FE4738E",
+      "Player Name": "PassatB8",
+      "Games Won": 3,
+      "Games Lost": 5,
+      "Kills": 238,
+      "Deaths": 33,
+      "Score": 758,
+      "Skin": 17,
+      "Rank": 2
+    },
+    {
+      "Account ID": "579A17105156C3D6",
+      "Player Name": "XplayerxX123",
+      "Games Won": 4,
+      "Games Lost": 5,
+      "Kills": 235,
+      "Deaths": 34,
+      "Score": 735,
+      "Skin": 17,
+      "Rank": 3
+    },
+    {
+      "Account ID": "611B347666280F1A",
+      "Player Name": "D33DSLAY3R",
+      "Games Won": 6,
+      "Games Lost": 4,
+      "Kills": 203,
+      "Deaths": 55,
+      "Score": 429,
+      "Skin": 2,
+      "Rank": 4
+    },
+    {
+      "Account ID": "B878724F01F26E5C",
+      "Player Name": "RebelX",
+      "Games Won": 2,
+      "Games Lost": 6,
+      "Kills": 72,
+      "Deaths": 37,
+      "Score": 219,
+      "Skin": 5,
+      "Rank": 5
+    },
+    {
+      "Account ID": "ABC920483AE3583",
+      "Player Name": "Elmerizzz",
+      "Games Won": 0,
+      "Games Lost": 6,
+      "Kills": 17,
+      "Deaths": 16,
+      "Score": 106,
+      "Skin": 72,
+      "Rank": 6
+    },
+    {
+      "Account ID": "3C826BE9D6E0D68D",
+      "Player Name": "WengPeng",
+      "Games Won": 1,
+      "Games Lost": 6,
+      "Kills": 36,
+      "Deaths": 48,
+      "Score": 89,
+      "Skin": 2,
+      "Rank": 7
+    },
+    {
+      "Account ID": "85B03F82274BF45D",
+      "Player Name": "Dndm06",
+      "Games Won": 5,
+      "Games Lost": 4,
+      "Kills": 5,
+      "Deaths": 17,
+      "Score": 84,
+      "Skin": 75,
+      "Rank": 8
+    },
+    {
+      "Account ID": "7D14300D322ABFFF",
+      "Player Name": "jarrinclos",
+      "Games Won": 2,
+      "Games Lost": 5,
+      "Kills": 18,
+      "Deaths": 36,
+      "Score": 78,
+      "Skin": 1,
+      "Rank": 9
+    },
+    {
+      "Account ID": "F4EE58DC80678777",
+      "Player Name": "AethericNebula",
+      "Games Won": 4,
+      "Games Lost": 4,
+      "Kills": 0,
+      "Deaths": 5,
+      "Score": 50,
+      "Skin": 75,
+      "Rank": 10
+    },
+    {
+      "Account ID": "41EE8A17BDAD77B3",
+      "Player Name": "ozzieborninozz",
+      "Games Won": 2,
+      "Games Lost": 6,
+      "Kills": 1,
+      "Deaths": 6,
+      "Score": 41,
+      "Skin": 1,
+      "Rank": 11
+    }
+  ]
 }
