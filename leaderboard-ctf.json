@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-02T05:10:10.230924+00:00",
-  "lastUpdated": 1796188208113,
-  "cached": false,
+  "updatedAt": "2026-12-03T05:51:37.357301+00:00",
+  "lastUpdated": 1796276924521,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -22,32 +22,76 @@
       "Games Won": 2,
       "Games Lost": 4,
       "Kills": 31,
-      "Deaths": 1,
-      "Score": 3133,
+      "Deaths": 2,
+      "Score": 1583,
       "Skin": 0,
       "Rank": 2
+    },
+    {
+      "Account ID": "8977395B2E0A26F4",
+      "Player Name": "MODxXCOLOMABIANOXxPRIMExD",
+      "Games Won": 4,
+      "Games Lost": 2,
+      "Kills": 48,
+      "Deaths": 13,
+      "Score": 435,
+      "Skin": 86,
+      "Rank": 3
+    },
+    {
+      "Account ID": "1B1AC92E26EF59A9",
+      "Player Name": "HollowEyes",
+      "Games Won": 4,
+      "Games Lost": 5,
+      "Kills": 126,
+      "Deaths": 57,
+      "Score": 265,
+      "Skin": 87,
+      "Rank": 4
     },
     {
       "Account ID": "C220BAD05A2F80B6",
       "Player Name": "Sni1perX",
       "Games Won": 6,
-      "Games Lost": 11,
+      "Games Lost": 12,
       "Kills": 136,
-      "Deaths": 79,
-      "Score": 207,
-      "Skin": 88,
-      "Rank": 3
+      "Deaths": 80,
+      "Score": 203,
+      "Skin": 87,
+      "Rank": 5
+    },
+    {
+      "Account ID": "97AB95AF3B633894",
+      "Player Name": "brucst",
+      "Games Won": 4,
+      "Games Lost": 3,
+      "Kills": 31,
+      "Deaths": 37,
+      "Score": 140,
+      "Skin": 0,
+      "Rank": 6
     },
     {
       "Account ID": "4348187702E40D84",
       "Player Name": "000xpinkcatx000",
       "Games Won": 3,
-      "Games Lost": 4,
-      "Kills": 20,
-      "Deaths": 17,
-      "Score": 160,
+      "Games Lost": 5,
+      "Kills": 49,
+      "Deaths": 49,
+      "Score": 137,
       "Skin": 86,
-      "Rank": 4
+      "Rank": 7
+    },
+    {
+      "Account ID": "B789B916E95883F4",
+      "Player Name": "OHISASIBURI",
+      "Games Won": 3,
+      "Games Lost": 5,
+      "Kills": 71,
+      "Deaths": 127,
+      "Score": 93,
+      "Skin": 10,
+      "Rank": 8
     },
     {
       "Account ID": "7688F4197BAD69F4",
@@ -58,18 +102,18 @@
       "Deaths": 9,
       "Score": 60,
       "Skin": 90,
-      "Rank": 5
+      "Rank": 9
     },
     {
       "Account ID": "5653C215CB88A16F",
       "Player Name": "5653C215CB88A16F",
       "Games Won": 4,
-      "Games Lost": 4,
-      "Kills": 2,
-      "Deaths": 20,
-      "Score": 60,
+      "Games Lost": 5,
+      "Kills": 3,
+      "Deaths": 24,
+      "Score": 56,
       "Skin": 0,
-      "Rank": 6
+      "Rank": 10
     }
   ]
 }
