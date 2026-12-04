@@ -1,18 +1,18 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-04T15:29:29.878035+00:00",
-  "lastUpdated": 1796398169263,
-  "cached": false,
+  "updatedAt": "2026-12-04T22:51:41.320852+00:00",
+  "lastUpdated": 1796424635516,
+  "cached": true,
   "players": [
     {
       "Account ID": "793E057A197FF603",
       "Player Name": "SeatrX100X",
       "Games Won": 8,
       "Games Lost": 16,
-      "Kills": 153,
-      "Deaths": 13,
-      "Score": 1210,
+      "Kills": 160,
+      "Deaths": 14,
+      "Score": 1176,
       "Skin": 0,
       "Rank": 1
     },
@@ -28,6 +28,17 @@
       "Rank": 2
     },
     {
+      "Account ID": "8EF430F7DFE9233F",
+      "Player Name": "lamuerte23118m",
+      "Games Won": 2,
+      "Games Lost": 4,
+      "Kills": 43,
+      "Deaths": 6,
+      "Score": 750,
+      "Skin": 0,
+      "Rank": 3
+    },
+    {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
       "Games Won": 12,
@@ -36,7 +47,7 @@
       "Deaths": 41,
       "Score": 733,
       "Skin": 32,
-      "Rank": 3
+      "Rank": 4
     },
     {
       "Account ID": "65B41DADC9A88720",
@@ -47,7 +58,7 @@
       "Deaths": 22,
       "Score": 716,
       "Skin": 4,
-      "Rank": 4
+      "Rank": 5
     },
     {
       "Account ID": "20A2AAEAC7C7634A",
@@ -58,7 +69,18 @@
       "Deaths": 5,
       "Score": 531,
       "Skin": 2,
-      "Rank": 5
+      "Rank": 6
+    },
+    {
+      "Account ID": "AF846BBF6717F539",
+      "Player Name": "123XPLAYERX123",
+      "Games Won": 8,
+      "Games Lost": 5,
+      "Kills": 85,
+      "Deaths": 25,
+      "Score": 401,
+      "Skin": 86,
+      "Rank": 7
     },
     {
       "Account ID": "427398D2482C568D",
@@ -69,7 +91,7 @@
       "Deaths": 17,
       "Score": 348,
       "Skin": 80,
-      "Rank": 6
+      "Rank": 8
     },
     {
       "Account ID": "8FA53E7F81F3E8DA",
@@ -80,7 +102,7 @@
       "Deaths": 160,
       "Score": 345,
       "Skin": 89,
-      "Rank": 7
+      "Rank": 9
     },
     {
       "Account ID": "10F525F29942FC2",
@@ -91,29 +113,40 @@
       "Deaths": 51,
       "Score": 327,
       "Skin": 44,
-      "Rank": 8
+      "Rank": 10
     },
     {
       "Account ID": "61F03D1B678CB3AF",
       "Player Name": "Player1745e",
-      "Games Won": 5,
-      "Games Lost": 4,
-      "Kills": 86,
-      "Deaths": 32,
-      "Score": 324,
+      "Games Won": 9,
+      "Games Lost": 6,
+      "Kills": 116,
+      "Deaths": 44,
+      "Score": 323,
       "Skin": 1,
-      "Rank": 9
+      "Rank": 11
     },
     {
       "Account ID": "84C487FDAEA74A2B",
       "Player Name": "Szymonthepierwszy",
-      "Games Won": 3,
+      "Games Won": 4,
       "Games Lost": 3,
       "Kills": 16,
-      "Deaths": 6,
-      "Score": 316,
+      "Deaths": 7,
+      "Score": 285,
       "Skin": 0,
-      "Rank": 10
+      "Rank": 12
+    },
+    {
+      "Account ID": "7688F4197BAD69F4",
+      "Player Name": "Kaloz110",
+      "Games Won": 8,
+      "Games Lost": 3,
+      "Kills": 71,
+      "Deaths": 36,
+      "Score": 269,
+      "Skin": 90,
+      "Rank": 13
     },
     {
       "Account ID": "5227417628D63A4E",
@@ -124,7 +157,7 @@
       "Deaths": 82,
       "Score": 266,
       "Skin": 27,
-      "Rank": 11
+      "Rank": 14
     },
     {
       "Account ID": "6933FFBE19AC9800",
@@ -135,29 +168,7 @@
       "Deaths": 16,
       "Score": 262,
       "Skin": 79,
-      "Rank": 12
-    },
-    {
-      "Account ID": "1BBBBCC2E57236C3",
-      "Player Name": "Dolgoon",
-      "Games Won": 1,
-      "Games Lost": 8,
-      "Kills": 31,
-      "Deaths": 13,
-      "Score": 249,
-      "Skin": 5,
-      "Rank": 13
-    },
-    {
-      "Account ID": "7688F4197BAD69F4",
-      "Player Name": "Kaloz110",
-      "Games Won": 7,
-      "Games Lost": 3,
-      "Kills": 59,
-      "Deaths": 35,
-      "Score": 238,
-      "Skin": 90,
-      "Rank": 14
+      "Rank": 15
     },
     {
       "Account ID": "ABC920483AE3583",
@@ -168,7 +179,18 @@
       "Deaths": 31,
       "Score": 236,
       "Skin": 72,
-      "Rank": 15
+      "Rank": 16
+    },
+    {
+      "Account ID": "1BBBBCC2E57236C3",
+      "Player Name": "Dolgoon",
+      "Games Won": 1,
+      "Games Lost": 8,
+      "Kills": 31,
+      "Deaths": 14,
+      "Score": 232,
+      "Skin": 5,
+      "Rank": 17
     },
     {
       "Account ID": "D50E7835A6E45867",
@@ -176,31 +198,9 @@
       "Games Won": 3,
       "Games Lost": 10,
       "Kills": 74,
-      "Deaths": 35,
-      "Score": 234,
+      "Deaths": 36,
+      "Score": 228,
       "Skin": 8,
-      "Rank": 16
-    },
-    {
-      "Account ID": "CAEBB7CA3EC5BAF3",
-      "Player Name": "DinoFunnyXD",
-      "Games Won": 7,
-      "Games Lost": 10,
-      "Kills": 95,
-      "Deaths": 50,
-      "Score": 231,
-      "Skin": 86,
-      "Rank": 17
-    },
-    {
-      "Account ID": "6B09F468609AA675",
-      "Player Name": "Rob322013",
-      "Games Won": 15,
-      "Games Lost": 15,
-      "Kills": 121,
-      "Deaths": 76,
-      "Score": 209,
-      "Skin": 93,
       "Rank": 18
     }
   ]

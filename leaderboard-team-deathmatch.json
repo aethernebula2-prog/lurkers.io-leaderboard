@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-04T15:29:30.141156+00:00",
-  "lastUpdated": 1796397696567,
+  "updatedAt": "2026-12-04T22:51:41.726096+00:00",
+  "lastUpdated": 1796424641044,
   "cached": true,
   "players": [
     {
@@ -11,8 +11,8 @@
       "Games Won": 6,
       "Games Lost": 9,
       "Kills": 544,
-      "Deaths": 31,
-      "Score": 1794,
+      "Deaths": 32,
+      "Score": 1740,
       "Skin": 5,
       "Rank": 1
     },
@@ -31,10 +31,10 @@
       "Account ID": "EC1D49B321638908",
       "Player Name": "Keepon",
       "Games Won": 2,
-      "Games Lost": 4,
+      "Games Lost": 5,
       "Kills": 160,
       "Deaths": 16,
-      "Score": 1033,
+      "Score": 1028,
       "Skin": 1,
       "Rank": 3
     },
@@ -42,10 +42,10 @@
       "Account ID": "3D52CCD78FE4738E",
       "Player Name": "PassatB8",
       "Games Won": 8,
-      "Games Lost": 15,
-      "Kills": 759,
-      "Deaths": 110,
-      "Score": 724,
+      "Games Lost": 19,
+      "Kills": 844,
+      "Deaths": 122,
+      "Score": 721,
       "Skin": 17,
       "Rank": 4
     },
@@ -72,17 +72,6 @@
       "Rank": 6
     },
     {
-      "Account ID": "D862BB3C6ECB0C51",
-      "Player Name": "RODRIGUITO",
-      "Games Won": 3,
-      "Games Lost": 11,
-      "Kills": 272,
-      "Deaths": 49,
-      "Score": 576,
-      "Skin": 75,
-      "Rank": 7
-    },
-    {
       "Account ID": "5227417628D63A4E",
       "Player Name": "GilwillbirdTThaha",
       "Games Won": 5,
@@ -91,6 +80,17 @@
       "Deaths": 36,
       "Score": 550,
       "Skin": 27,
+      "Rank": 7
+    },
+    {
+      "Account ID": "D862BB3C6ECB0C51",
+      "Player Name": "RODRIGUITO",
+      "Games Won": 3,
+      "Games Lost": 14,
+      "Kills": 314,
+      "Deaths": 64,
+      "Score": 508,
+      "Skin": 75,
       "Rank": 8
     },
     {
@@ -105,37 +105,48 @@
       "Rank": 9
     },
     {
+      "Account ID": "A43CEB9D8A46BE9",
+      "Player Name": "TresLP",
+      "Games Won": 2,
+      "Games Lost": 4,
+      "Kills": 156,
+      "Deaths": 40,
+      "Score": 423,
+      "Skin": 82,
+      "Rank": 10
+    },
+    {
       "Account ID": "611B347666280F1A",
       "Player Name": "D33DSLAY3R",
       "Games Won": 7,
       "Games Lost": 6,
       "Kills": 210,
-      "Deaths": 60,
-      "Score": 403,
+      "Deaths": 61,
+      "Score": 398,
       "Skin": 2,
-      "Rank": 10
+      "Rank": 11
     },
     {
       "Account ID": "6896AF24B8EE135C",
       "Player Name": "15pens",
       "Games Won": 1,
-      "Games Lost": 7,
+      "Games Lost": 8,
       "Kills": 64,
       "Deaths": 18,
-      "Score": 368,
+      "Score": 366,
       "Skin": 71,
-      "Rank": 11
+      "Rank": 12
     },
     {
       "Account ID": "8D9EFE00DC47E9E1",
       "Player Name": "0Finter",
       "Games Won": 3,
-      "Games Lost": 3,
-      "Kills": 215,
-      "Deaths": 74,
-      "Score": 340,
+      "Games Lost": 5,
+      "Kills": 278,
+      "Deaths": 93,
+      "Score": 336,
       "Skin": 56,
-      "Rank": 12
+      "Rank": 13
     },
     {
       "Account ID": "E48D718E01D57F27",
@@ -146,7 +157,7 @@
       "Deaths": 57,
       "Score": 309,
       "Skin": 90,
-      "Rank": 13
+      "Rank": 14
     },
     {
       "Account ID": "FDB95729DB59E01D",
@@ -157,17 +168,6 @@
       "Deaths": 38,
       "Score": 297,
       "Skin": 0,
-      "Rank": 14
-    },
-    {
-      "Account ID": "B878724F01F26E5C",
-      "Player Name": "RebelX",
-      "Games Won": 9,
-      "Games Lost": 17,
-      "Kills": 201,
-      "Deaths": 85,
-      "Score": 271,
-      "Skin": 5,
       "Rank": 15
     },
     {
@@ -182,25 +182,25 @@
       "Rank": 16
     },
     {
+      "Account ID": "B878724F01F26E5C",
+      "Player Name": "RebelX",
+      "Games Won": 9,
+      "Games Lost": 17,
+      "Kills": 204,
+      "Deaths": 88,
+      "Score": 266,
+      "Skin": 5,
+      "Rank": 17
+    },
+    {
       "Account ID": "DFFA1297586EE434",
       "Player Name": "Xx1KEYLOR1xX",
       "Games Won": 1,
       "Games Lost": 5,
-      "Kills": 140,
-      "Deaths": 62,
-      "Score": 242,
+      "Kills": 151,
+      "Deaths": 65,
+      "Score": 248,
       "Skin": 86,
-      "Rank": 17
-    },
-    {
-      "Account ID": "42A4EE7168959FF7",
-      "Player Name": "Kingofburgers",
-      "Games Won": 5,
-      "Games Lost": 6,
-      "Kills": 90,
-      "Deaths": 50,
-      "Score": 225,
-      "Skin": 32,
       "Rank": 18
     }
   ]

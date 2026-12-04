@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-04T15:29:30.006932+00:00",
-  "lastUpdated": 1796397743702,
+  "updatedAt": "2026-12-04T22:51:41.499212+00:00",
+  "lastUpdated": 1796424643043,
   "cached": true,
   "players": [
     {
@@ -30,22 +30,22 @@
     {
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
-      "Games Won": 5,
-      "Games Lost": 7,
-      "Kills": 101,
-      "Deaths": 22,
-      "Score": 500,
+      "Games Won": 6,
+      "Games Lost": 8,
+      "Kills": 125,
+      "Deaths": 29,
+      "Score": 473,
       "Skin": 75,
       "Rank": 3
     },
     {
       "Account ID": "8977395B2E0A26F4",
       "Player Name": "MODxXCOLOMABIANOXxPRIMExD",
-      "Games Won": 4,
+      "Games Won": 6,
       "Games Lost": 2,
-      "Kills": 48,
-      "Deaths": 15,
-      "Score": 386,
+      "Kills": 59,
+      "Deaths": 20,
+      "Score": 370,
       "Skin": 86,
       "Rank": 4
     },
@@ -61,17 +61,6 @@
       "Rank": 5
     },
     {
-      "Account ID": "1B1AC92E26EF59A9",
-      "Player Name": "MrCoffin",
-      "Games Won": 6,
-      "Games Lost": 12,
-      "Kills": 172,
-      "Deaths": 98,
-      "Score": 208,
-      "Skin": 87,
-      "Rank": 6
-    },
-    {
       "Account ID": "C220BAD05A2F80B6",
       "Player Name": "Sni1perX",
       "Games Won": 6,
@@ -79,6 +68,17 @@
       "Kills": 136,
       "Deaths": 80,
       "Score": 203,
+      "Skin": 87,
+      "Rank": 6
+    },
+    {
+      "Account ID": "1B1AC92E26EF59A9",
+      "Player Name": "MrCoffin",
+      "Games Won": 6,
+      "Games Lost": 16,
+      "Kills": 176,
+      "Deaths": 101,
+      "Score": 201,
       "Skin": 87,
       "Rank": 7
     },
@@ -150,13 +150,13 @@
     },
     {
       "Account ID": "606C2DB4142F6422",
-      "Player Name": "Crazyoldpumpkinman",
+      "Player Name": "crazyoldpumpkinman",
       "Games Won": 3,
       "Games Lost": 4,
       "Kills": 1,
       "Deaths": 41,
       "Score": 45,
-      "Skin": 2,
+      "Skin": 1,
       "Rank": 14
     }
   ]
