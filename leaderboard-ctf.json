@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-04T06:32:31.795044+00:00",
-  "lastUpdated": 1796365951310,
-  "cached": false,
+  "updatedAt": "2026-12-04T15:29:30.006932+00:00",
+  "lastUpdated": 1796397743702,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -62,12 +62,12 @@
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
-      "Player Name": "HollowEyes",
+      "Player Name": "MrCoffin",
       "Games Won": 6,
       "Games Lost": 12,
       "Kills": 172,
-      "Deaths": 97,
-      "Score": 210,
+      "Deaths": 98,
+      "Score": 208,
       "Skin": 87,
       "Rank": 6
     },
@@ -119,10 +119,10 @@
       "Account ID": "B789B916E95883F4",
       "Player Name": "OHISASIBURI",
       "Games Won": 15,
-      "Games Lost": 10,
+      "Games Lost": 11,
       "Kills": 137,
-      "Deaths": 237,
-      "Score": 117,
+      "Deaths": 238,
+      "Score": 115,
       "Skin": 10,
       "Rank": 11
     },
