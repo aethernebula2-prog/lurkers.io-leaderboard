@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-05T12:51:57.977718+00:00",
-  "lastUpdated": 1796474975967,
+  "updatedAt": "2026-12-05T21:00:12.768043+00:00",
+  "lastUpdated": 1796504040665,
   "cached": true,
   "players": [
     {
@@ -28,25 +28,25 @@
       "Rank": 2
     },
     {
-      "Account ID": "8EF430F7DFE9233F",
-      "Player Name": "lamuerte23118m",
-      "Games Won": 2,
-      "Games Lost": 4,
-      "Kills": 56,
-      "Deaths": 7,
-      "Score": 833,
-      "Skin": 0,
+      "Account ID": "3AEB08EEAFF1B9DC",
+      "Player Name": "Tiameron",
+      "Games Won": 17,
+      "Games Lost": 15,
+      "Kills": 440,
+      "Deaths": 61,
+      "Score": 774,
+      "Skin": 32,
       "Rank": 3
     },
     {
-      "Account ID": "3AEB08EEAFF1B9DC",
-      "Player Name": "Tiameron",
-      "Games Won": 12,
-      "Games Lost": 8,
-      "Kills": 276,
-      "Deaths": 41,
-      "Score": 733,
-      "Skin": 32,
+      "Account ID": "8EF430F7DFE9233F",
+      "Player Name": "lamuerte23118m",
+      "Games Won": 2,
+      "Games Lost": 5,
+      "Kills": 57,
+      "Deaths": 8,
+      "Score": 741,
+      "Skin": 0,
       "Rank": 4
     },
     {
@@ -61,6 +61,17 @@
       "Rank": 5
     },
     {
+      "Account ID": "96CA6AEAB4D59DB",
+      "Player Name": "8ovexs",
+      "Games Won": 5,
+      "Games Lost": 1,
+      "Kills": 58,
+      "Deaths": 12,
+      "Score": 566,
+      "Skin": 49,
+      "Rank": 6
+    },
+    {
       "Account ID": "20A2AAEAC7C7634A",
       "Player Name": "FDGSH",
       "Games Won": 5,
@@ -69,18 +80,18 @@
       "Deaths": 5,
       "Score": 531,
       "Skin": 2,
-      "Rank": 6
+      "Rank": 7
     },
     {
-      "Account ID": "AF846BBF6717F539",
-      "Player Name": "123XPLAYERX123",
-      "Games Won": 8,
+      "Account ID": "40F4116AE25796FD",
+      "Player Name": "duckyw",
+      "Games Won": 2,
       "Games Lost": 5,
-      "Kills": 85,
-      "Deaths": 25,
-      "Score": 401,
-      "Skin": 86,
-      "Rank": 7
+      "Kills": 65,
+      "Deaths": 18,
+      "Score": 389,
+      "Skin": 0,
+      "Rank": 8
     },
     {
       "Account ID": "427398D2482C568D",
@@ -91,18 +102,18 @@
       "Deaths": 17,
       "Score": 348,
       "Skin": 80,
-      "Rank": 8
+      "Rank": 9
     },
     {
       "Account ID": "8FA53E7F81F3E8DA",
       "Player Name": "BlueFrogyPRIMExD",
-      "Games Won": 23,
-      "Games Lost": 19,
-      "Kills": 511,
-      "Deaths": 176,
-      "Score": 345,
+      "Games Won": 32,
+      "Games Lost": 24,
+      "Kills": 664,
+      "Deaths": 234,
+      "Score": 340,
       "Skin": 89,
-      "Rank": 9
+      "Rank": 10
     },
     {
       "Account ID": "B7EE2DDAE32E1BB1",
@@ -113,7 +124,18 @@
       "Deaths": 21,
       "Score": 339,
       "Skin": 78,
-      "Rank": 10
+      "Rank": 11
+    },
+    {
+      "Account ID": "AF846BBF6717F539",
+      "Player Name": "123XPLAYERX123",
+      "Games Won": 10,
+      "Games Lost": 8,
+      "Kills": 98,
+      "Deaths": 35,
+      "Score": 335,
+      "Skin": 86,
+      "Rank": 12
     },
     {
       "Account ID": "10F525F29942FC2",
@@ -124,18 +146,18 @@
       "Deaths": 51,
       "Score": 327,
       "Skin": 44,
-      "Rank": 11
+      "Rank": 13
     },
     {
       "Account ID": "61F03D1B678CB3AF",
       "Player Name": "Player1745e",
-      "Games Won": 9,
-      "Games Lost": 6,
-      "Kills": 116,
-      "Deaths": 44,
-      "Score": 323,
+      "Games Won": 10,
+      "Games Lost": 7,
+      "Kills": 119,
+      "Deaths": 48,
+      "Score": 306,
       "Skin": 1,
-      "Rank": 12
+      "Rank": 14
     },
     {
       "Account ID": "84C487FDAEA74A2B",
@@ -146,61 +168,39 @@
       "Deaths": 7,
       "Score": 285,
       "Skin": 0,
-      "Rank": 13
+      "Rank": 15
     },
     {
       "Account ID": "7688F4197BAD69F4",
       "Player Name": "Kaloz110",
       "Games Won": 8,
-      "Games Lost": 3,
+      "Games Lost": 4,
       "Kills": 71,
-      "Deaths": 36,
-      "Score": 269,
+      "Deaths": 37,
+      "Score": 258,
       "Skin": 90,
-      "Rank": 14
-    },
-    {
-      "Account ID": "6933FFBE19AC9800",
-      "Player Name": "sirjimothy",
-      "Games Won": 4,
-      "Games Lost": 8,
-      "Kills": 59,
-      "Deaths": 26,
-      "Score": 260,
-      "Skin": 79,
-      "Rank": 15
-    },
-    {
-      "Account ID": "EC1D49B321638908",
-      "Player Name": "Keepon",
-      "Games Won": 4,
-      "Games Lost": 7,
-      "Kills": 49,
-      "Deaths": 23,
-      "Score": 249,
-      "Skin": 1,
       "Rank": 16
     },
     {
-      "Account ID": "5227417628D63A4E",
-      "Player Name": "GilwillbirdTThaha",
-      "Games Won": 12,
-      "Games Lost": 12,
-      "Kills": 199,
-      "Deaths": 109,
-      "Score": 232,
-      "Skin": 27,
+      "Account ID": "EC1D49B321638908",
+      "Player Name": "9876899999997",
+      "Games Won": 4,
+      "Games Lost": 8,
+      "Kills": 49,
+      "Deaths": 23,
+      "Score": 246,
+      "Skin": 1,
       "Rank": 17
     },
     {
-      "Account ID": "1BBBBCC2E57236C3",
-      "Player Name": "Dolgoon",
-      "Games Won": 1,
-      "Games Lost": 8,
-      "Kills": 31,
-      "Deaths": 14,
-      "Score": 232,
-      "Skin": 5,
+      "Account ID": "2A5986D58DF2141A",
+      "Player Name": "hardwa",
+      "Games Won": 11,
+      "Games Lost": 3,
+      "Kills": 142,
+      "Deaths": 90,
+      "Score": 236,
+      "Skin": 2,
       "Rank": 18
     }
   ]

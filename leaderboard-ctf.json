@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-05T12:51:58.780618+00:00",
-  "lastUpdated": 1796475118188,
-  "cached": false,
+  "updatedAt": "2026-12-05T21:00:12.886882+00:00",
+  "lastUpdated": 1796504046011,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -41,22 +41,22 @@
     {
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
-      "Games Won": 6,
+      "Games Won": 7,
       "Games Lost": 8,
-      "Kills": 125,
-      "Deaths": 30,
-      "Score": 459,
+      "Kills": 158,
+      "Deaths": 40,
+      "Score": 441,
       "Skin": 75,
       "Rank": 4
     },
     {
       "Account ID": "8977395B2E0A26F4",
       "Player Name": "MODxXCOLOMABIANOXxPRIMExD",
-      "Games Won": 6,
-      "Games Lost": 2,
-      "Kills": 59,
-      "Deaths": 20,
-      "Score": 370,
+      "Games Won": 7,
+      "Games Lost": 5,
+      "Kills": 69,
+      "Deaths": 33,
+      "Score": 267,
       "Skin": 86,
       "Rank": 5
     },
@@ -72,6 +72,17 @@
       "Rank": 6
     },
     {
+      "Account ID": "427398D2482C568D",
+      "Player Name": "Vortexzzz",
+      "Games Won": 2,
+      "Games Lost": 5,
+      "Kills": 30,
+      "Deaths": 13,
+      "Score": 259,
+      "Skin": 80,
+      "Rank": 7
+    },
+    {
       "Account ID": "E0CD97A2FA36D8E0",
       "Player Name": "minisniiper2",
       "Games Won": 5,
@@ -80,29 +91,29 @@
       "Deaths": 44,
       "Score": 257,
       "Skin": 0,
-      "Rank": 7
-    },
-    {
-      "Account ID": "4496D942C5211631",
-      "Player Name": "gusa873924",
-      "Games Won": 3,
-      "Games Lost": 3,
-      "Kills": 12,
-      "Deaths": 6,
-      "Score": 250,
-      "Skin": 92,
       "Rank": 8
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
       "Player Name": "MrCoffin",
-      "Games Won": 13,
-      "Games Lost": 22,
-      "Kills": 385,
-      "Deaths": 182,
-      "Score": 248,
+      "Games Won": 14,
+      "Games Lost": 23,
+      "Kills": 418,
+      "Deaths": 203,
+      "Score": 243,
       "Skin": 87,
       "Rank": 9
+    },
+    {
+      "Account ID": "4496D942C5211631",
+      "Player Name": "gusa873924",
+      "Games Won": 3,
+      "Games Lost": 4,
+      "Kills": 12,
+      "Deaths": 7,
+      "Score": 214,
+      "Skin": 92,
+      "Rank": 10
     },
     {
       "Account ID": "C220BAD05A2F80B6",
@@ -113,7 +124,7 @@
       "Deaths": 80,
       "Score": 203,
       "Skin": 87,
-      "Rank": 10
+      "Rank": 11
     },
     {
       "Account ID": "97AB95AF3B633894",
@@ -124,7 +135,18 @@
       "Deaths": 64,
       "Score": 172,
       "Skin": 0,
-      "Rank": 11
+      "Rank": 12
+    },
+    {
+      "Account ID": "A3D7FE694AF30F90",
+      "Player Name": "LEGENDARYX",
+      "Games Won": 2,
+      "Games Lost": 4,
+      "Kills": 16,
+      "Deaths": 12,
+      "Score": 166,
+      "Skin": 92,
+      "Rank": 13
     },
     {
       "Account ID": "BAA7D055D33B8316",
@@ -135,7 +157,7 @@
       "Deaths": 28,
       "Score": 144,
       "Skin": 1,
-      "Rank": 12
+      "Rank": 14
     },
     {
       "Account ID": "4348187702E40D84",
@@ -146,7 +168,7 @@
       "Deaths": 49,
       "Score": 137,
       "Skin": 86,
-      "Rank": 13
+      "Rank": 15
     },
     {
       "Account ID": "41CAB31A2E951180",
@@ -157,7 +179,7 @@
       "Deaths": 58,
       "Score": 128,
       "Skin": 79,
-      "Rank": 14
+      "Rank": 16
     },
     {
       "Account ID": "B789B916E95883F4",
@@ -168,7 +190,7 @@
       "Deaths": 238,
       "Score": 115,
       "Skin": 10,
-      "Rank": 15
+      "Rank": 17
     },
     {
       "Account ID": "7688F4197BAD69F4",
@@ -179,28 +201,6 @@
       "Deaths": 9,
       "Score": 60,
       "Skin": 90,
-      "Rank": 16
-    },
-    {
-      "Account ID": "5653C215CB88A16F",
-      "Player Name": "5653C215CB88A16F",
-      "Games Won": 5,
-      "Games Lost": 8,
-      "Kills": 3,
-      "Deaths": 27,
-      "Score": 49,
-      "Skin": 0,
-      "Rank": 17
-    },
-    {
-      "Account ID": "606C2DB4142F6422",
-      "Player Name": "crazyoldpumpkinman",
-      "Games Won": 3,
-      "Games Lost": 4,
-      "Kills": 1,
-      "Deaths": 41,
-      "Score": 45,
-      "Skin": 1,
       "Rank": 18
     }
   ]
