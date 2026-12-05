@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-04T22:51:41.499212+00:00",
-  "lastUpdated": 1796424643043,
+  "updatedAt": "2026-12-05T03:57:23.718357+00:00",
+  "lastUpdated": 1796442582376,
   "cached": true,
   "players": [
     {
@@ -28,15 +28,26 @@
       "Rank": 2
     },
     {
+      "Account ID": "F9DAB58869743B7E",
+      "Player Name": "centuryegg",
+      "Games Won": 4,
+      "Games Lost": 5,
+      "Kills": 150,
+      "Deaths": 25,
+      "Score": 644,
+      "Skin": 79,
+      "Rank": 3
+    },
+    {
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
       "Games Won": 6,
       "Games Lost": 8,
       "Kills": 125,
-      "Deaths": 29,
-      "Score": 473,
+      "Deaths": 30,
+      "Score": 459,
       "Skin": 75,
-      "Rank": 3
+      "Rank": 4
     },
     {
       "Account ID": "8977395B2E0A26F4",
@@ -47,7 +58,7 @@
       "Deaths": 20,
       "Score": 370,
       "Skin": 86,
-      "Rank": 4
+      "Rank": 5
     },
     {
       "Account ID": "E0CD97A2FA36D8E0",
@@ -58,7 +69,7 @@
       "Deaths": 44,
       "Score": 257,
       "Skin": 0,
-      "Rank": 5
+      "Rank": 6
     },
     {
       "Account ID": "C220BAD05A2F80B6",
@@ -69,7 +80,7 @@
       "Deaths": 80,
       "Score": 203,
       "Skin": 87,
-      "Rank": 6
+      "Rank": 7
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
@@ -80,7 +91,7 @@
       "Deaths": 101,
       "Score": 201,
       "Skin": 87,
-      "Rank": 7
+      "Rank": 8
     },
     {
       "Account ID": "97AB95AF3B633894",
@@ -88,10 +99,21 @@
       "Games Won": 5,
       "Games Lost": 4,
       "Kills": 75,
-      "Deaths": 60,
-      "Score": 180,
+      "Deaths": 64,
+      "Score": 172,
       "Skin": 0,
-      "Rank": 8
+      "Rank": 9
+    },
+    {
+      "Account ID": "BAA7D055D33B8316",
+      "Player Name": "HXZOMBIEKILLERXH",
+      "Games Won": 5,
+      "Games Lost": 7,
+      "Kills": 31,
+      "Deaths": 25,
+      "Score": 165,
+      "Skin": 1,
+      "Rank": 10
     },
     {
       "Account ID": "4348187702E40D84",
@@ -102,7 +124,7 @@
       "Deaths": 49,
       "Score": 137,
       "Skin": 86,
-      "Rank": 9
+      "Rank": 11
     },
     {
       "Account ID": "41CAB31A2E951180",
@@ -113,7 +135,7 @@
       "Deaths": 58,
       "Score": 128,
       "Skin": 79,
-      "Rank": 10
+      "Rank": 12
     },
     {
       "Account ID": "B789B916E95883F4",
@@ -124,7 +146,7 @@
       "Deaths": 238,
       "Score": 115,
       "Skin": 10,
-      "Rank": 11
+      "Rank": 13
     },
     {
       "Account ID": "7688F4197BAD69F4",
@@ -135,7 +157,7 @@
       "Deaths": 9,
       "Score": 60,
       "Skin": 90,
-      "Rank": 12
+      "Rank": 14
     },
     {
       "Account ID": "5653C215CB88A16F",
@@ -146,7 +168,7 @@
       "Deaths": 27,
       "Score": 49,
       "Skin": 0,
-      "Rank": 13
+      "Rank": 15
     },
     {
       "Account ID": "606C2DB4142F6422",
@@ -157,7 +179,7 @@
       "Deaths": 41,
       "Score": 45,
       "Skin": 1,
-      "Rank": 14
+      "Rank": 16
     }
   ]
 }
