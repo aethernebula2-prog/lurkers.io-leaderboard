@@ -1,18 +1,18 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-05T03:57:23.801438+00:00",
-  "lastUpdated": 1796442499166,
-  "cached": true,
+  "updatedAt": "2026-12-05T12:51:59.409505+00:00",
+  "lastUpdated": 1796475118841,
+  "cached": false,
   "players": [
     {
       "Account ID": "1BBBBCC2E57236C3",
       "Player Name": "Dolgoon",
-      "Games Won": 7,
-      "Games Lost": 10,
-      "Kills": 608,
-      "Deaths": 36,
-      "Score": 1730,
+      "Games Won": 9,
+      "Games Lost": 12,
+      "Kills": 700,
+      "Deaths": 48,
+      "Score": 1501,
       "Skin": 5,
       "Rank": 1
     },
@@ -20,10 +20,10 @@
       "Account ID": "1EEA4A65BD99F437",
       "Player Name": "denied",
       "Games Won": 7,
-      "Games Lost": 13,
-      "Kills": 658,
-      "Deaths": 48,
-      "Score": 1405,
+      "Games Lost": 14,
+      "Kills": 759,
+      "Deaths": 60,
+      "Score": 1298,
       "Skin": 0,
       "Rank": 2
     },
@@ -39,15 +39,37 @@
       "Rank": 3
     },
     {
+      "Account ID": "65B41DADC9A88720",
+      "Player Name": "Alexandria",
+      "Games Won": 4,
+      "Games Lost": 2,
+      "Kills": 200,
+      "Deaths": 29,
+      "Score": 756,
+      "Skin": 4,
+      "Rank": 4
+    },
+    {
       "Account ID": "3D52CCD78FE4738E",
       "Player Name": "PassatB8",
-      "Games Won": 8,
-      "Games Lost": 19,
-      "Kills": 844,
-      "Deaths": 122,
-      "Score": 721,
+      "Games Won": 10,
+      "Games Lost": 22,
+      "Kills": 929,
+      "Deaths": 135,
+      "Score": 719,
       "Skin": 17,
-      "Rank": 4
+      "Rank": 5
+    },
+    {
+      "Account ID": "5AE726D7DB6E6C20",
+      "Player Name": "eer4dotorgCNpvp",
+      "Games Won": 5,
+      "Games Lost": 2,
+      "Kills": 183,
+      "Deaths": 30,
+      "Score": 681,
+      "Skin": 88,
+      "Rank": 6
     },
     {
       "Account ID": "6837BCF2F57B6A38",
@@ -58,7 +80,7 @@
       "Deaths": 17,
       "Score": 674,
       "Skin": 0,
-      "Rank": 5
+      "Rank": 7
     },
     {
       "Account ID": "579A17105156C3D6",
@@ -69,7 +91,7 @@
       "Deaths": 112,
       "Score": 660,
       "Skin": 17,
-      "Rank": 6
+      "Rank": 8
     },
     {
       "Account ID": "4A8CF87084F0F1E7",
@@ -80,40 +102,40 @@
       "Deaths": 21,
       "Score": 623,
       "Skin": 88,
-      "Rank": 7
-    },
-    {
-      "Account ID": "5227417628D63A4E",
-      "Player Name": "GilwillbirdTThaha",
-      "Games Won": 5,
-      "Games Lost": 4,
-      "Kills": 178,
-      "Deaths": 36,
-      "Score": 550,
-      "Skin": 27,
-      "Rank": 8
+      "Rank": 9
     },
     {
       "Account ID": "D862BB3C6ECB0C51",
       "Player Name": "RODRIGUITO",
       "Games Won": 3,
-      "Games Lost": 15,
+      "Games Lost": 16,
       "Kills": 341,
-      "Deaths": 68,
-      "Score": 518,
+      "Deaths": 70,
+      "Score": 502,
       "Skin": 75,
-      "Rank": 9
+      "Rank": 10
+    },
+    {
+      "Account ID": "5227417628D63A4E",
+      "Player Name": "GilwillbirdTThaha",
+      "Games Won": 5,
+      "Games Lost": 6,
+      "Kills": 208,
+      "Deaths": 48,
+      "Score": 478,
+      "Skin": 27,
+      "Rank": 11
     },
     {
       "Account ID": "ABC920483AE3583",
       "Player Name": "Elmerizzz",
       "Games Won": 1,
-      "Games Lost": 16,
-      "Kills": 201,
-      "Deaths": 46,
-      "Score": 442,
+      "Games Lost": 19,
+      "Kills": 245,
+      "Deaths": 58,
+      "Score": 427,
       "Skin": 72,
-      "Rank": 10
+      "Rank": 12
     },
     {
       "Account ID": "A43CEB9D8A46BE9",
@@ -124,7 +146,7 @@
       "Deaths": 40,
       "Score": 423,
       "Skin": 82,
-      "Rank": 11
+      "Rank": 13
     },
     {
       "Account ID": "611B347666280F1A",
@@ -135,7 +157,7 @@
       "Deaths": 63,
       "Score": 383,
       "Skin": 2,
-      "Rank": 12
+      "Rank": 14
     },
     {
       "Account ID": "6896AF24B8EE135C",
@@ -146,7 +168,7 @@
       "Deaths": 18,
       "Score": 366,
       "Skin": 71,
-      "Rank": 13
+      "Rank": 15
     },
     {
       "Account ID": "8D9EFE00DC47E9E1",
@@ -157,50 +179,28 @@
       "Deaths": 93,
       "Score": 336,
       "Skin": 56,
-      "Rank": 14
+      "Rank": 16
     },
     {
-      "Account ID": "FDB95729DB59E01D",
-      "Player Name": "salioxcalabaza1",
-      "Games Won": 5,
-      "Games Lost": 5,
-      "Kills": 94,
-      "Deaths": 38,
-      "Score": 297,
-      "Skin": 0,
-      "Rank": 15
+      "Account ID": "B878724F01F26E5C",
+      "Player Name": "RebelX",
+      "Games Won": 10,
+      "Games Lost": 18,
+      "Kills": 223,
+      "Deaths": 93,
+      "Score": 275,
+      "Skin": 5,
+      "Rank": 17
     },
     {
       "Account ID": "3A0685ED57F6B716",
       "Player Name": "reydelasespadasyt",
       "Games Won": 1,
-      "Games Lost": 5,
+      "Games Lost": 6,
       "Kills": 111,
-      "Deaths": 42,
-      "Score": 280,
+      "Deaths": 43,
+      "Score": 272,
       "Skin": 21,
-      "Rank": 16
-    },
-    {
-      "Account ID": "4BCB5C0C23D62CA",
-      "Player Name": "SUSHIMINETA",
-      "Games Won": 2,
-      "Games Lost": 4,
-      "Kills": 122,
-      "Deaths": 52,
-      "Score": 267,
-      "Skin": 19,
-      "Rank": 17
-    },
-    {
-      "Account ID": "B878724F01F26E5C",
-      "Player Name": "RebelX",
-      "Games Won": 9,
-      "Games Lost": 17,
-      "Kills": 204,
-      "Deaths": 88,
-      "Score": 266,
-      "Skin": 5,
       "Rank": 18
     }
   ]

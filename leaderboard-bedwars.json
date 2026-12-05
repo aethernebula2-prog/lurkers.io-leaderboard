@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-05T03:57:23.565789+00:00",
-  "lastUpdated": 1796442608767,
+  "updatedAt": "2026-12-05T12:51:57.977718+00:00",
+  "lastUpdated": 1796474975967,
   "cached": true,
   "players": [
     {
@@ -96,10 +96,10 @@
     {
       "Account ID": "8FA53E7F81F3E8DA",
       "Player Name": "BlueFrogyPRIMExD",
-      "Games Won": 22,
-      "Games Lost": 18,
-      "Kills": 464,
-      "Deaths": 160,
+      "Games Won": 23,
+      "Games Lost": 19,
+      "Kills": 511,
+      "Deaths": 176,
       "Score": 345,
       "Skin": 89,
       "Rank": 9
@@ -109,9 +109,9 @@
       "Player Name": "TongTuLenhHau2027",
       "Games Won": 2,
       "Games Lost": 6,
-      "Kills": 63,
-      "Deaths": 20,
-      "Score": 340,
+      "Kills": 66,
+      "Deaths": 21,
+      "Score": 339,
       "Skin": 78,
       "Rank": 10
     },
@@ -160,28 +160,6 @@
       "Rank": 14
     },
     {
-      "Account ID": "5227417628D63A4E",
-      "Player Name": "GilwillbirdTThaha",
-      "Games Won": 12,
-      "Games Lost": 11,
-      "Kills": 176,
-      "Deaths": 82,
-      "Score": 266,
-      "Skin": 27,
-      "Rank": 15
-    },
-    {
-      "Account ID": "D50E7835A6E45867",
-      "Player Name": "GentleStallionAJM2",
-      "Games Won": 4,
-      "Games Lost": 10,
-      "Kills": 84,
-      "Deaths": 36,
-      "Score": 261,
-      "Skin": 8,
-      "Rank": 16
-    },
-    {
       "Account ID": "6933FFBE19AC9800",
       "Player Name": "sirjimothy",
       "Games Won": 4,
@@ -190,7 +168,7 @@
       "Deaths": 26,
       "Score": 260,
       "Skin": 79,
-      "Rank": 17
+      "Rank": 15
     },
     {
       "Account ID": "EC1D49B321638908",
@@ -201,6 +179,28 @@
       "Deaths": 23,
       "Score": 249,
       "Skin": 1,
+      "Rank": 16
+    },
+    {
+      "Account ID": "5227417628D63A4E",
+      "Player Name": "GilwillbirdTThaha",
+      "Games Won": 12,
+      "Games Lost": 12,
+      "Kills": 199,
+      "Deaths": 109,
+      "Score": 232,
+      "Skin": 27,
+      "Rank": 17
+    },
+    {
+      "Account ID": "1BBBBCC2E57236C3",
+      "Player Name": "Dolgoon",
+      "Games Won": 1,
+      "Games Lost": 8,
+      "Kills": 31,
+      "Deaths": 14,
+      "Score": 232,
+      "Skin": 5,
       "Rank": 18
     }
   ]
