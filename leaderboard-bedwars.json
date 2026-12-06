@@ -1,18 +1,18 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-06T02:51:09.720102+00:00",
-  "lastUpdated": 1796525302036,
+  "updatedAt": "2026-12-06T11:06:38.803765+00:00",
+  "lastUpdated": 1796555186072,
   "cached": true,
   "players": [
     {
       "Account ID": "793E057A197FF603",
       "Player Name": "SeatrX100X",
       "Games Won": 8,
-      "Games Lost": 16,
-      "Kills": 160,
-      "Deaths": 14,
-      "Score": 1176,
+      "Games Lost": 18,
+      "Kills": 161,
+      "Deaths": 15,
+      "Score": 1104,
       "Skin": 0,
       "Rank": 1
     },
@@ -61,6 +61,17 @@
       "Rank": 5
     },
     {
+      "Account ID": "E2E34ADB336883E5",
+      "Player Name": "Luxdz",
+      "Games Won": 4,
+      "Games Lost": 3,
+      "Kills": 108,
+      "Deaths": 19,
+      "Score": 625,
+      "Skin": 92,
+      "Rank": 6
+    },
+    {
       "Account ID": "96CA6AEAB4D59DB",
       "Player Name": "8ovexs",
       "Games Won": 5,
@@ -69,7 +80,7 @@
       "Deaths": 12,
       "Score": 566,
       "Skin": 49,
-      "Rank": 6
+      "Rank": 7
     },
     {
       "Account ID": "20A2AAEAC7C7634A",
@@ -80,7 +91,7 @@
       "Deaths": 5,
       "Score": 531,
       "Skin": 2,
-      "Rank": 7
+      "Rank": 8
     },
     {
       "Account ID": "7688F4197BAD69F4",
@@ -91,17 +102,6 @@
       "Deaths": 46,
       "Score": 399,
       "Skin": 90,
-      "Rank": 8
-    },
-    {
-      "Account ID": "40F4116AE25796FD",
-      "Player Name": "duckyw",
-      "Games Won": 2,
-      "Games Lost": 5,
-      "Kills": 65,
-      "Deaths": 18,
-      "Score": 389,
-      "Skin": 0,
       "Rank": 9
     },
     {
@@ -171,6 +171,28 @@
       "Rank": 15
     },
     {
+      "Account ID": "5227417628D63A4E",
+      "Player Name": "GilwillbirdTThaha",
+      "Games Won": 14,
+      "Games Lost": 15,
+      "Kills": 286,
+      "Deaths": 127,
+      "Score": 273,
+      "Skin": 27,
+      "Rank": 16
+    },
+    {
+      "Account ID": "40F4116AE25796FD",
+      "Player Name": "duckyw",
+      "Games Won": 3,
+      "Games Lost": 6,
+      "Kills": 75,
+      "Deaths": 32,
+      "Score": 267,
+      "Skin": 0,
+      "Rank": 17
+    },
+    {
       "Account ID": "61F03D1B678CB3AF",
       "Player Name": "Player1745e",
       "Games Won": 13,
@@ -179,28 +201,6 @@
       "Deaths": 93,
       "Score": 246,
       "Skin": 1,
-      "Rank": 16
-    },
-    {
-      "Account ID": "2A5986D58DF2141A",
-      "Player Name": "hardwa",
-      "Games Won": 11,
-      "Games Lost": 3,
-      "Kills": 142,
-      "Deaths": 90,
-      "Score": 236,
-      "Skin": 2,
-      "Rank": 17
-    },
-    {
-      "Account ID": "A9FDD7F68B2AD494",
-      "Player Name": "243601978",
-      "Games Won": 0,
-      "Games Lost": 6,
-      "Kills": 116,
-      "Deaths": 49,
-      "Score": 236,
-      "Skin": 8,
       "Rank": 18
     }
   ]
