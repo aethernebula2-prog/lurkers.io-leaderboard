@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-05T21:00:12.886882+00:00",
-  "lastUpdated": 1796504046011,
+  "updatedAt": "2026-12-06T02:51:09.826549+00:00",
+  "lastUpdated": 1796525324379,
   "cached": true,
   "players": [
     {
@@ -30,11 +30,11 @@
     {
       "Account ID": "F9DAB58869743B7E",
       "Player Name": "centuryegg",
-      "Games Won": 4,
-      "Games Lost": 5,
-      "Kills": 150,
-      "Deaths": 26,
-      "Score": 621,
+      "Games Won": 7,
+      "Games Lost": 6,
+      "Kills": 239,
+      "Deaths": 38,
+      "Score": 682,
       "Skin": 79,
       "Rank": 3
     },
@@ -42,12 +42,23 @@
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
       "Games Won": 7,
-      "Games Lost": 8,
-      "Kills": 158,
-      "Deaths": 40,
-      "Score": 441,
+      "Games Lost": 10,
+      "Kills": 180,
+      "Deaths": 47,
+      "Score": 424,
       "Skin": 75,
       "Rank": 4
+    },
+    {
+      "Account ID": "427398D2482C568D",
+      "Player Name": "Vortexzzz",
+      "Games Won": 2,
+      "Games Lost": 6,
+      "Kills": 67,
+      "Deaths": 17,
+      "Score": 419,
+      "Skin": 80,
+      "Rank": 5
     },
     {
       "Account ID": "8977395B2E0A26F4",
@@ -58,7 +69,7 @@
       "Deaths": 33,
       "Score": 267,
       "Skin": 86,
-      "Rank": 5
+      "Rank": 6
     },
     {
       "Account ID": "18523C9F01361325",
@@ -69,18 +80,18 @@
       "Deaths": 15,
       "Score": 263,
       "Skin": 0,
-      "Rank": 6
+      "Rank": 7
     },
     {
-      "Account ID": "427398D2482C568D",
-      "Player Name": "Vortexzzz",
-      "Games Won": 2,
-      "Games Lost": 5,
-      "Kills": 30,
-      "Deaths": 13,
-      "Score": 259,
-      "Skin": 80,
-      "Rank": 7
+      "Account ID": "1B1AC92E26EF59A9",
+      "Player Name": "MrCoffin",
+      "Games Won": 16,
+      "Games Lost": 26,
+      "Kills": 465,
+      "Deaths": 212,
+      "Score": 257,
+      "Skin": 87,
+      "Rank": 8
     },
     {
       "Account ID": "E0CD97A2FA36D8E0",
@@ -91,17 +102,6 @@
       "Deaths": 44,
       "Score": 257,
       "Skin": 0,
-      "Rank": 8
-    },
-    {
-      "Account ID": "1B1AC92E26EF59A9",
-      "Player Name": "MrCoffin",
-      "Games Won": 14,
-      "Games Lost": 23,
-      "Kills": 418,
-      "Deaths": 203,
-      "Score": 243,
-      "Skin": 87,
       "Rank": 9
     },
     {
@@ -193,14 +193,14 @@
       "Rank": 17
     },
     {
-      "Account ID": "7688F4197BAD69F4",
-      "Player Name": "Kaloz110",
-      "Games Won": 3,
-      "Games Lost": 8,
-      "Kills": 3,
-      "Deaths": 9,
-      "Score": 60,
-      "Skin": 90,
+      "Account ID": "303EF9162E36BD72",
+      "Player Name": "nullnathan65holl",
+      "Games Won": 2,
+      "Games Lost": 5,
+      "Kills": 11,
+      "Deaths": 26,
+      "Score": 70,
+      "Skin": 83,
       "Rank": 18
     }
   ]
