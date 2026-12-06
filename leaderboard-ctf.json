@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-06T11:06:39.666591+00:00",
-  "lastUpdated": 1796555198869,
+  "updatedAt": "2026-12-06T19:38:01.361912+00:00",
+  "lastUpdated": 1796585880617,
   "cached": false,
   "players": [
     {
@@ -30,11 +30,11 @@
     {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
-      "Games Won": 2,
-      "Games Lost": 4,
-      "Kills": 110,
-      "Deaths": 11,
-      "Score": 1033,
+      "Games Won": 4,
+      "Games Lost": 6,
+      "Kills": 121,
+      "Deaths": 15,
+      "Score": 846,
       "Skin": 32,
       "Rank": 3
     },
@@ -55,19 +55,19 @@
       "Games Won": 7,
       "Games Lost": 10,
       "Kills": 180,
-      "Deaths": 47,
-      "Score": 424,
+      "Deaths": 49,
+      "Score": 408,
       "Skin": 75,
       "Rank": 5
     },
     {
       "Account ID": "427398D2482C568D",
       "Player Name": "Vortexzzz",
-      "Games Won": 2,
+      "Games Won": 4,
       "Games Lost": 6,
-      "Kills": 67,
-      "Deaths": 17,
-      "Score": 419,
+      "Kills": 106,
+      "Deaths": 30,
+      "Score": 393,
       "Skin": 80,
       "Rank": 6
     },
@@ -116,17 +116,6 @@
       "Rank": 10
     },
     {
-      "Account ID": "DBE4953D547EB4CE",
-      "Player Name": "Helloeveryone11222333",
-      "Games Won": 3,
-      "Games Lost": 4,
-      "Kills": 84,
-      "Deaths": 46,
-      "Score": 225,
-      "Skin": 2,
-      "Rank": 11
-    },
-    {
       "Account ID": "C220BAD05A2F80B6",
       "Player Name": "Sni1perX",
       "Games Won": 6,
@@ -135,6 +124,17 @@
       "Deaths": 80,
       "Score": 203,
       "Skin": 87,
+      "Rank": 11
+    },
+    {
+      "Account ID": "DBE4953D547EB4CE",
+      "Player Name": "Helloeveryone11222333",
+      "Games Won": 3,
+      "Games Lost": 7,
+      "Kills": 111,
+      "Deaths": 69,
+      "Score": 190,
+      "Skin": 2,
       "Rank": 12
     },
     {
@@ -196,10 +196,10 @@
       "Account ID": "41CAB31A2E951180",
       "Player Name": "buscoa",
       "Games Won": 9,
-      "Games Lost": 2,
-      "Kills": 46,
-      "Deaths": 84,
-      "Score": 136,
+      "Games Lost": 3,
+      "Kills": 48,
+      "Deaths": 91,
+      "Score": 127,
       "Skin": 79,
       "Rank": 18
     }
