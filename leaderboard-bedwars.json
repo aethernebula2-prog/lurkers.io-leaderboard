@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-06T19:38:00.528170+00:00",
-  "lastUpdated": 1796585784130,
+  "updatedAt": "2026-12-07T01:33:59.424310+00:00",
+  "lastUpdated": 1796606975031,
   "cached": true,
   "players": [
     {
@@ -118,11 +118,11 @@
     {
       "Account ID": "AF846BBF6717F539",
       "Player Name": "123XPLAYERX123",
-      "Games Won": 14,
-      "Games Lost": 8,
-      "Kills": 150,
-      "Deaths": 48,
-      "Score": 376,
+      "Games Won": 15,
+      "Games Lost": 10,
+      "Kills": 173,
+      "Deaths": 57,
+      "Score": 363,
       "Skin": 86,
       "Rank": 11
     },

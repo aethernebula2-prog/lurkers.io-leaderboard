@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-06T19:38:01.361912+00:00",
-  "lastUpdated": 1796585880617,
+  "updatedAt": "2026-12-07T01:34:00.188951+00:00",
+  "lastUpdated": 1796607239528,
   "cached": false,
   "players": [
     {
@@ -63,13 +63,24 @@
     {
       "Account ID": "427398D2482C568D",
       "Player Name": "Vortexzzz",
-      "Games Won": 4,
+      "Games Won": 5,
       "Games Lost": 6,
-      "Kills": 106,
-      "Deaths": 30,
-      "Score": 393,
+      "Kills": 107,
+      "Deaths": 33,
+      "Score": 369,
       "Skin": 80,
       "Rank": 6
+    },
+    {
+      "Account ID": "3CE0911D365503CE",
+      "Player Name": "XTXPERS0XTX",
+      "Games Won": 6,
+      "Games Lost": 2,
+      "Kills": 56,
+      "Deaths": 22,
+      "Score": 329,
+      "Skin": 90,
+      "Rank": 7
     },
     {
       "Account ID": "8977395B2E0A26F4",
@@ -80,7 +91,7 @@
       "Deaths": 33,
       "Score": 267,
       "Skin": 86,
-      "Rank": 7
+      "Rank": 8
     },
     {
       "Account ID": "18523C9F01361325",
@@ -90,17 +101,6 @@
       "Kills": 32,
       "Deaths": 15,
       "Score": 263,
-      "Skin": 0,
-      "Rank": 8
-    },
-    {
-      "Account ID": "E0CD97A2FA36D8E0",
-      "Player Name": "minisniiper2",
-      "Games Won": 5,
-      "Games Lost": 2,
-      "Kills": 82,
-      "Deaths": 44,
-      "Score": 257,
       "Skin": 0,
       "Rank": 9
     },
@@ -116,6 +116,17 @@
       "Rank": 10
     },
     {
+      "Account ID": "E0CD97A2FA36D8E0",
+      "Player Name": "minisniiper2",
+      "Games Won": 5,
+      "Games Lost": 5,
+      "Kills": 103,
+      "Deaths": 62,
+      "Score": 216,
+      "Skin": 0,
+      "Rank": 11
+    },
+    {
       "Account ID": "C220BAD05A2F80B6",
       "Player Name": "Sni1perX",
       "Games Won": 6,
@@ -124,7 +135,7 @@
       "Deaths": 80,
       "Score": 203,
       "Skin": 87,
-      "Rank": 11
+      "Rank": 12
     },
     {
       "Account ID": "DBE4953D547EB4CE",
@@ -135,7 +146,7 @@
       "Deaths": 69,
       "Score": 190,
       "Skin": 2,
-      "Rank": 12
+      "Rank": 13
     },
     {
       "Account ID": "97AB95AF3B633894",
@@ -146,7 +157,7 @@
       "Deaths": 64,
       "Score": 172,
       "Skin": 0,
-      "Rank": 13
+      "Rank": 14
     },
     {
       "Account ID": "A3D7FE694AF30F90",
@@ -157,7 +168,7 @@
       "Deaths": 12,
       "Score": 166,
       "Skin": 92,
-      "Rank": 14
+      "Rank": 15
     },
     {
       "Account ID": "4496D942C5211631",
@@ -168,7 +179,18 @@
       "Deaths": 19,
       "Score": 154,
       "Skin": 92,
-      "Rank": 15
+      "Rank": 16
+    },
+    {
+      "Account ID": "3A0685ED57F6B716",
+      "Player Name": "reydelasespadasyt",
+      "Games Won": 2,
+      "Games Lost": 5,
+      "Kills": 39,
+      "Deaths": 33,
+      "Score": 146,
+      "Skin": 21,
+      "Rank": 17
     },
     {
       "Account ID": "BAA7D055D33B8316",
@@ -179,28 +201,6 @@
       "Deaths": 28,
       "Score": 144,
       "Skin": 1,
-      "Rank": 16
-    },
-    {
-      "Account ID": "4348187702E40D84",
-      "Player Name": "000xpinkcatx000",
-      "Games Won": 3,
-      "Games Lost": 5,
-      "Kills": 49,
-      "Deaths": 49,
-      "Score": 137,
-      "Skin": 86,
-      "Rank": 17
-    },
-    {
-      "Account ID": "41CAB31A2E951180",
-      "Player Name": "buscoa",
-      "Games Won": 9,
-      "Games Lost": 3,
-      "Kills": 48,
-      "Deaths": 91,
-      "Score": 127,
-      "Skin": 79,
       "Rank": 18
     }
   ]
