@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-08T00:09:07.782617+00:00",
-  "lastUpdated": 1796688312033,
-  "cached": true,
+  "updatedAt": "2026-12-08T11:27:31.529976+00:00",
+  "lastUpdated": 1796729250962,
+  "cached": false,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -17,17 +17,6 @@
       "Rank": 1
     },
     {
-      "Account ID": "1EEA4A65BD99F437",
-      "Player Name": "denied",
-      "Games Won": 4,
-      "Games Lost": 2,
-      "Kills": 27,
-      "Deaths": 2,
-      "Score": 1416,
-      "Skin": 2,
-      "Rank": 2
-    },
-    {
       "Account ID": "793E057A197FF603",
       "Player Name": "SeatrX100X",
       "Games Won": 2,
@@ -36,7 +25,7 @@
       "Deaths": 3,
       "Score": 1061,
       "Skin": 0,
-      "Rank": 3
+      "Rank": 2
     },
     {
       "Account ID": "87505AD9A7EF0A95",
@@ -47,7 +36,7 @@
       "Deaths": 11,
       "Score": 835,
       "Skin": 0,
-      "Rank": 4
+      "Rank": 3
     },
     {
       "Account ID": "3AEB08EEAFF1B9DC",
@@ -58,7 +47,7 @@
       "Deaths": 20,
       "Score": 757,
       "Skin": 32,
-      "Rank": 5
+      "Rank": 4
     },
     {
       "Account ID": "F9DAB58869743B7E",
@@ -69,6 +58,17 @@
       "Deaths": 38,
       "Score": 682,
       "Skin": 79,
+      "Rank": 5
+    },
+    {
+      "Account ID": "1EEA4A65BD99F437",
+      "Player Name": "denied",
+      "Games Won": 4,
+      "Games Lost": 3,
+      "Kills": 28,
+      "Deaths": 5,
+      "Score": 617,
+      "Skin": 2,
       "Rank": 6
     },
     {
@@ -77,8 +77,8 @@
       "Games Won": 13,
       "Games Lost": 14,
       "Kills": 223,
-      "Deaths": 56,
-      "Score": 446,
+      "Deaths": 57,
+      "Score": 439,
       "Skin": 75,
       "Rank": 7
     },
@@ -139,12 +139,12 @@
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
-      "Player Name": "MrCoffin",
-      "Games Won": 17,
-      "Games Lost": 30,
-      "Kills": 472,
-      "Deaths": 224,
-      "Score": 246,
+      "Player Name": "MrsCoffin",
+      "Games Won": 20,
+      "Games Lost": 33,
+      "Kills": 494,
+      "Deaths": 244,
+      "Score": 240,
       "Skin": 87,
       "Rank": 13
     },
@@ -171,6 +171,17 @@
       "Rank": 15
     },
     {
+      "Account ID": "88F23DEAD3F51703",
+      "Player Name": "NEYMAR3422",
+      "Games Won": 3,
+      "Games Lost": 5,
+      "Kills": 7,
+      "Deaths": 4,
+      "Score": 212,
+      "Skin": 0,
+      "Rank": 16
+    },
+    {
       "Account ID": "C220BAD05A2F80B6",
       "Player Name": "Sni1perX",
       "Games Won": 6,
@@ -179,7 +190,7 @@
       "Deaths": 80,
       "Score": 203,
       "Skin": 87,
-      "Rank": 16
+      "Rank": 17
     },
     {
       "Account ID": "3F701730A4116DDF",
@@ -189,17 +200,6 @@
       "Kills": 128,
       "Deaths": 91,
       "Score": 197,
-      "Skin": 92,
-      "Rank": 17
-    },
-    {
-      "Account ID": "A3D7FE694AF30F90",
-      "Player Name": "LEGENDARYX",
-      "Games Won": 2,
-      "Games Lost": 4,
-      "Kills": 16,
-      "Deaths": 12,
-      "Score": 166,
       "Skin": 92,
       "Rank": 18
     }

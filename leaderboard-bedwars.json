@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-08T00:09:07.633638+00:00",
-  "lastUpdated": 1796688546972,
-  "cached": false,
+  "updatedAt": "2026-12-08T11:27:30.906556+00:00",
+  "lastUpdated": 1796728952670,
+  "cached": true,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -119,10 +119,10 @@
       "Account ID": "7688F4197BAD69F4",
       "Player Name": "Kaloz110",
       "Games Won": 15,
-      "Games Lost": 10,
-      "Kills": 252,
-      "Deaths": 73,
-      "Score": 405,
+      "Games Lost": 12,
+      "Kills": 276,
+      "Deaths": 77,
+      "Score": 413,
       "Skin": 90,
       "Rank": 11
     },
@@ -138,14 +138,14 @@
       "Rank": 12
     },
     {
-      "Account ID": "AF846BBF6717F539",
-      "Player Name": "123XPLAYERX123",
-      "Games Won": 15,
-      "Games Lost": 10,
-      "Kills": 173,
-      "Deaths": 57,
-      "Score": 363,
-      "Skin": 86,
+      "Account ID": "36249106B641EFA4",
+      "Player Name": "hungkop",
+      "Games Won": 7,
+      "Games Lost": 20,
+      "Kills": 185,
+      "Deaths": 51,
+      "Score": 388,
+      "Skin": 90,
       "Rank": 13
     },
     {
@@ -160,6 +160,17 @@
       "Rank": 14
     },
     {
+      "Account ID": "AF846BBF6717F539",
+      "Player Name": "123XPLAYERX123",
+      "Games Won": 15,
+      "Games Lost": 10,
+      "Kills": 174,
+      "Deaths": 61,
+      "Score": 345,
+      "Skin": 86,
+      "Rank": 15
+    },
+    {
       "Account ID": "B7EE2DDAE32E1BB1",
       "Player Name": "TongTuLenhHau2027",
       "Games Won": 2,
@@ -168,7 +179,7 @@
       "Deaths": 21,
       "Score": 339,
       "Skin": 78,
-      "Rank": 15
+      "Rank": 16
     },
     {
       "Account ID": "10F525F29942FC2",
@@ -179,27 +190,16 @@
       "Deaths": 51,
       "Score": 327,
       "Skin": 44,
-      "Rank": 16
-    },
-    {
-      "Account ID": "40F4116AE25796FD",
-      "Player Name": "duckyw",
-      "Games Won": 11,
-      "Games Lost": 17,
-      "Kills": 191,
-      "Deaths": 67,
-      "Score": 324,
-      "Skin": 0,
       "Rank": 17
     },
     {
       "Account ID": "8FA53E7F81F3E8DA",
       "Player Name": "BlueFrogyPRIMExD",
-      "Games Won": 40,
-      "Games Lost": 31,
-      "Kills": 843,
-      "Deaths": 318,
-      "Score": 321,
+      "Games Won": 41,
+      "Games Lost": 35,
+      "Kills": 868,
+      "Deaths": 350,
+      "Score": 301,
       "Skin": 89,
       "Rank": 18
     }
