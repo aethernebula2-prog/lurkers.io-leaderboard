@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-08T11:27:31.529976+00:00",
-  "lastUpdated": 1796729250962,
-  "cached": false,
+  "updatedAt": "2026-12-08T22:45:24.239448+00:00",
+  "lastUpdated": 1796769452290,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -28,17 +28,6 @@
       "Rank": 2
     },
     {
-      "Account ID": "87505AD9A7EF0A95",
-      "Player Name": "ofiara1985",
-      "Games Won": 4,
-      "Games Lost": 5,
-      "Kills": 87,
-      "Deaths": 11,
-      "Score": 835,
-      "Skin": 0,
-      "Rank": 3
-    },
-    {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
       "Games Won": 9,
@@ -47,7 +36,7 @@
       "Deaths": 20,
       "Score": 757,
       "Skin": 32,
-      "Rank": 4
+      "Rank": 3
     },
     {
       "Account ID": "F9DAB58869743B7E",
@@ -58,6 +47,17 @@
       "Deaths": 38,
       "Score": 682,
       "Skin": 79,
+      "Rank": 4
+    },
+    {
+      "Account ID": "87505AD9A7EF0A95",
+      "Player Name": "ofiara1985",
+      "Games Won": 5,
+      "Games Lost": 7,
+      "Kills": 101,
+      "Deaths": 16,
+      "Score": 672,
+      "Skin": 0,
       "Rank": 5
     },
     {
@@ -94,6 +94,17 @@
       "Rank": 8
     },
     {
+      "Account ID": "AF846BBF6717F539",
+      "Player Name": "123XPLAYERX123",
+      "Games Won": 1,
+      "Games Lost": 6,
+      "Kills": 119,
+      "Deaths": 39,
+      "Score": 319,
+      "Skin": 2,
+      "Rank": 9
+    },
+    {
       "Account ID": "3CE0911D365503CE",
       "Player Name": "XTXPERS0XTX",
       "Games Won": 6,
@@ -102,7 +113,18 @@
       "Deaths": 23,
       "Score": 310,
       "Skin": 90,
-      "Rank": 9
+      "Rank": 10
+    },
+    {
+      "Account ID": "1AE730D03D553A92",
+      "Player Name": "LittleRascalIO",
+      "Games Won": 0,
+      "Games Lost": 6,
+      "Kills": 34,
+      "Deaths": 11,
+      "Score": 309,
+      "Skin": 87,
+      "Rank": 11
     },
     {
       "Account ID": "18523C9F01361325",
@@ -113,7 +135,7 @@
       "Deaths": 25,
       "Score": 300,
       "Skin": 0,
-      "Rank": 10
+      "Rank": 12
     },
     {
       "Account ID": "711F0DC522C942F6",
@@ -124,7 +146,7 @@
       "Deaths": 39,
       "Score": 285,
       "Skin": 92,
-      "Rank": 11
+      "Rank": 13
     },
     {
       "Account ID": "8977395B2E0A26F4",
@@ -135,29 +157,29 @@
       "Deaths": 41,
       "Score": 250,
       "Skin": 86,
-      "Rank": 12
+      "Rank": 14
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
-      "Player Name": "MrsCoffin",
-      "Games Won": 20,
-      "Games Lost": 33,
-      "Kills": 494,
-      "Deaths": 244,
-      "Score": 240,
+      "Player Name": "MrCoffin",
+      "Games Won": 22,
+      "Games Lost": 38,
+      "Kills": 685,
+      "Deaths": 346,
+      "Score": 234,
       "Skin": 87,
-      "Rank": 13
+      "Rank": 15
     },
     {
       "Account ID": "DBE4953D547EB4CE",
       "Player Name": "Helloeveryone11222333",
-      "Games Won": 9,
+      "Games Won": 11,
       "Games Lost": 10,
-      "Kills": 214,
-      "Deaths": 114,
-      "Score": 235,
+      "Kills": 282,
+      "Deaths": 162,
+      "Score": 226,
       "Skin": 2,
-      "Rank": 14
+      "Rank": 16
     },
     {
       "Account ID": "E0CD97A2FA36D8E0",
@@ -168,7 +190,7 @@
       "Deaths": 62,
       "Score": 216,
       "Skin": 0,
-      "Rank": 15
+      "Rank": 17
     },
     {
       "Account ID": "88F23DEAD3F51703",
@@ -179,28 +201,6 @@
       "Deaths": 4,
       "Score": 212,
       "Skin": 0,
-      "Rank": 16
-    },
-    {
-      "Account ID": "C220BAD05A2F80B6",
-      "Player Name": "Sni1perX",
-      "Games Won": 6,
-      "Games Lost": 12,
-      "Kills": 136,
-      "Deaths": 80,
-      "Score": 203,
-      "Skin": 87,
-      "Rank": 17
-    },
-    {
-      "Account ID": "3F701730A4116DDF",
-      "Player Name": "junogplaysoff10",
-      "Games Won": 20,
-      "Games Lost": 15,
-      "Kills": 128,
-      "Deaths": 91,
-      "Score": 197,
-      "Skin": 92,
       "Rank": 18
     }
   ]
