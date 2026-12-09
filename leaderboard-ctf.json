@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-08T22:45:24.239448+00:00",
-  "lastUpdated": 1796769452290,
-  "cached": true,
+  "updatedAt": "2026-12-09T07:18:09.396280+00:00",
+  "lastUpdated": 1796800688872,
+  "cached": false,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -63,12 +63,12 @@
     {
       "Account ID": "1EEA4A65BD99F437",
       "Player Name": "denied",
-      "Games Won": 4,
-      "Games Lost": 3,
+      "Games Won": 5,
+      "Games Lost": 4,
       "Kills": 28,
       "Deaths": 5,
-      "Score": 617,
-      "Skin": 2,
+      "Score": 615,
+      "Skin": 0,
       "Rank": 6
     },
     {
@@ -94,17 +94,6 @@
       "Rank": 8
     },
     {
-      "Account ID": "AF846BBF6717F539",
-      "Player Name": "123XPLAYERX123",
-      "Games Won": 1,
-      "Games Lost": 6,
-      "Kills": 119,
-      "Deaths": 39,
-      "Score": 319,
-      "Skin": 2,
-      "Rank": 9
-    },
-    {
       "Account ID": "3CE0911D365503CE",
       "Player Name": "XTXPERS0XTX",
       "Games Won": 6,
@@ -113,7 +102,7 @@
       "Deaths": 23,
       "Score": 310,
       "Skin": 90,
-      "Rank": 10
+      "Rank": 9
     },
     {
       "Account ID": "1AE730D03D553A92",
@@ -124,6 +113,17 @@
       "Deaths": 11,
       "Score": 309,
       "Skin": 87,
+      "Rank": 10
+    },
+    {
+      "Account ID": "AF846BBF6717F539",
+      "Player Name": "PPLAYER67XD",
+      "Games Won": 1,
+      "Games Lost": 6,
+      "Kills": 119,
+      "Deaths": 41,
+      "Score": 304,
+      "Skin": 86,
       "Rank": 11
     },
     {
@@ -163,21 +163,21 @@
       "Account ID": "1B1AC92E26EF59A9",
       "Player Name": "MrCoffin",
       "Games Won": 22,
-      "Games Lost": 38,
-      "Kills": 685,
-      "Deaths": 346,
-      "Score": 234,
+      "Games Lost": 40,
+      "Kills": 702,
+      "Deaths": 356,
+      "Score": 232,
       "Skin": 87,
       "Rank": 15
     },
     {
       "Account ID": "DBE4953D547EB4CE",
       "Player Name": "Helloeveryone11222333",
-      "Games Won": 11,
-      "Games Lost": 10,
-      "Kills": 282,
-      "Deaths": 162,
-      "Score": 226,
+      "Games Won": 19,
+      "Games Lost": 12,
+      "Kills": 345,
+      "Deaths": 208,
+      "Score": 227,
       "Skin": 2,
       "Rank": 16
     },
