@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-09T07:18:09.396280+00:00",
-  "lastUpdated": 1796800688872,
+  "updatedAt": "2026-12-09T22:53:42.963642+00:00",
+  "lastUpdated": 1796856822375,
   "cached": false,
   "players": [
     {
@@ -18,7 +18,7 @@
     },
     {
       "Account ID": "793E057A197FF603",
-      "Player Name": "SeatrX100X",
+      "Player Name": "Tamari",
       "Games Won": 2,
       "Games Lost": 5,
       "Kills": 31,
@@ -30,11 +30,11 @@
     {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
-      "Games Won": 9,
+      "Games Won": 10,
       "Games Lost": 10,
-      "Kills": 142,
-      "Deaths": 20,
-      "Score": 757,
+      "Kills": 204,
+      "Deaths": 21,
+      "Score": 1021,
       "Skin": 32,
       "Rank": 3
     },
@@ -50,17 +50,6 @@
       "Rank": 4
     },
     {
-      "Account ID": "87505AD9A7EF0A95",
-      "Player Name": "ofiara1985",
-      "Games Won": 5,
-      "Games Lost": 7,
-      "Kills": 101,
-      "Deaths": 16,
-      "Score": 672,
-      "Skin": 0,
-      "Rank": 5
-    },
-    {
       "Account ID": "1EEA4A65BD99F437",
       "Player Name": "denied",
       "Games Won": 5,
@@ -68,6 +57,17 @@
       "Kills": 28,
       "Deaths": 5,
       "Score": 615,
+      "Skin": 0,
+      "Rank": 5
+    },
+    {
+      "Account ID": "87505AD9A7EF0A95",
+      "Player Name": "ofiara1985",
+      "Games Won": 5,
+      "Games Lost": 9,
+      "Kills": 102,
+      "Deaths": 21,
+      "Score": 521,
       "Skin": 0,
       "Rank": 6
     },
@@ -127,17 +127,6 @@
       "Rank": 11
     },
     {
-      "Account ID": "18523C9F01361325",
-      "Player Name": "TRYLERC",
-      "Games Won": 6,
-      "Games Lost": 4,
-      "Kills": 60,
-      "Deaths": 25,
-      "Score": 300,
-      "Skin": 0,
-      "Rank": 12
-    },
-    {
       "Account ID": "711F0DC522C942F6",
       "Player Name": "BELLnuv",
       "Games Won": 5,
@@ -146,29 +135,29 @@
       "Deaths": 39,
       "Score": 285,
       "Skin": 92,
-      "Rank": 13
+      "Rank": 12
     },
     {
-      "Account ID": "8977395B2E0A26F4",
-      "Player Name": "MODxXCOLOMABIANOXxPRIMExD",
-      "Games Won": 9,
-      "Games Lost": 8,
-      "Kills": 81,
-      "Deaths": 41,
-      "Score": 250,
-      "Skin": 86,
-      "Rank": 14
+      "Account ID": "18523C9F01361325",
+      "Player Name": "ＴＲＹＬＥＲＣ",
+      "Games Won": 6,
+      "Games Lost": 5,
+      "Kills": 60,
+      "Deaths": 26,
+      "Score": 285,
+      "Skin": 0,
+      "Rank": 13
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
       "Player Name": "MrCoffin",
       "Games Won": 22,
-      "Games Lost": 40,
-      "Kills": 702,
-      "Deaths": 356,
-      "Score": 232,
+      "Games Lost": 41,
+      "Kills": 716,
+      "Deaths": 365,
+      "Score": 231,
       "Skin": 87,
-      "Rank": 15
+      "Rank": 14
     },
     {
       "Account ID": "DBE4953D547EB4CE",
@@ -179,7 +168,7 @@
       "Deaths": 208,
       "Score": 227,
       "Skin": 2,
-      "Rank": 16
+      "Rank": 15
     },
     {
       "Account ID": "E0CD97A2FA36D8E0",
@@ -190,7 +179,7 @@
       "Deaths": 62,
       "Score": 216,
       "Skin": 0,
-      "Rank": 17
+      "Rank": 16
     },
     {
       "Account ID": "88F23DEAD3F51703",
@@ -201,6 +190,17 @@
       "Deaths": 4,
       "Score": 212,
       "Skin": 0,
+      "Rank": 17
+    },
+    {
+      "Account ID": "8977395B2E0A26F4",
+      "Player Name": "ＭＯＤＸコロンビアのＸＰＲＩＭＥ",
+      "Games Won": 10,
+      "Games Lost": 13,
+      "Kills": 155,
+      "Deaths": 95,
+      "Score": 206,
+      "Skin": 87,
       "Rank": 18
     }
   ]
