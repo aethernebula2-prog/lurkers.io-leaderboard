@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-09T22:53:42.278264+00:00",
-  "lastUpdated": 1796856821698,
+  "updatedAt": "2026-12-10T10:56:30.282899+00:00",
+  "lastUpdated": 1796900189722,
   "cached": false,
   "players": [
     {
@@ -105,6 +105,17 @@
       "Rank": 9
     },
     {
+      "Account ID": "1BBBBCC2E57236C3",
+      "Player Name": "Dolgoon",
+      "Games Won": 5,
+      "Games Lost": 16,
+      "Kills": 196,
+      "Deaths": 32,
+      "Score": 636,
+      "Skin": 5,
+      "Rank": 10
+    },
+    {
       "Account ID": "96CA6AEAB4D59DB",
       "Player Name": "8ovexs",
       "Games Won": 5,
@@ -113,7 +124,7 @@
       "Deaths": 12,
       "Score": 566,
       "Skin": 49,
-      "Rank": 10
+      "Rank": 11
     },
     {
       "Account ID": "20A2AAEAC7C7634A",
@@ -124,7 +135,18 @@
       "Deaths": 5,
       "Score": 531,
       "Skin": 2,
-      "Rank": 11
+      "Rank": 12
+    },
+    {
+      "Account ID": "EEBD09CD088060AB",
+      "Player Name": "PaP1s",
+      "Games Won": 4,
+      "Games Lost": 3,
+      "Kills": 70,
+      "Deaths": 15,
+      "Score": 523,
+      "Skin": 2,
+      "Rank": 13
     },
     {
       "Account ID": "36249106B641EFA4",
@@ -134,28 +156,6 @@
       "Kills": 264,
       "Deaths": 59,
       "Score": 476,
-      "Skin": 90,
-      "Rank": 12
-    },
-    {
-      "Account ID": "1BBBBCC2E57236C3",
-      "Player Name": "Dolgoon",
-      "Games Won": 1,
-      "Games Lost": 12,
-      "Kills": 115,
-      "Deaths": 25,
-      "Score": 467,
-      "Skin": 5,
-      "Rank": 13
-    },
-    {
-      "Account ID": "7688F4197BAD69F4",
-      "Player Name": "Kaloz110",
-      "Games Won": 15,
-      "Games Lost": 14,
-      "Kills": 276,
-      "Deaths": 80,
-      "Score": 396,
       "Skin": 90,
       "Rank": 14
     },
@@ -171,6 +171,17 @@
       "Rank": 15
     },
     {
+      "Account ID": "7688F4197BAD69F4",
+      "Player Name": "Kaloz110",
+      "Games Won": 16,
+      "Games Lost": 15,
+      "Kills": 276,
+      "Deaths": 83,
+      "Score": 384,
+      "Skin": 90,
+      "Rank": 16
+    },
+    {
       "Account ID": "AF846BBF6717F539",
       "Player Name": "PPLAYER67XD",
       "Games Won": 17,
@@ -178,8 +189,8 @@
       "Kills": 203,
       "Deaths": 69,
       "Score": 352,
-      "Skin": 86,
-      "Rank": 16
+      "Skin": 90,
+      "Rank": 17
     },
     {
       "Account ID": "427398D2482C568D",
@@ -190,17 +201,6 @@
       "Deaths": 17,
       "Score": 348,
       "Skin": 80,
-      "Rank": 17
-    },
-    {
-      "Account ID": "B7EE2DDAE32E1BB1",
-      "Player Name": "TongTuLenhHau2027",
-      "Games Won": 2,
-      "Games Lost": 6,
-      "Kills": 66,
-      "Deaths": 21,
-      "Score": 339,
-      "Skin": 78,
       "Rank": 18
     }
   ]
