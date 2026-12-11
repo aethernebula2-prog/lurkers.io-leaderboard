@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-11T04:01:37.079136+00:00",
-  "lastUpdated": 1796961696459,
+  "updatedAt": "2026-12-11T21:32:55.684173+00:00",
+  "lastUpdated": 1797024775045,
   "cached": false,
   "players": [
     {
@@ -30,11 +30,11 @@
     {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
-      "Games Won": 11,
-      "Games Lost": 12,
-      "Kills": 208,
-      "Deaths": 26,
-      "Score": 847,
+      "Games Won": 18,
+      "Games Lost": 15,
+      "Kills": 356,
+      "Deaths": 40,
+      "Score": 944,
       "Skin": 32,
       "Rank": 3
     },
@@ -43,9 +43,9 @@
       "Player Name": "centuryegg",
       "Games Won": 7,
       "Games Lost": 6,
-      "Kills": 239,
-      "Deaths": 38,
-      "Score": 682,
+      "Kills": 241,
+      "Deaths": 39,
+      "Score": 671,
       "Skin": 79,
       "Rank": 4
     },
@@ -72,26 +72,15 @@
       "Rank": 6
     },
     {
-      "Account ID": "A9FDD7F68B2AD494",
-      "Player Name": "243601978",
-      "Games Won": 3,
-      "Games Lost": 3,
-      "Kills": 171,
-      "Deaths": 48,
-      "Score": 406,
-      "Skin": 8,
-      "Rank": 7
-    },
-    {
       "Account ID": "AF846BBF6717F539",
-      "Player Name": "PPLAYER67XD",
+      "Player Name": "xXJUGADORXx",
       "Games Won": 3,
       "Games Lost": 8,
       "Kills": 195,
       "Deaths": 52,
       "Score": 402,
-      "Skin": 90,
-      "Rank": 8
+      "Skin": 86,
+      "Rank": 7
     },
     {
       "Account ID": "87505AD9A7EF0A95",
@@ -102,6 +91,17 @@
       "Deaths": 28,
       "Score": 402,
       "Skin": 0,
+      "Rank": 8
+    },
+    {
+      "Account ID": "A9FDD7F68B2AD494",
+      "Player Name": "243601978",
+      "Games Won": 3,
+      "Games Lost": 4,
+      "Kills": 179,
+      "Deaths": 50,
+      "Score": 400,
+      "Skin": 8,
       "Rank": 9
     },
     {
@@ -127,17 +127,6 @@
       "Rank": 11
     },
     {
-      "Account ID": "33A0C139547D2BA0",
-      "Player Name": "Perifo",
-      "Games Won": 2,
-      "Games Lost": 5,
-      "Kills": 25,
-      "Deaths": 9,
-      "Score": 306,
-      "Skin": 88,
-      "Rank": 12
-    },
-    {
       "Account ID": "711F0DC522C942F6",
       "Player Name": "BELLnuv",
       "Games Won": 5,
@@ -146,7 +135,7 @@
       "Deaths": 39,
       "Score": 285,
       "Skin": 92,
-      "Rank": 13
+      "Rank": 12
     },
     {
       "Account ID": "1AE730D03D553A92",
@@ -157,29 +146,29 @@
       "Deaths": 12,
       "Score": 283,
       "Skin": 87,
+      "Rank": 13
+    },
+    {
+      "Account ID": "E1A5CECEFC5F4469",
+      "Player Name": "l2501",
+      "Games Won": 1,
+      "Games Lost": 5,
+      "Kills": 34,
+      "Deaths": 13,
+      "Score": 278,
+      "Skin": 0,
       "Rank": 14
     },
     {
-      "Account ID": "18523C9F01361325",
-      "Player Name": "ＴＲＹＬＥＲＣ",
-      "Games Won": 6,
+      "Account ID": "33A0C139547D2BA0",
+      "Player Name": "Perifo",
+      "Games Won": 2,
       "Games Lost": 6,
-      "Kills": 61,
-      "Deaths": 29,
+      "Kills": 33,
+      "Deaths": 14,
       "Score": 260,
-      "Skin": 0,
-      "Rank": 15
-    },
-    {
-      "Account ID": "76B6E4AE0ED605B8",
-      "Player Name": "Mrkabobman",
-      "Games Won": 3,
-      "Games Lost": 3,
-      "Kills": 15,
-      "Deaths": 8,
-      "Score": 237,
       "Skin": 88,
-      "Rank": 16
+      "Rank": 15
     },
     {
       "Account ID": "E0CD97A2FA36D8E0",
@@ -190,16 +179,27 @@
       "Deaths": 65,
       "Score": 231,
       "Skin": 0,
+      "Rank": 16
+    },
+    {
+      "Account ID": "18523C9F01361325",
+      "Player Name": "ＴＲＹＬＥＲＣ",
+      "Games Won": 6,
+      "Games Lost": 8,
+      "Kills": 61,
+      "Deaths": 33,
+      "Score": 227,
+      "Skin": 0,
       "Rank": 17
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
       "Player Name": "MrCoffin",
-      "Games Won": 24,
-      "Games Lost": 47,
-      "Kills": 731,
-      "Deaths": 386,
-      "Score": 223,
+      "Games Won": 25,
+      "Games Lost": 48,
+      "Kills": 739,
+      "Deaths": 397,
+      "Score": 220,
       "Skin": 87,
       "Rank": 18
     }

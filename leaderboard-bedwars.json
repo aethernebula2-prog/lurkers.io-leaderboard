@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-11T04:01:36.394285+00:00",
-  "lastUpdated": 1796961207614,
-  "cached": true,
+  "updatedAt": "2026-12-11T21:32:54.904152+00:00",
+  "lastUpdated": 1797024774217,
+  "cached": false,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -50,6 +50,17 @@
       "Rank": 4
     },
     {
+      "Account ID": "DDAD35B3119D31BC",
+      "Player Name": "Ｇｅｒｍａｎｉａ",
+      "Games Won": 4,
+      "Games Lost": 5,
+      "Kills": 38,
+      "Deaths": 5,
+      "Score": 804,
+      "Skin": 39,
+      "Rank": 5
+    },
+    {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
       "Games Won": 18,
@@ -58,7 +69,7 @@
       "Deaths": 64,
       "Score": 742,
       "Skin": 32,
-      "Rank": 5
+      "Rank": 6
     },
     {
       "Account ID": "8EF430F7DFE9233F",
@@ -69,18 +80,18 @@
       "Deaths": 8,
       "Score": 741,
       "Skin": 0,
-      "Rank": 6
+      "Rank": 7
     },
     {
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
       "Games Won": 38,
-      "Games Lost": 36,
+      "Games Lost": 37,
       "Kills": 653,
-      "Deaths": 95,
-      "Score": 738,
+      "Deaths": 96,
+      "Score": 730,
       "Skin": 75,
-      "Rank": 7
+      "Rank": 8
     },
     {
       "Account ID": "65B41DADC9A88720",
@@ -91,7 +102,7 @@
       "Deaths": 22,
       "Score": 716,
       "Skin": 4,
-      "Rank": 8
+      "Rank": 9
     },
     {
       "Account ID": "96CA6AEAB4D59DB",
@@ -102,18 +113,18 @@
       "Deaths": 21,
       "Score": 651,
       "Skin": 49,
-      "Rank": 9
+      "Rank": 10
     },
     {
       "Account ID": "1BBBBCC2E57236C3",
       "Player Name": "Dolgoon",
-      "Games Won": 5,
-      "Games Lost": 16,
-      "Kills": 196,
-      "Deaths": 32,
-      "Score": 636,
+      "Games Won": 8,
+      "Games Lost": 17,
+      "Kills": 239,
+      "Deaths": 40,
+      "Score": 629,
       "Skin": 5,
-      "Rank": 10
+      "Rank": 11
     },
     {
       "Account ID": "20A2AAEAC7C7634A",
@@ -124,40 +135,40 @@
       "Deaths": 5,
       "Score": 522,
       "Skin": 2,
-      "Rank": 11
+      "Rank": 12
     },
     {
       "Account ID": "36249106B641EFA4",
       "Player Name": "hungkop",
-      "Games Won": 9,
-      "Games Lost": 22,
-      "Kills": 264,
-      "Deaths": 60,
-      "Score": 469,
+      "Games Won": 11,
+      "Games Lost": 26,
+      "Kills": 327,
+      "Deaths": 68,
+      "Score": 510,
       "Skin": 90,
-      "Rank": 12
+      "Rank": 13
     },
     {
       "Account ID": "EEBD09CD088060AB",
       "Player Name": "PaP1s",
-      "Games Won": 5,
+      "Games Won": 6,
       "Games Lost": 4,
-      "Kills": 98,
-      "Deaths": 25,
-      "Score": 447,
+      "Kills": 143,
+      "Deaths": 35,
+      "Score": 468,
       "Skin": 2,
-      "Rank": 13
+      "Rank": 14
     },
     {
-      "Account ID": "E2E34ADB336883E5",
-      "Player Name": "Luxdz",
-      "Games Won": 11,
-      "Games Lost": 9,
-      "Kills": 314,
-      "Deaths": 87,
-      "Score": 415,
-      "Skin": 92,
-      "Rank": 14
+      "Account ID": "579A17105156C3D6",
+      "Player Name": "oceantn12x",
+      "Games Won": 8,
+      "Games Lost": 7,
+      "Kills": 233,
+      "Deaths": 66,
+      "Score": 406,
+      "Skin": 0,
+      "Rank": 15
     },
     {
       "Account ID": "26F04D53B39F9050",
@@ -168,7 +179,18 @@
       "Deaths": 23,
       "Score": 394,
       "Skin": 90,
-      "Rank": 15
+      "Rank": 16
+    },
+    {
+      "Account ID": "E2E34ADB336883E5",
+      "Player Name": "Luxdz",
+      "Games Won": 13,
+      "Games Lost": 12,
+      "Kills": 353,
+      "Deaths": 103,
+      "Score": 394,
+      "Skin": 92,
+      "Rank": 17
     },
     {
       "Account ID": "7688F4197BAD69F4",
@@ -179,28 +201,6 @@
       "Deaths": 83,
       "Score": 384,
       "Skin": 90,
-      "Rank": 16
-    },
-    {
-      "Account ID": "AF846BBF6717F539",
-      "Player Name": "PPLAYER67XD",
-      "Games Won": 20,
-      "Games Lost": 12,
-      "Kills": 232,
-      "Deaths": 72,
-      "Score": 384,
-      "Skin": 90,
-      "Rank": 17
-    },
-    {
-      "Account ID": "427398D2482C568D",
-      "Player Name": "Vortexzzz",
-      "Games Won": 5,
-      "Games Lost": 1,
-      "Kills": 45,
-      "Deaths": 17,
-      "Score": 348,
-      "Skin": 80,
       "Rank": 18
     }
   ]
