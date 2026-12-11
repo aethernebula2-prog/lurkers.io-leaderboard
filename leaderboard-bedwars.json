@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-10T10:56:30.282899+00:00",
-  "lastUpdated": 1796900189722,
-  "cached": false,
+  "updatedAt": "2026-12-11T04:01:36.394285+00:00",
+  "lastUpdated": 1796961207614,
+  "cached": true,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -74,11 +74,11 @@
     {
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
-      "Games Won": 32,
-      "Games Lost": 29,
-      "Kills": 535,
-      "Deaths": 79,
-      "Score": 729,
+      "Games Won": 38,
+      "Games Lost": 36,
+      "Kills": 653,
+      "Deaths": 95,
+      "Score": 738,
       "Skin": 75,
       "Rank": 7
     },
@@ -94,14 +94,14 @@
       "Rank": 8
     },
     {
-      "Account ID": "E2E34ADB336883E5",
-      "Player Name": "Luxdz",
-      "Games Won": 7,
-      "Games Lost": 7,
-      "Kills": 194,
-      "Deaths": 33,
-      "Score": 637,
-      "Skin": 92,
+      "Account ID": "96CA6AEAB4D59DB",
+      "Player Name": "8ovexs",
+      "Games Won": 6,
+      "Games Lost": 2,
+      "Kills": 121,
+      "Deaths": 21,
+      "Score": 651,
+      "Skin": 49,
       "Rank": 9
     },
     {
@@ -116,37 +116,15 @@
       "Rank": 10
     },
     {
-      "Account ID": "96CA6AEAB4D59DB",
-      "Player Name": "8ovexs",
-      "Games Won": 5,
-      "Games Lost": 1,
-      "Kills": 58,
-      "Deaths": 12,
-      "Score": 566,
-      "Skin": 49,
-      "Rank": 11
-    },
-    {
       "Account ID": "20A2AAEAC7C7634A",
       "Player Name": "FDGSH",
       "Games Won": 5,
-      "Games Lost": 2,
+      "Games Lost": 3,
       "Kills": 23,
       "Deaths": 5,
-      "Score": 531,
+      "Score": 522,
       "Skin": 2,
-      "Rank": 12
-    },
-    {
-      "Account ID": "EEBD09CD088060AB",
-      "Player Name": "PaP1s",
-      "Games Won": 4,
-      "Games Lost": 3,
-      "Kills": 70,
-      "Deaths": 15,
-      "Score": 523,
-      "Skin": 2,
-      "Rank": 13
+      "Rank": 11
     },
     {
       "Account ID": "36249106B641EFA4",
@@ -154,9 +132,31 @@
       "Games Won": 9,
       "Games Lost": 22,
       "Kills": 264,
-      "Deaths": 59,
-      "Score": 476,
+      "Deaths": 60,
+      "Score": 469,
       "Skin": 90,
+      "Rank": 12
+    },
+    {
+      "Account ID": "EEBD09CD088060AB",
+      "Player Name": "PaP1s",
+      "Games Won": 5,
+      "Games Lost": 4,
+      "Kills": 98,
+      "Deaths": 25,
+      "Score": 447,
+      "Skin": 2,
+      "Rank": 13
+    },
+    {
+      "Account ID": "E2E34ADB336883E5",
+      "Player Name": "Luxdz",
+      "Games Won": 11,
+      "Games Lost": 9,
+      "Kills": 314,
+      "Deaths": 87,
+      "Score": 415,
+      "Skin": 92,
       "Rank": 14
     },
     {
@@ -184,11 +184,11 @@
     {
       "Account ID": "AF846BBF6717F539",
       "Player Name": "PPLAYER67XD",
-      "Games Won": 17,
+      "Games Won": 20,
       "Games Lost": 12,
-      "Kills": 203,
-      "Deaths": 69,
-      "Score": 352,
+      "Kills": 232,
+      "Deaths": 72,
+      "Score": 384,
       "Skin": 90,
       "Rank": 17
     },

@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-10T10:56:31.112459+00:00",
-  "lastUpdated": 1796900190512,
+  "updatedAt": "2026-12-11T04:01:37.079136+00:00",
+  "lastUpdated": 1796961696459,
   "cached": false,
   "players": [
     {
@@ -30,11 +30,11 @@
     {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
-      "Games Won": 10,
-      "Games Lost": 10,
-      "Kills": 204,
-      "Deaths": 21,
-      "Score": 1021,
+      "Games Won": 11,
+      "Games Lost": 12,
+      "Kills": 208,
+      "Deaths": 26,
+      "Score": 847,
       "Skin": 32,
       "Rank": 3
     },
@@ -57,19 +57,8 @@
       "Kills": 28,
       "Deaths": 5,
       "Score": 615,
-      "Skin": 0,
+      "Skin": 2,
       "Rank": 5
-    },
-    {
-      "Account ID": "87505AD9A7EF0A95",
-      "Player Name": "ofiara1985",
-      "Games Won": 5,
-      "Games Lost": 9,
-      "Kills": 102,
-      "Deaths": 21,
-      "Score": 521,
-      "Skin": 0,
-      "Rank": 6
     },
     {
       "Account ID": "891AEC8338452106",
@@ -80,18 +69,7 @@
       "Deaths": 57,
       "Score": 439,
       "Skin": 75,
-      "Rank": 7
-    },
-    {
-      "Account ID": "AF846BBF6717F539",
-      "Player Name": "PPLAYER67XD",
-      "Games Won": 3,
-      "Games Lost": 7,
-      "Kills": 187,
-      "Deaths": 48,
-      "Score": 419,
-      "Skin": 90,
-      "Rank": 8
+      "Rank": 6
     },
     {
       "Account ID": "A9FDD7F68B2AD494",
@@ -102,16 +80,38 @@
       "Deaths": 48,
       "Score": 406,
       "Skin": 8,
+      "Rank": 7
+    },
+    {
+      "Account ID": "AF846BBF6717F539",
+      "Player Name": "PPLAYER67XD",
+      "Games Won": 3,
+      "Games Lost": 8,
+      "Kills": 195,
+      "Deaths": 52,
+      "Score": 402,
+      "Skin": 90,
+      "Rank": 8
+    },
+    {
+      "Account ID": "87505AD9A7EF0A95",
+      "Player Name": "ofiara1985",
+      "Games Won": 5,
+      "Games Lost": 11,
+      "Kills": 104,
+      "Deaths": 28,
+      "Score": 402,
+      "Skin": 0,
       "Rank": 9
     },
     {
       "Account ID": "427398D2482C568D",
       "Player Name": "Vortexzzz",
       "Games Won": 7,
-      "Games Lost": 9,
+      "Games Lost": 10,
       "Kills": 122,
-      "Deaths": 36,
-      "Score": 382,
+      "Deaths": 38,
+      "Score": 362,
       "Skin": 80,
       "Rank": 10
     },
@@ -127,6 +127,17 @@
       "Rank": 11
     },
     {
+      "Account ID": "33A0C139547D2BA0",
+      "Player Name": "Perifo",
+      "Games Won": 2,
+      "Games Lost": 5,
+      "Kills": 25,
+      "Deaths": 9,
+      "Score": 306,
+      "Skin": 88,
+      "Rank": 12
+    },
+    {
       "Account ID": "711F0DC522C942F6",
       "Player Name": "BELLnuv",
       "Games Won": 5,
@@ -135,17 +146,6 @@
       "Deaths": 39,
       "Score": 285,
       "Skin": 92,
-      "Rank": 12
-    },
-    {
-      "Account ID": "18523C9F01361325",
-      "Player Name": "ＴＲＹＬＥＲＣ",
-      "Games Won": 6,
-      "Games Lost": 5,
-      "Kills": 60,
-      "Deaths": 26,
-      "Score": 285,
-      "Skin": 0,
       "Rank": 13
     },
     {
@@ -160,47 +160,47 @@
       "Rank": 14
     },
     {
-      "Account ID": "1B1AC92E26EF59A9",
-      "Player Name": "MrCoffin",
-      "Games Won": 23,
-      "Games Lost": 44,
-      "Kills": 731,
-      "Deaths": 384,
-      "Score": 224,
-      "Skin": 87,
+      "Account ID": "18523C9F01361325",
+      "Player Name": "ＴＲＹＬＥＲＣ",
+      "Games Won": 6,
+      "Games Lost": 6,
+      "Kills": 61,
+      "Deaths": 29,
+      "Score": 260,
+      "Skin": 0,
       "Rank": 15
+    },
+    {
+      "Account ID": "76B6E4AE0ED605B8",
+      "Player Name": "Mrkabobman",
+      "Games Won": 3,
+      "Games Lost": 3,
+      "Kills": 15,
+      "Deaths": 8,
+      "Score": 237,
+      "Skin": 88,
+      "Rank": 16
     },
     {
       "Account ID": "E0CD97A2FA36D8E0",
       "Player Name": "minisniiper2",
       "Games Won": 5,
-      "Games Lost": 5,
-      "Kills": 103,
-      "Deaths": 62,
-      "Score": 216,
-      "Skin": 0,
-      "Rank": 16
-    },
-    {
-      "Account ID": "88F23DEAD3F51703",
-      "Player Name": "NEYMAR3422",
-      "Games Won": 3,
-      "Games Lost": 5,
-      "Kills": 7,
-      "Deaths": 4,
-      "Score": 212,
+      "Games Lost": 6,
+      "Kills": 121,
+      "Deaths": 65,
+      "Score": 231,
       "Skin": 0,
       "Rank": 17
     },
     {
-      "Account ID": "DBE4953D547EB4CE",
-      "Player Name": "Helloeveryone11222333",
-      "Games Won": 21,
-      "Games Lost": 16,
-      "Kills": 407,
-      "Deaths": 263,
-      "Score": 211,
-      "Skin": 2,
+      "Account ID": "1B1AC92E26EF59A9",
+      "Player Name": "MrCoffin",
+      "Games Won": 24,
+      "Games Lost": 47,
+      "Kills": 731,
+      "Deaths": 386,
+      "Score": 223,
+      "Skin": 87,
       "Rank": 18
     }
   ]
