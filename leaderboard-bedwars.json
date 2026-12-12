@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-11T21:32:54.904152+00:00",
-  "lastUpdated": 1797024774217,
-  "cached": false,
+  "updatedAt": "2026-12-12T11:35:08.331136+00:00",
+  "lastUpdated": 1797075005451,
+  "cached": true,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -105,17 +105,6 @@
       "Rank": 9
     },
     {
-      "Account ID": "96CA6AEAB4D59DB",
-      "Player Name": "8ovexs",
-      "Games Won": 6,
-      "Games Lost": 2,
-      "Kills": 121,
-      "Deaths": 21,
-      "Score": 651,
-      "Skin": 49,
-      "Rank": 10
-    },
-    {
       "Account ID": "1BBBBCC2E57236C3",
       "Player Name": "Dolgoon",
       "Games Won": 8,
@@ -124,7 +113,29 @@
       "Deaths": 40,
       "Score": 629,
       "Skin": 5,
+      "Rank": 10
+    },
+    {
+      "Account ID": "96CA6AEAB4D59DB",
+      "Player Name": "8ovexs",
+      "Games Won": 6,
+      "Games Lost": 2,
+      "Kills": 176,
+      "Deaths": 33,
+      "Score": 608,
+      "Skin": 49,
       "Rank": 11
+    },
+    {
+      "Account ID": "6978B52D92938CA4",
+      "Player Name": "Hayun06VN",
+      "Games Won": 2,
+      "Games Lost": 8,
+      "Kills": 79,
+      "Deaths": 14,
+      "Score": 584,
+      "Skin": 0,
+      "Rank": 12
     },
     {
       "Account ID": "20A2AAEAC7C7634A",
@@ -135,51 +146,29 @@
       "Deaths": 5,
       "Score": 522,
       "Skin": 2,
-      "Rank": 12
-    },
-    {
-      "Account ID": "36249106B641EFA4",
-      "Player Name": "hungkop",
-      "Games Won": 11,
-      "Games Lost": 26,
-      "Kills": 327,
-      "Deaths": 68,
-      "Score": 510,
-      "Skin": 90,
       "Rank": 13
     },
     {
       "Account ID": "EEBD09CD088060AB",
       "Player Name": "PaP1s",
-      "Games Won": 6,
-      "Games Lost": 4,
-      "Kills": 143,
-      "Deaths": 35,
-      "Score": 468,
+      "Games Won": 8,
+      "Games Lost": 6,
+      "Kills": 228,
+      "Deaths": 53,
+      "Score": 487,
       "Skin": 2,
       "Rank": 14
     },
     {
-      "Account ID": "579A17105156C3D6",
-      "Player Name": "oceantn12x",
-      "Games Won": 8,
-      "Games Lost": 7,
-      "Kills": 233,
-      "Deaths": 66,
-      "Score": 406,
-      "Skin": 0,
+      "Account ID": "36249106B641EFA4",
+      "Player Name": "hungkop",
+      "Games Won": 14,
+      "Games Lost": 28,
+      "Kills": 389,
+      "Deaths": 91,
+      "Score": 460,
+      "Skin": 91,
       "Rank": 15
-    },
-    {
-      "Account ID": "26F04D53B39F9050",
-      "Player Name": "ARRozc0nLEchexD",
-      "Games Won": 2,
-      "Games Lost": 10,
-      "Kills": 87,
-      "Deaths": 23,
-      "Score": 394,
-      "Skin": 90,
-      "Rank": 16
     },
     {
       "Account ID": "E2E34ADB336883E5",
@@ -190,7 +179,7 @@
       "Deaths": 103,
       "Score": 394,
       "Skin": 92,
-      "Rank": 17
+      "Rank": 16
     },
     {
       "Account ID": "7688F4197BAD69F4",
@@ -200,6 +189,17 @@
       "Kills": 276,
       "Deaths": 83,
       "Score": 384,
+      "Skin": 90,
+      "Rank": 17
+    },
+    {
+      "Account ID": "26F04D53B39F9050",
+      "Player Name": "ARRozc0nLEchexD",
+      "Games Won": 2,
+      "Games Lost": 10,
+      "Kills": 87,
+      "Deaths": 24,
+      "Score": 379,
       "Skin": 90,
       "Rank": 18
     }
