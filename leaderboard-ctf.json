@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-12T11:35:08.953851+00:00",
-  "lastUpdated": 1797075308384,
+  "updatedAt": "2026-12-13T03:29:08.916046+00:00",
+  "lastUpdated": 1797132548251,
   "cached": false,
   "players": [
     {
@@ -30,24 +30,13 @@
     {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
-      "Games Won": 18,
-      "Games Lost": 15,
-      "Kills": 356,
-      "Deaths": 40,
-      "Score": 944,
+      "Games Won": 21,
+      "Games Lost": 17,
+      "Kills": 401,
+      "Deaths": 51,
+      "Score": 841,
       "Skin": 32,
       "Rank": 3
-    },
-    {
-      "Account ID": "F9DAB58869743B7E",
-      "Player Name": "centuryegg",
-      "Games Won": 7,
-      "Games Lost": 8,
-      "Kills": 294,
-      "Deaths": 50,
-      "Score": 634,
-      "Skin": 79,
-      "Rank": 4
     },
     {
       "Account ID": "1EEA4A65BD99F437",
@@ -58,29 +47,29 @@
       "Deaths": 5,
       "Score": 615,
       "Skin": 2,
-      "Rank": 5
+      "Rank": 4
     },
     {
-      "Account ID": "8DEC69854628F7AC",
-      "Player Name": "世一嘉豪喷",
-      "Games Won": 3,
-      "Games Lost": 3,
-      "Kills": 47,
-      "Deaths": 10,
-      "Score": 520,
-      "Skin": 61,
-      "Rank": 6
+      "Account ID": "F9DAB58869743B7E",
+      "Player Name": "centuryegg",
+      "Games Won": 8,
+      "Games Lost": 8,
+      "Kills": 320,
+      "Deaths": 57,
+      "Score": 611,
+      "Skin": 79,
+      "Rank": 5
     },
     {
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
       "Games Won": 13,
-      "Games Lost": 14,
-      "Kills": 223,
-      "Deaths": 57,
-      "Score": 439,
+      "Games Lost": 16,
+      "Kills": 231,
+      "Deaths": 61,
+      "Score": 423,
       "Skin": 75,
-      "Rank": 7
+      "Rank": 6
     },
     {
       "Account ID": "87505AD9A7EF0A95",
@@ -91,7 +80,7 @@
       "Deaths": 28,
       "Score": 402,
       "Skin": 0,
-      "Rank": 8
+      "Rank": 7
     },
     {
       "Account ID": "A9FDD7F68B2AD494",
@@ -102,18 +91,18 @@
       "Deaths": 50,
       "Score": 400,
       "Skin": 8,
-      "Rank": 9
+      "Rank": 8
     },
     {
-      "Account ID": "AF846BBF6717F539",
-      "Player Name": "xXJUGADORXx",
+      "Account ID": "8DEC69854628F7AC",
+      "Player Name": "世一嘉豪喷",
       "Games Won": 3,
-      "Games Lost": 9,
-      "Kills": 195,
-      "Deaths": 54,
-      "Score": 386,
-      "Skin": 86,
-      "Rank": 10
+      "Games Lost": 4,
+      "Kills": 54,
+      "Deaths": 16,
+      "Score": 380,
+      "Skin": 13,
+      "Rank": 9
     },
     {
       "Account ID": "427398D2482C568D",
@@ -124,7 +113,29 @@
       "Deaths": 38,
       "Score": 362,
       "Skin": 80,
+      "Rank": 10
+    },
+    {
+      "Account ID": "AF846BBF6717F539",
+      "Player Name": "xXJUGADORXx",
+      "Games Won": 3,
+      "Games Lost": 10,
+      "Kills": 198,
+      "Deaths": 59,
+      "Score": 358,
+      "Skin": 86,
       "Rank": 11
+    },
+    {
+      "Account ID": "21594B4669D23270",
+      "Player Name": "DuDuELmasCAPITO",
+      "Games Won": 4,
+      "Games Lost": 5,
+      "Kills": 98,
+      "Deaths": 32,
+      "Score": 350,
+      "Skin": 92,
+      "Rank": 12
     },
     {
       "Account ID": "3CE0911D365503CE",
@@ -135,7 +146,7 @@
       "Deaths": 23,
       "Score": 310,
       "Skin": 90,
-      "Rank": 12
+      "Rank": 13
     },
     {
       "Account ID": "711F0DC522C942F6",
@@ -146,7 +157,7 @@
       "Deaths": 39,
       "Score": 285,
       "Skin": 92,
-      "Rank": 13
+      "Rank": 14
     },
     {
       "Account ID": "1AE730D03D553A92",
@@ -156,18 +167,7 @@
       "Kills": 34,
       "Deaths": 12,
       "Score": 283,
-      "Skin": 87,
-      "Rank": 14
-    },
-    {
-      "Account ID": "E1A5CECEFC5F4469",
-      "Player Name": "l2501",
-      "Games Won": 1,
-      "Games Lost": 5,
-      "Kills": 34,
-      "Deaths": 13,
-      "Score": 278,
-      "Skin": 0,
+      "Skin": 69,
       "Rank": 15
     },
     {
@@ -182,6 +182,17 @@
       "Rank": 16
     },
     {
+      "Account ID": "E1A5CECEFC5F4469",
+      "Player Name": "l2501",
+      "Games Won": 1,
+      "Games Lost": 6,
+      "Kills": 34,
+      "Deaths": 14,
+      "Score": 257,
+      "Skin": 0,
+      "Rank": 17
+    },
+    {
       "Account ID": "18523C9F01361325",
       "Player Name": "ＴＲＹＬＥＲＣ",
       "Games Won": 6,
@@ -190,17 +201,6 @@
       "Deaths": 33,
       "Score": 227,
       "Skin": 0,
-      "Rank": 17
-    },
-    {
-      "Account ID": "1B1AC92E26EF59A9",
-      "Player Name": "MrCoffin",
-      "Games Won": 25,
-      "Games Lost": 49,
-      "Kills": 741,
-      "Deaths": 399,
-      "Score": 219,
-      "Skin": 87,
       "Rank": 18
     }
   ]

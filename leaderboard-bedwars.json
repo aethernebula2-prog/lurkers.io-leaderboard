@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-12T11:35:08.331136+00:00",
-  "lastUpdated": 1797075005451,
-  "cached": true,
+  "updatedAt": "2026-12-13T03:29:08.148109+00:00",
+  "lastUpdated": 1797132547555,
+  "cached": false,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -28,6 +28,17 @@
       "Rank": 2
     },
     {
+      "Account ID": "F3FD416F8790BC92",
+      "Player Name": "EvelynnDrago",
+      "Games Won": 1,
+      "Games Lost": 5,
+      "Kills": 44,
+      "Deaths": 4,
+      "Score": 1116,
+      "Skin": 0,
+      "Rank": 3
+    },
+    {
       "Account ID": "793E057A197FF603",
       "Player Name": "Tamari",
       "Games Won": 8,
@@ -36,7 +47,7 @@
       "Deaths": 15,
       "Score": 1102,
       "Skin": 0,
-      "Rank": 3
+      "Rank": 4
     },
     {
       "Account ID": "E89F172F48FA9468",
@@ -47,18 +58,40 @@
       "Deaths": 19,
       "Score": 971,
       "Skin": 86,
-      "Rank": 4
+      "Rank": 5
+    },
+    {
+      "Account ID": "45C5D09782B98018",
+      "Player Name": "number3",
+      "Games Won": 5,
+      "Games Lost": 6,
+      "Kills": 54,
+      "Deaths": 6,
+      "Score": 945,
+      "Skin": 0,
+      "Rank": 6
     },
     {
       "Account ID": "DDAD35B3119D31BC",
       "Player Name": "Ｇｅｒｍａｎｉａ",
       "Games Won": 4,
-      "Games Lost": 5,
+      "Games Lost": 6,
       "Kills": 38,
       "Deaths": 5,
-      "Score": 804,
+      "Score": 800,
       "Skin": 39,
-      "Rank": 5
+      "Rank": 7
+    },
+    {
+      "Account ID": "891AEC8338452106",
+      "Player Name": "hueto2",
+      "Games Won": 41,
+      "Games Lost": 39,
+      "Kills": 687,
+      "Deaths": 99,
+      "Score": 745,
+      "Skin": 75,
+      "Rank": 8
     },
     {
       "Account ID": "3AEB08EEAFF1B9DC",
@@ -69,7 +102,7 @@
       "Deaths": 64,
       "Score": 742,
       "Skin": 32,
-      "Rank": 6
+      "Rank": 9
     },
     {
       "Account ID": "8EF430F7DFE9233F",
@@ -80,18 +113,18 @@
       "Deaths": 8,
       "Score": 741,
       "Skin": 0,
-      "Rank": 7
+      "Rank": 10
     },
     {
-      "Account ID": "891AEC8338452106",
-      "Player Name": "hueto2",
-      "Games Won": 38,
-      "Games Lost": 37,
-      "Kills": 653,
-      "Deaths": 96,
-      "Score": 730,
-      "Skin": 75,
-      "Rank": 8
+      "Account ID": "6978B52D92938CA4",
+      "Player Name": "Hayun06VN",
+      "Games Won": 3,
+      "Games Lost": 10,
+      "Kills": 118,
+      "Deaths": 17,
+      "Score": 717,
+      "Skin": 0,
+      "Rank": 11
     },
     {
       "Account ID": "65B41DADC9A88720",
@@ -102,40 +135,29 @@
       "Deaths": 22,
       "Score": 716,
       "Skin": 4,
-      "Rank": 9
+      "Rank": 12
     },
     {
       "Account ID": "1BBBBCC2E57236C3",
       "Player Name": "Dolgoon",
-      "Games Won": 8,
-      "Games Lost": 17,
-      "Kills": 239,
-      "Deaths": 40,
-      "Score": 629,
+      "Games Won": 10,
+      "Games Lost": 19,
+      "Kills": 245,
+      "Deaths": 43,
+      "Score": 604,
       "Skin": 5,
-      "Rank": 10
+      "Rank": 13
     },
     {
       "Account ID": "96CA6AEAB4D59DB",
       "Player Name": "8ovexs",
-      "Games Won": 6,
-      "Games Lost": 2,
-      "Kills": 176,
-      "Deaths": 33,
-      "Score": 608,
+      "Games Won": 9,
+      "Games Lost": 4,
+      "Kills": 215,
+      "Deaths": 45,
+      "Score": 547,
       "Skin": 49,
-      "Rank": 11
-    },
-    {
-      "Account ID": "6978B52D92938CA4",
-      "Player Name": "Hayun06VN",
-      "Games Won": 2,
-      "Games Lost": 8,
-      "Kills": 79,
-      "Deaths": 14,
-      "Score": 584,
-      "Skin": 0,
-      "Rank": 12
+      "Rank": 14
     },
     {
       "Account ID": "20A2AAEAC7C7634A",
@@ -146,18 +168,7 @@
       "Deaths": 5,
       "Score": 522,
       "Skin": 2,
-      "Rank": 13
-    },
-    {
-      "Account ID": "EEBD09CD088060AB",
-      "Player Name": "PaP1s",
-      "Games Won": 8,
-      "Games Lost": 6,
-      "Kills": 228,
-      "Deaths": 53,
-      "Score": 487,
-      "Skin": 2,
-      "Rank": 14
+      "Rank": 15
     },
     {
       "Account ID": "36249106B641EFA4",
@@ -168,7 +179,18 @@
       "Deaths": 91,
       "Score": 460,
       "Skin": 91,
-      "Rank": 15
+      "Rank": 16
+    },
+    {
+      "Account ID": "EEBD09CD088060AB",
+      "Player Name": "PaP1s",
+      "Games Won": 9,
+      "Games Lost": 7,
+      "Kills": 239,
+      "Deaths": 62,
+      "Score": 441,
+      "Skin": 2,
+      "Rank": 17
     },
     {
       "Account ID": "E2E34ADB336883E5",
@@ -179,28 +201,6 @@
       "Deaths": 103,
       "Score": 394,
       "Skin": 92,
-      "Rank": 16
-    },
-    {
-      "Account ID": "7688F4197BAD69F4",
-      "Player Name": "Kaloz110",
-      "Games Won": 16,
-      "Games Lost": 15,
-      "Kills": 276,
-      "Deaths": 83,
-      "Score": 384,
-      "Skin": 90,
-      "Rank": 17
-    },
-    {
-      "Account ID": "26F04D53B39F9050",
-      "Player Name": "ARRozc0nLEchexD",
-      "Games Won": 2,
-      "Games Lost": 10,
-      "Kills": 87,
-      "Deaths": 24,
-      "Score": 379,
-      "Skin": 90,
       "Rank": 18
     }
   ]
