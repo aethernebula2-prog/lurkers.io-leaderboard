@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-13T18:36:59.136829+00:00",
-  "lastUpdated": 1797187018525,
+  "updatedAt": "2026-12-14T08:21:26.147801+00:00",
+  "lastUpdated": 1797236485561,
   "cached": false,
   "players": [
     {
@@ -28,6 +28,17 @@
       "Rank": 2
     },
     {
+      "Account ID": "1EEA4A65BD99F437",
+      "Player Name": "denied",
+      "Games Won": 5,
+      "Games Lost": 4,
+      "Kills": 51,
+      "Deaths": 6,
+      "Score": 905,
+      "Skin": 2,
+      "Rank": 3
+    },
+    {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
       "Games Won": 21,
@@ -36,17 +47,6 @@
       "Deaths": 51,
       "Score": 841,
       "Skin": 32,
-      "Rank": 3
-    },
-    {
-      "Account ID": "1EEA4A65BD99F437",
-      "Player Name": "denied",
-      "Games Won": 5,
-      "Games Lost": 4,
-      "Kills": 28,
-      "Deaths": 5,
-      "Score": 615,
-      "Skin": 2,
       "Rank": 4
     },
     {
@@ -119,10 +119,10 @@
       "Account ID": "A9FDD7F68B2AD494",
       "Player Name": "243601978",
       "Games Won": 3,
-      "Games Lost": 4,
-      "Kills": 195,
-      "Deaths": 60,
-      "Score": 367,
+      "Games Lost": 6,
+      "Kills": 208,
+      "Deaths": 63,
+      "Score": 363,
       "Skin": 8,
       "Rank": 11
     },
@@ -195,10 +195,10 @@
     {
       "Account ID": "E1A5CECEFC5F4469",
       "Player Name": "l2501",
-      "Games Won": 1,
-      "Games Lost": 6,
-      "Kills": 34,
-      "Deaths": 14,
+      "Games Won": 2,
+      "Games Lost": 8,
+      "Kills": 38,
+      "Deaths": 16,
       "Score": 257,
       "Skin": 0,
       "Rank": 18

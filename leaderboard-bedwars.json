@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-13T18:36:58.483472+00:00",
-  "lastUpdated": 1797186812889,
-  "cached": true,
+  "updatedAt": "2026-12-14T08:21:25.481020+00:00",
+  "lastUpdated": 1797236484928,
+  "cached": false,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -50,17 +50,6 @@
       "Rank": 4
     },
     {
-      "Account ID": "DDAD35B3119D31BC",
-      "Player Name": "Ｇｅｒｍａｎｉａ",
-      "Games Won": 5,
-      "Games Lost": 6,
-      "Kills": 49,
-      "Deaths": 5,
-      "Score": 1025,
-      "Skin": 39,
-      "Rank": 5
-    },
-    {
       "Account ID": "C1B852A2AFD3046",
       "Player Name": "FarmerCletuesEvel",
       "Games Won": 4,
@@ -69,7 +58,7 @@
       "Deaths": 2,
       "Score": 1016,
       "Skin": 0,
-      "Rank": 6
+      "Rank": 5
     },
     {
       "Account ID": "E89F172F48FA9468",
@@ -80,7 +69,7 @@
       "Deaths": 19,
       "Score": 971,
       "Skin": 86,
-      "Rank": 7
+      "Rank": 6
     },
     {
       "Account ID": "45C5D09782B98018",
@@ -91,18 +80,18 @@
       "Deaths": 6,
       "Score": 945,
       "Skin": 0,
-      "Rank": 8
+      "Rank": 7
     },
     {
-      "Account ID": "6978B52D92938CA4",
-      "Player Name": "Hayun06VN",
-      "Games Won": 4,
-      "Games Lost": 13,
-      "Kills": 171,
-      "Deaths": 23,
-      "Score": 767,
-      "Skin": 0,
-      "Rank": 9
+      "Account ID": "DDAD35B3119D31BC",
+      "Player Name": "Ｇｅｒｍａｎｉａ",
+      "Games Won": 5,
+      "Games Lost": 6,
+      "Kills": 49,
+      "Deaths": 6,
+      "Score": 862,
+      "Skin": 39,
+      "Rank": 8
     },
     {
       "Account ID": "3AEB08EEAFF1B9DC",
@@ -113,7 +102,7 @@
       "Deaths": 64,
       "Score": 742,
       "Skin": 32,
-      "Rank": 10
+      "Rank": 9
     },
     {
       "Account ID": "8EF430F7DFE9233F",
@@ -124,7 +113,7 @@
       "Deaths": 8,
       "Score": 741,
       "Skin": 0,
-      "Rank": 11
+      "Rank": 10
     },
     {
       "Account ID": "891AEC8338452106",
@@ -135,7 +124,7 @@
       "Deaths": 100,
       "Score": 738,
       "Skin": 75,
-      "Rank": 12
+      "Rank": 11
     },
     {
       "Account ID": "65B41DADC9A88720",
@@ -146,6 +135,17 @@
       "Deaths": 22,
       "Score": 716,
       "Skin": 4,
+      "Rank": 12
+    },
+    {
+      "Account ID": "6978B52D92938CA4",
+      "Player Name": "Hayun06VN",
+      "Games Won": 8,
+      "Games Lost": 14,
+      "Kills": 215,
+      "Deaths": 34,
+      "Score": 668,
+      "Skin": 0,
       "Rank": 13
     },
     {
