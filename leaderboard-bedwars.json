@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-16T12:57:40.875001+00:00",
-  "lastUpdated": 1797425514952,
-  "cached": true,
+  "updatedAt": "2026-12-16T21:29:37.268451+00:00",
+  "lastUpdated": 1797456576417,
+  "cached": false,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -83,17 +83,6 @@
       "Rank": 7
     },
     {
-      "Account ID": "83AC6126D8EDC728",
-      "Player Name": "FarmerEve",
-      "Games Won": 5,
-      "Games Lost": 6,
-      "Kills": 191,
-      "Deaths": 27,
-      "Score": 752,
-      "Skin": 2,
-      "Rank": 8
-    },
-    {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
       "Games Won": 18,
@@ -102,7 +91,7 @@
       "Deaths": 64,
       "Score": 742,
       "Skin": 32,
-      "Rank": 9
+      "Rank": 8
     },
     {
       "Account ID": "8EF430F7DFE9233F",
@@ -113,7 +102,7 @@
       "Deaths": 8,
       "Score": 741,
       "Skin": 0,
-      "Rank": 10
+      "Rank": 9
     },
     {
       "Account ID": "C1B852A2AFD3046",
@@ -124,7 +113,7 @@
       "Deaths": 3,
       "Score": 723,
       "Skin": 0,
-      "Rank": 11
+      "Rank": 10
     },
     {
       "Account ID": "65B41DADC9A88720",
@@ -135,7 +124,7 @@
       "Deaths": 22,
       "Score": 716,
       "Skin": 4,
-      "Rank": 12
+      "Rank": 11
     },
     {
       "Account ID": "891AEC8338452106",
@@ -146,6 +135,17 @@
       "Deaths": 110,
       "Score": 707,
       "Skin": 75,
+      "Rank": 12
+    },
+    {
+      "Account ID": "83AC6126D8EDC728",
+      "Player Name": "FarmerEve",
+      "Games Won": 5,
+      "Games Lost": 7,
+      "Kills": 191,
+      "Deaths": 29,
+      "Score": 700,
+      "Skin": 2,
       "Rank": 13
     },
     {
@@ -182,17 +182,6 @@
       "Rank": 16
     },
     {
-      "Account ID": "96CA6AEAB4D59DB",
-      "Player Name": "8ovexs",
-      "Games Won": 10,
-      "Games Lost": 5,
-      "Kills": 216,
-      "Deaths": 47,
-      "Score": 526,
-      "Skin": 49,
-      "Rank": 17
-    },
-    {
       "Account ID": "20A2AAEAC7C7634A",
       "Player Name": "FDGSH",
       "Games Won": 5,
@@ -201,6 +190,17 @@
       "Deaths": 5,
       "Score": 522,
       "Skin": 2,
+      "Rank": 17
+    },
+    {
+      "Account ID": "96CA6AEAB4D59DB",
+      "Player Name": "8ovexs",
+      "Games Won": 10,
+      "Games Lost": 6,
+      "Kills": 234,
+      "Deaths": 51,
+      "Score": 521,
+      "Skin": 49,
       "Rank": 18
     }
   ]

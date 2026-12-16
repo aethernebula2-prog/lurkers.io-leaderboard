@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-16T12:57:42.138798+00:00",
-  "lastUpdated": 1797425861595,
+  "updatedAt": "2026-12-16T21:29:38.904066+00:00",
+  "lastUpdated": 1797456578231,
   "cached": false,
   "players": [
     {
@@ -42,10 +42,10 @@
       "Account ID": "E340F1474433376A",
       "Player Name": "Grumpy",
       "Games Won": 6,
-      "Games Lost": 10,
-      "Kills": 259,
+      "Games Lost": 11,
+      "Kills": 288,
       "Deaths": 27,
-      "Score": 996,
+      "Score": 1101,
       "Skin": 2,
       "Rank": 4
     },
@@ -74,11 +74,11 @@
     {
       "Account ID": "65B41DADC9A88720",
       "Player Name": "Alexandria",
-      "Games Won": 23,
+      "Games Won": 24,
       "Games Lost": 23,
-      "Kills": 1352,
-      "Deaths": 183,
-      "Score": 788,
+      "Kills": 1392,
+      "Deaths": 185,
+      "Score": 803,
       "Skin": 4,
       "Rank": 7
     },
@@ -105,17 +105,6 @@
       "Rank": 9
     },
     {
-      "Account ID": "3D52CCD78FE4738E",
-      "Player Name": "PassatB8",
-      "Games Won": 19,
-      "Games Lost": 49,
-      "Kills": 1387,
-      "Deaths": 248,
-      "Score": 587,
-      "Skin": 85,
-      "Rank": 10
-    },
-    {
       "Account ID": "8F9527E5C16CA143",
       "Player Name": "Tracolix",
       "Games Won": 4,
@@ -123,7 +112,18 @@
       "Kills": 400,
       "Deaths": 73,
       "Score": 587,
-      "Skin": 2,
+      "Skin": 84,
+      "Rank": 10
+    },
+    {
+      "Account ID": "3D52CCD78FE4738E",
+      "Player Name": "PassatB8",
+      "Games Won": 19,
+      "Games Lost": 50,
+      "Kills": 1389,
+      "Deaths": 252,
+      "Score": 578,
+      "Skin": 85,
       "Rank": 11
     },
     {
@@ -193,14 +193,14 @@
       "Rank": 17
     },
     {
-      "Account ID": "20D8E8B6077DB038",
-      "Player Name": "xKeto",
-      "Games Won": 1,
-      "Games Lost": 10,
-      "Kills": 58,
-      "Deaths": 12,
-      "Score": 492,
-      "Skin": 47,
+      "Account ID": "DFFA1297586EE434",
+      "Player Name": "Xx1KEYLOR1xX",
+      "Games Won": 5,
+      "Games Lost": 12,
+      "Kills": 445,
+      "Deaths": 97,
+      "Score": 488,
+      "Skin": 86,
       "Rank": 18
     }
   ]
