@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-15T05:50:24.437410+00:00",
-  "lastUpdated": 1797313285367,
-  "cached": true,
+  "updatedAt": "2026-12-16T01:42:38.200267+00:00",
+  "lastUpdated": 1797385357553,
+  "cached": false,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -17,6 +17,17 @@
       "Rank": 1
     },
     {
+      "Account ID": "A0C66336BB14FEED",
+      "Player Name": "lamuerte23451mm",
+      "Games Won": 4,
+      "Games Lost": 2,
+      "Kills": 59,
+      "Deaths": 2,
+      "Score": 3016,
+      "Skin": 0,
+      "Rank": 2
+    },
+    {
       "Account ID": "793E057A197FF603",
       "Player Name": "Tamari",
       "Games Won": 2,
@@ -25,7 +36,7 @@
       "Deaths": 3,
       "Score": 1061,
       "Skin": 0,
-      "Rank": 2
+      "Rank": 3
     },
     {
       "Account ID": "1EEA4A65BD99F437",
@@ -36,7 +47,7 @@
       "Deaths": 6,
       "Score": 905,
       "Skin": 0,
-      "Rank": 3
+      "Rank": 4
     },
     {
       "Account ID": "3AEB08EEAFF1B9DC",
@@ -47,7 +58,7 @@
       "Deaths": 51,
       "Score": 841,
       "Skin": 32,
-      "Rank": 4
+      "Rank": 5
     },
     {
       "Account ID": "F9DAB58869743B7E",
@@ -58,7 +69,7 @@
       "Deaths": 57,
       "Score": 611,
       "Skin": 79,
-      "Rank": 5
+      "Rank": 6
     },
     {
       "Account ID": "1BBBBCC2E57236C3",
@@ -69,7 +80,7 @@
       "Deaths": 7,
       "Score": 588,
       "Skin": 5,
-      "Rank": 6
+      "Rank": 7
     },
     {
       "Account ID": "891AEC8338452106",
@@ -77,10 +88,10 @@
       "Games Won": 13,
       "Games Lost": 16,
       "Kills": 233,
-      "Deaths": 62,
-      "Score": 420,
+      "Deaths": 63,
+      "Score": 414,
       "Skin": 75,
-      "Rank": 7
+      "Rank": 8
     },
     {
       "Account ID": "87505AD9A7EF0A95",
@@ -91,17 +102,6 @@
       "Deaths": 28,
       "Score": 402,
       "Skin": 0,
-      "Rank": 8
-    },
-    {
-      "Account ID": "21594B4669D23270",
-      "Player Name": "DuDuELmasCAPITO",
-      "Games Won": 4,
-      "Games Lost": 7,
-      "Kills": 124,
-      "Deaths": 36,
-      "Score": 380,
-      "Skin": 92,
       "Rank": 9
     },
     {
@@ -116,6 +116,17 @@
       "Rank": 10
     },
     {
+      "Account ID": "21594B4669D23270",
+      "Player Name": "DuDuELmasCAPITO",
+      "Games Won": 5,
+      "Games Lost": 7,
+      "Kills": 124,
+      "Deaths": 37,
+      "Score": 376,
+      "Skin": 92,
+      "Rank": 11
+    },
+    {
       "Account ID": "A9FDD7F68B2AD494",
       "Player Name": "243601978",
       "Games Won": 3,
@@ -124,7 +135,7 @@
       "Deaths": 63,
       "Score": 363,
       "Skin": 8,
-      "Rank": 11
+      "Rank": 12
     },
     {
       "Account ID": "427398D2482C568D",
@@ -135,29 +146,29 @@
       "Deaths": 38,
       "Score": 362,
       "Skin": 80,
-      "Rank": 12
+      "Rank": 13
     },
     {
       "Account ID": "AF846BBF6717F539",
       "Player Name": "xXJUGADORXx",
-      "Games Won": 3,
-      "Games Lost": 12,
-      "Kills": 206,
-      "Deaths": 62,
-      "Score": 352,
+      "Games Won": 5,
+      "Games Lost": 15,
+      "Kills": 222,
+      "Deaths": 68,
+      "Score": 351,
       "Skin": 86,
-      "Rank": 13
+      "Rank": 14
     },
     {
       "Account ID": "3CE0911D365503CE",
-      "Player Name": "XTXPERS0XTX",
+      "Player Name": "XPERS0X",
       "Games Won": 6,
       "Games Lost": 4,
       "Kills": 57,
       "Deaths": 24,
       "Score": 297,
       "Skin": 90,
-      "Rank": 14
+      "Rank": 15
     },
     {
       "Account ID": "711F0DC522C942F6",
@@ -168,7 +179,7 @@
       "Deaths": 39,
       "Score": 285,
       "Skin": 92,
-      "Rank": 15
+      "Rank": 16
     },
     {
       "Account ID": "1AE730D03D553A92",
@@ -179,7 +190,7 @@
       "Deaths": 12,
       "Score": 283,
       "Skin": 69,
-      "Rank": 16
+      "Rank": 17
     },
     {
       "Account ID": "33A0C139547D2BA0",
@@ -190,17 +201,6 @@
       "Deaths": 14,
       "Score": 260,
       "Skin": 88,
-      "Rank": 17
-    },
-    {
-      "Account ID": "E1A5CECEFC5F4469",
-      "Player Name": "l2501",
-      "Games Won": 2,
-      "Games Lost": 8,
-      "Kills": 38,
-      "Deaths": 16,
-      "Score": 257,
-      "Skin": 0,
       "Rank": 18
     }
   ]

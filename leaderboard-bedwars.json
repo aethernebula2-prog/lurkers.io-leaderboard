@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-15T05:50:24.324751+00:00",
-  "lastUpdated": 1797313365407,
+  "updatedAt": "2026-12-16T01:42:37.492388+00:00",
+  "lastUpdated": 1797385226029,
   "cached": true,
   "players": [
     {
@@ -83,6 +83,17 @@
       "Rank": 7
     },
     {
+      "Account ID": "83AC6126D8EDC728",
+      "Player Name": "FarmerEve",
+      "Games Won": 5,
+      "Games Lost": 6,
+      "Kills": 184,
+      "Deaths": 26,
+      "Score": 753,
+      "Skin": 2,
+      "Rank": 8
+    },
+    {
       "Account ID": "3AEB08EEAFF1B9DC",
       "Player Name": "Tiameron",
       "Games Won": 18,
@@ -91,7 +102,7 @@
       "Deaths": 64,
       "Score": 742,
       "Skin": 32,
-      "Rank": 8
+      "Rank": 9
     },
     {
       "Account ID": "8EF430F7DFE9233F",
@@ -102,22 +113,11 @@
       "Deaths": 8,
       "Score": 741,
       "Skin": 0,
-      "Rank": 9
-    },
-    {
-      "Account ID": "891AEC8338452106",
-      "Player Name": "hueto2",
-      "Games Won": 44,
-      "Games Lost": 39,
-      "Kills": 708,
-      "Deaths": 103,
-      "Score": 740,
-      "Skin": 75,
       "Rank": 10
     },
     {
       "Account ID": "C1B852A2AFD3046",
-      "Player Name": "FarmerCletuesEvel",
+      "Player Name": "FarmerCletusEvel",
       "Games Won": 4,
       "Games Lost": 3,
       "Kills": 20,
@@ -138,15 +138,26 @@
       "Rank": 12
     },
     {
+      "Account ID": "891AEC8338452106",
+      "Player Name": "hueto2",
+      "Games Won": 48,
+      "Games Lost": 42,
+      "Kills": 721,
+      "Deaths": 109,
+      "Score": 714,
+      "Skin": 75,
+      "Rank": 13
+    },
+    {
       "Account ID": "6978B52D92938CA4",
       "Player Name": "Hayun06VN",
-      "Games Won": 8,
+      "Games Won": 9,
       "Games Lost": 14,
-      "Kills": 215,
-      "Deaths": 34,
-      "Score": 668,
+      "Kills": 243,
+      "Deaths": 39,
+      "Score": 662,
       "Skin": 0,
-      "Rank": 13
+      "Rank": 14
     },
     {
       "Account ID": "1BBBBCC2E57236C3",
@@ -157,18 +168,18 @@
       "Deaths": 54,
       "Score": 616,
       "Skin": 5,
-      "Rank": 14
+      "Rank": 15
     },
     {
       "Account ID": "BF718E60810ECA93",
       "Player Name": "xSaparata",
-      "Games Won": 14,
-      "Games Lost": 10,
-      "Kills": 100,
-      "Deaths": 18,
-      "Score": 613,
-      "Skin": 75,
-      "Rank": 15
+      "Games Won": 16,
+      "Games Lost": 11,
+      "Kills": 139,
+      "Deaths": 26,
+      "Score": 593,
+      "Skin": 90,
+      "Rank": 16
     },
     {
       "Account ID": "96CA6AEAB4D59DB",
@@ -178,8 +189,8 @@
       "Kills": 216,
       "Deaths": 47,
       "Score": 526,
-      "Skin": 77,
-      "Rank": 16
+      "Skin": 49,
+      "Rank": 17
     },
     {
       "Account ID": "20A2AAEAC7C7634A",
@@ -189,17 +200,6 @@
       "Kills": 23,
       "Deaths": 5,
       "Score": 522,
-      "Skin": 2,
-      "Rank": 17
-    },
-    {
-      "Account ID": "EEBD09CD088060AB",
-      "Player Name": "PaP1s",
-      "Games Won": 11,
-      "Games Lost": 10,
-      "Kills": 316,
-      "Deaths": 83,
-      "Score": 433,
       "Skin": 2,
       "Rank": 18
     }
