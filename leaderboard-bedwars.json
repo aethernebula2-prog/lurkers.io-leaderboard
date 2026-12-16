@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-16T01:42:37.492388+00:00",
-  "lastUpdated": 1797385226029,
+  "updatedAt": "2026-12-16T12:57:40.875001+00:00",
+  "lastUpdated": 1797425514952,
   "cached": true,
   "players": [
     {
@@ -87,9 +87,9 @@
       "Player Name": "FarmerEve",
       "Games Won": 5,
       "Games Lost": 6,
-      "Kills": 184,
-      "Deaths": 26,
-      "Score": 753,
+      "Kills": 191,
+      "Deaths": 27,
+      "Score": 752,
       "Skin": 2,
       "Rank": 8
     },
@@ -141,23 +141,12 @@
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
       "Games Won": 48,
-      "Games Lost": 42,
+      "Games Lost": 44,
       "Kills": 721,
-      "Deaths": 109,
-      "Score": 714,
+      "Deaths": 110,
+      "Score": 707,
       "Skin": 75,
       "Rank": 13
-    },
-    {
-      "Account ID": "6978B52D92938CA4",
-      "Player Name": "Hayun06VN",
-      "Games Won": 9,
-      "Games Lost": 14,
-      "Kills": 243,
-      "Deaths": 39,
-      "Score": 662,
-      "Skin": 0,
-      "Rank": 14
     },
     {
       "Account ID": "1BBBBCC2E57236C3",
@@ -168,17 +157,28 @@
       "Deaths": 54,
       "Score": 616,
       "Skin": 5,
-      "Rank": 15
+      "Rank": 14
     },
     {
       "Account ID": "BF718E60810ECA93",
       "Player Name": "xSaparata",
       "Games Won": 16,
-      "Games Lost": 11,
+      "Games Lost": 12,
       "Kills": 139,
       "Deaths": 26,
-      "Score": 593,
+      "Score": 591,
       "Skin": 90,
+      "Rank": 15
+    },
+    {
+      "Account ID": "6978B52D92938CA4",
+      "Player Name": "Hayun06VN",
+      "Games Won": 11,
+      "Games Lost": 16,
+      "Kills": 258,
+      "Deaths": 51,
+      "Score": 546,
+      "Skin": 0,
       "Rank": 16
     },
     {
