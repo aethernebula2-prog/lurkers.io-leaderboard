@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-17T19:28:34.371753+00:00",
-  "lastUpdated": 1797535713418,
-  "cached": false,
+  "updatedAt": "2026-12-17T23:15:04.662333+00:00",
+  "lastUpdated": 1797549156542,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -85,11 +85,11 @@
     {
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
-      "Games Won": 14,
-      "Games Lost": 18,
+      "Games Won": 15,
+      "Games Lost": 20,
       "Kills": 276,
-      "Deaths": 66,
-      "Score": 461,
+      "Deaths": 68,
+      "Score": 448,
       "Skin": 75,
       "Rank": 8
     },
@@ -105,6 +105,17 @@
       "Rank": 9
     },
     {
+      "Account ID": "DE7EEF5FC5F11780",
+      "Player Name": "Billyy",
+      "Games Won": 3,
+      "Games Lost": 3,
+      "Kills": 100,
+      "Deaths": 29,
+      "Score": 394,
+      "Skin": 53,
+      "Rank": 10
+    },
+    {
       "Account ID": "8DEC69854628F7AC",
       "Player Name": "世一嘉豪喷",
       "Games Won": 3,
@@ -113,7 +124,7 @@
       "Deaths": 16,
       "Score": 380,
       "Skin": 13,
-      "Rank": 10
+      "Rank": 11
     },
     {
       "Account ID": "21594B4669D23270",
@@ -124,7 +135,7 @@
       "Deaths": 37,
       "Score": 376,
       "Skin": 92,
-      "Rank": 11
+      "Rank": 12
     },
     {
       "Account ID": "427398D2482C568D",
@@ -135,7 +146,7 @@
       "Deaths": 38,
       "Score": 362,
       "Skin": 80,
-      "Rank": 12
+      "Rank": 13
     },
     {
       "Account ID": "A7FFF7E5962FFD25",
@@ -146,7 +157,7 @@
       "Deaths": 60,
       "Score": 360,
       "Skin": 81,
-      "Rank": 13
+      "Rank": 14
     },
     {
       "Account ID": "5D13E387EDF1C575",
@@ -157,7 +168,7 @@
       "Deaths": 18,
       "Score": 350,
       "Skin": 1,
-      "Rank": 14
+      "Rank": 15
     },
     {
       "Account ID": "AF846BBF6717F539",
@@ -168,7 +179,7 @@
       "Deaths": 69,
       "Score": 346,
       "Skin": 86,
-      "Rank": 15
+      "Rank": 16
     },
     {
       "Account ID": "A9FDD7F68B2AD494",
@@ -179,7 +190,7 @@
       "Deaths": 79,
       "Score": 330,
       "Skin": 8,
-      "Rank": 16
+      "Rank": 17
     },
     {
       "Account ID": "3CE0911D365503CE",
@@ -190,17 +201,6 @@
       "Deaths": 24,
       "Score": 297,
       "Skin": 90,
-      "Rank": 17
-    },
-    {
-      "Account ID": "711F0DC522C942F6",
-      "Player Name": "BELLnuv",
-      "Games Won": 5,
-      "Games Lost": 1,
-      "Kills": 79,
-      "Deaths": 39,
-      "Score": 285,
-      "Skin": 92,
       "Rank": 18
     }
   ]

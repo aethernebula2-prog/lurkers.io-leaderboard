@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-17T19:28:33.360072+00:00",
-  "lastUpdated": 1797535301609,
-  "cached": true,
+  "updatedAt": "2026-12-17T23:15:04.559762+00:00",
+  "lastUpdated": 1797549303996,
+  "cached": false,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -129,11 +129,11 @@
     {
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
-      "Games Won": 48,
-      "Games Lost": 44,
-      "Kills": 721,
-      "Deaths": 110,
-      "Score": 707,
+      "Games Won": 49,
+      "Games Lost": 46,
+      "Kills": 724,
+      "Deaths": 111,
+      "Score": 703,
       "Skin": 75,
       "Rank": 12
     },

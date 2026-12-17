@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-17T19:28:34.519874+00:00",
-  "lastUpdated": 1797535302411,
+  "updatedAt": "2026-12-17T23:15:04.750940+00:00",
+  "lastUpdated": 1797549019813,
   "cached": true,
   "players": [
     {
@@ -42,10 +42,10 @@
       "Account ID": "E340F1474433376A",
       "Player Name": "Grumpy",
       "Games Won": 6,
-      "Games Lost": 11,
-      "Kills": 288,
-      "Deaths": 28,
-      "Score": 1063,
+      "Games Lost": 12,
+      "Kills": 320,
+      "Deaths": 29,
+      "Score": 1136,
       "Skin": 2,
       "Rank": 4
     },
@@ -63,10 +63,10 @@
     {
       "Account ID": "65B41DADC9A88720",
       "Player Name": "Alexandria",
-      "Games Won": 24,
+      "Games Won": 25,
       "Games Lost": 23,
-      "Kills": 1392,
-      "Deaths": 185,
+      "Kills": 1435,
+      "Deaths": 191,
       "Score": 803,
       "Skin": 4,
       "Rank": 6
