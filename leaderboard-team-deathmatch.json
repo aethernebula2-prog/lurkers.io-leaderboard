@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-16T21:29:38.904066+00:00",
-  "lastUpdated": 1797456578231,
+  "updatedAt": "2026-12-17T01:57:50.394616+00:00",
+  "lastUpdated": 1797472669573,
   "cached": false,
   "players": [
     {
@@ -44,8 +44,8 @@
       "Games Won": 6,
       "Games Lost": 11,
       "Kills": 288,
-      "Deaths": 27,
-      "Score": 1101,
+      "Deaths": 28,
+      "Score": 1063,
       "Skin": 2,
       "Rank": 4
     },
@@ -105,17 +105,6 @@
       "Rank": 9
     },
     {
-      "Account ID": "8F9527E5C16CA143",
-      "Player Name": "Tracolix",
-      "Games Won": 4,
-      "Games Lost": 6,
-      "Kills": 400,
-      "Deaths": 73,
-      "Score": 587,
-      "Skin": 84,
-      "Rank": 10
-    },
-    {
       "Account ID": "3D52CCD78FE4738E",
       "Player Name": "PassatB8",
       "Games Won": 19,
@@ -124,7 +113,7 @@
       "Deaths": 252,
       "Score": 578,
       "Skin": 85,
-      "Rank": 11
+      "Rank": 10
     },
     {
       "Account ID": "579A17105156C3D6",
@@ -135,6 +124,17 @@
       "Deaths": 186,
       "Score": 568,
       "Skin": 73,
+      "Rank": 11
+    },
+    {
+      "Account ID": "8F9527E5C16CA143",
+      "Player Name": "Tracolix",
+      "Games Won": 4,
+      "Games Lost": 7,
+      "Kills": 410,
+      "Deaths": 81,
+      "Score": 542,
+      "Skin": 84,
       "Rank": 12
     },
     {
@@ -200,7 +200,7 @@
       "Kills": 445,
       "Deaths": 97,
       "Score": 488,
-      "Skin": 86,
+      "Skin": 76,
       "Rank": 18
     }
   ]

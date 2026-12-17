@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-16T21:29:37.268451+00:00",
-  "lastUpdated": 1797456576417,
-  "cached": false,
+  "updatedAt": "2026-12-17T01:57:48.523775+00:00",
+  "lastUpdated": 1797472479560,
+  "cached": true,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -184,11 +184,11 @@
     {
       "Account ID": "20A2AAEAC7C7634A",
       "Player Name": "FDGSH",
-      "Games Won": 5,
-      "Games Lost": 3,
-      "Kills": 23,
-      "Deaths": 5,
-      "Score": 522,
+      "Games Won": 6,
+      "Games Lost": 4,
+      "Kills": 34,
+      "Deaths": 7,
+      "Score": 545,
       "Skin": 2,
       "Rank": 17
     },

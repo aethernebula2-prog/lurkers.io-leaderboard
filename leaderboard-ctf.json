@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-16T21:29:38.095231+00:00",
-  "lastUpdated": 1797456577390,
+  "updatedAt": "2026-12-17T01:57:49.468309+00:00",
+  "lastUpdated": 1797472668820,
   "cached": false,
   "players": [
     {
@@ -171,6 +171,17 @@
       "Rank": 15
     },
     {
+      "Account ID": "7536E0F5560DE8FB",
+      "Player Name": "panCC",
+      "Games Won": 3,
+      "Games Lost": 4,
+      "Kills": 33,
+      "Deaths": 11,
+      "Score": 342,
+      "Skin": 0,
+      "Rank": 16
+    },
+    {
       "Account ID": "3CE0911D365503CE",
       "Player Name": "XPERS0X",
       "Games Won": 6,
@@ -179,7 +190,7 @@
       "Deaths": 24,
       "Score": 297,
       "Skin": 90,
-      "Rank": 16
+      "Rank": 17
     },
     {
       "Account ID": "711F0DC522C942F6",
@@ -190,17 +201,6 @@
       "Deaths": 39,
       "Score": 285,
       "Skin": 92,
-      "Rank": 17
-    },
-    {
-      "Account ID": "1AE730D03D553A92",
-      "Player Name": "LittleRascalIO",
-      "Games Won": 0,
-      "Games Lost": 6,
-      "Kills": 34,
-      "Deaths": 12,
-      "Score": 283,
-      "Skin": 69,
       "Rank": 18
     }
   ]
