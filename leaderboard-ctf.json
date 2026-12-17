@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-17T08:00:08.484080+00:00",
-  "lastUpdated": 1797494407896,
-  "cached": false,
+  "updatedAt": "2026-12-17T14:56:00.290692+00:00",
+  "lastUpdated": 1797519042976,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -97,10 +97,10 @@
       "Account ID": "87505AD9A7EF0A95",
       "Player Name": "ofiara1985",
       "Games Won": 5,
-      "Games Lost": 11,
-      "Kills": 104,
-      "Deaths": 28,
-      "Score": 402,
+      "Games Lost": 12,
+      "Kills": 161,
+      "Deaths": 39,
+      "Score": 442,
       "Skin": 0,
       "Rank": 9
     },
