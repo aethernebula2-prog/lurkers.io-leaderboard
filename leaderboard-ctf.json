@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-17T14:56:00.290692+00:00",
-  "lastUpdated": 1797519042976,
-  "cached": true,
+  "updatedAt": "2026-12-17T19:28:34.371753+00:00",
+  "lastUpdated": 1797535713418,
+  "cached": false,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -97,10 +97,10 @@
       "Account ID": "87505AD9A7EF0A95",
       "Player Name": "ofiara1985",
       "Games Won": 5,
-      "Games Lost": 12,
+      "Games Lost": 13,
       "Kills": 161,
-      "Deaths": 39,
-      "Score": 442,
+      "Deaths": 40,
+      "Score": 430,
       "Skin": 0,
       "Rank": 9
     },
@@ -139,7 +139,7 @@
     },
     {
       "Account ID": "A7FFF7E5962FFD25",
-      "Player Name": "DuDUnoPRIME",
+      "Player Name": "Kaaboomkaboom",
       "Games Won": 8,
       "Games Lost": 6,
       "Kills": 182,
@@ -171,17 +171,6 @@
       "Rank": 15
     },
     {
-      "Account ID": "7536E0F5560DE8FB",
-      "Player Name": "panCC",
-      "Games Won": 3,
-      "Games Lost": 4,
-      "Kills": 33,
-      "Deaths": 11,
-      "Score": 342,
-      "Skin": 0,
-      "Rank": 16
-    },
-    {
       "Account ID": "A9FDD7F68B2AD494",
       "Player Name": "243601978",
       "Games Won": 3,
@@ -190,7 +179,7 @@
       "Deaths": 79,
       "Score": 330,
       "Skin": 8,
-      "Rank": 17
+      "Rank": 16
     },
     {
       "Account ID": "3CE0911D365503CE",
@@ -201,6 +190,17 @@
       "Deaths": 24,
       "Score": 297,
       "Skin": 90,
+      "Rank": 17
+    },
+    {
+      "Account ID": "711F0DC522C942F6",
+      "Player Name": "BELLnuv",
+      "Games Won": 5,
+      "Games Lost": 1,
+      "Kills": 79,
+      "Deaths": 39,
+      "Score": 285,
+      "Skin": 92,
       "Rank": 18
     }
   ]

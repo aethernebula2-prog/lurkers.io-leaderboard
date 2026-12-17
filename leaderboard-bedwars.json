@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-17T14:56:00.108368+00:00",
-  "lastUpdated": 1797518919959,
+  "updatedAt": "2026-12-17T19:28:33.360072+00:00",
+  "lastUpdated": 1797535301609,
   "cached": true,
   "players": [
     {
@@ -75,10 +75,10 @@
       "Account ID": "DDAD35B3119D31BC",
       "Player Name": "Ｇｅｒｍａｎｉａ",
       "Games Won": 5,
-      "Games Lost": 7,
+      "Games Lost": 8,
       "Kills": 49,
       "Deaths": 6,
-      "Score": 858,
+      "Score": 855,
       "Skin": 39,
       "Rank": 7
     },

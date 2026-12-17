@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-17T14:56:00.431494+00:00",
-  "lastUpdated": 1797518963023,
+  "updatedAt": "2026-12-17T19:28:34.519874+00:00",
+  "lastUpdated": 1797535302411,
   "cached": true,
   "players": [
     {
@@ -77,8 +77,8 @@
       "Games Won": 15,
       "Games Lost": 46,
       "Kills": 1169,
-      "Deaths": 152,
-      "Score": 793,
+      "Deaths": 153,
+      "Score": 788,
       "Skin": 72,
       "Rank": 7
     },
@@ -130,10 +130,10 @@
       "Account ID": "3D52CCD78FE4738E",
       "Player Name": "PassatB8",
       "Games Won": 19,
-      "Games Lost": 50,
-      "Kills": 1389,
-      "Deaths": 252,
-      "Score": 578,
+      "Games Lost": 53,
+      "Kills": 1402,
+      "Deaths": 260,
+      "Score": 565,
       "Skin": 17,
       "Rank": 12
     },
