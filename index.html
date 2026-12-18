@@ -1191,7 +1191,11 @@ async function loadLeaderboard() {
                     ${selectedHistoryDate ? "" : rankChangeHtml}
                 </td>
 
-                <td title="Account ID: ${escapeHtml(playerId)}">
+                <td
+                    class="player-name"
+                    data-account-id="${escapeHtml(playerId)}"
+                    title="Right-click to copy Account ID: ${escapeHtml(playerId)}"
+                >
                     ${roleHtml}${escapeHtml(player["Player Name"])}
                 </td>
 
@@ -2037,6 +2041,24 @@ window.onclick = function(event) {
         settingsModal.style.display = "none";
     }
 };
+
+document.addEventListener("contextmenu", async function(event) {
+    const playerName = event.target.closest(".player-name");
+
+    if (!playerName) return;
+
+    event.preventDefault();
+
+    const accountId = playerName.dataset.accountId;
+
+    try {
+        await navigator.clipboard.writeText(accountId);
+        alert("Account ID copied:\n" + accountId);
+    } catch (error) {
+        console.error("Failed to copy Account ID:", error);
+        alert("Failed to copy Account ID.");
+    }
+});
     
 </script>
 
