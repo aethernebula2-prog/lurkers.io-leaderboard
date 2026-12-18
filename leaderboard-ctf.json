@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-18T10:10:35.393294+00:00",
-  "lastUpdated": 1797588634794,
-  "cached": false,
+  "updatedAt": "2026-12-18T16:32:08.570830+00:00",
+  "lastUpdated": 1797610969293,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -51,7 +51,7 @@
     },
     {
       "Account ID": "1EEA4A65BD99F437",
-      "Player Name": "denied",
+      "Player Name": "undenied",
       "Games Won": 5,
       "Games Lost": 6,
       "Kills": 57,
@@ -116,17 +116,6 @@
       "Rank": 10
     },
     {
-      "Account ID": "8DEC69854628F7AC",
-      "Player Name": "世一嘉豪喷",
-      "Games Won": 3,
-      "Games Lost": 4,
-      "Kills": 54,
-      "Deaths": 16,
-      "Score": 380,
-      "Skin": 13,
-      "Rank": 11
-    },
-    {
       "Account ID": "21594B4669D23270",
       "Player Name": "DuDuELmasCAPITO",
       "Games Won": 5,
@@ -135,6 +124,17 @@
       "Deaths": 37,
       "Score": 376,
       "Skin": 92,
+      "Rank": 11
+    },
+    {
+      "Account ID": "8DEC69854628F7AC",
+      "Player Name": "世一嘉豪喷",
+      "Games Won": 3,
+      "Games Lost": 4,
+      "Kills": 60,
+      "Deaths": 18,
+      "Score": 376,
+      "Skin": 86,
       "Rank": 12
     },
     {

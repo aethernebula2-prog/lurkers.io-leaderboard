@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-18T10:10:34.695236+00:00",
-  "lastUpdated": 1797588463598,
-  "cached": true,
+  "updatedAt": "2026-12-18T16:32:08.374500+00:00",
+  "lastUpdated": 1797611527810,
+  "cached": false,
   "players": [
     {
       "Account ID": "DA555C5FDA637567",
@@ -153,9 +153,9 @@
       "Player Name": "Dolgoon",
       "Games Won": 14,
       "Games Lost": 26,
-      "Kills": 314,
-      "Deaths": 54,
-      "Score": 616,
+      "Kills": 324,
+      "Deaths": 56,
+      "Score": 613,
       "Skin": 5,
       "Rank": 14
     },

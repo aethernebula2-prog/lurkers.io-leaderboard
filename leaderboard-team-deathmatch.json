@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-18T10:10:36.023685+00:00",
-  "lastUpdated": 1797588635470,
+  "updatedAt": "2026-12-18T16:32:09.172225+00:00",
+  "lastUpdated": 1797611528628,
   "cached": false,
   "players": [
     {
@@ -18,7 +18,7 @@
     },
     {
       "Account ID": "1EEA4A65BD99F437",
-      "Player Name": "denied",
+      "Player Name": "undenied",
       "Games Won": 13,
       "Games Lost": 34,
       "Kills": 1719,
@@ -42,32 +42,32 @@
       "Account ID": "E340F1474433376A",
       "Player Name": "Grumpy",
       "Games Won": 6,
-      "Games Lost": 14,
-      "Kills": 328,
-      "Deaths": 30,
-      "Score": 1123,
+      "Games Lost": 15,
+      "Kills": 329,
+      "Deaths": 31,
+      "Score": 1089,
       "Skin": 2,
       "Rank": 4
     },
     {
       "Account ID": "1BBBBCC2E57236C3",
       "Player Name": "Dolgoon",
-      "Games Won": 17,
-      "Games Lost": 38,
-      "Kills": 1228,
-      "Deaths": 137,
-      "Score": 927,
+      "Games Won": 18,
+      "Games Lost": 39,
+      "Kills": 1252,
+      "Deaths": 139,
+      "Score": 932,
       "Skin": 5,
       "Rank": 5
     },
     {
       "Account ID": "65B41DADC9A88720",
       "Player Name": "Alexandria",
-      "Games Won": 25,
+      "Games Won": 27,
       "Games Lost": 25,
-      "Kills": 1481,
-      "Deaths": 198,
-      "Score": 797,
+      "Kills": 1571,
+      "Deaths": 209,
+      "Score": 803,
       "Skin": 4,
       "Rank": 6
     },
@@ -130,34 +130,12 @@
       "Account ID": "3D52CCD78FE4738E",
       "Player Name": "PassatB8",
       "Games Won": 19,
-      "Games Lost": 53,
-      "Kills": 1402,
-      "Deaths": 260,
-      "Score": 565,
+      "Games Lost": 54,
+      "Kills": 1406,
+      "Deaths": 263,
+      "Score": 560,
       "Skin": 17,
       "Rank": 12
-    },
-    {
-      "Account ID": "6837BCF2F57B6A38",
-      "Player Name": "inshanegaming13",
-      "Games Won": 6,
-      "Games Lost": 24,
-      "Kills": 379,
-      "Deaths": 73,
-      "Score": 539,
-      "Skin": 0,
-      "Rank": 13
-    },
-    {
-      "Account ID": "5AE726D7DB6E6C20",
-      "Player Name": "eer4dotorg",
-      "Games Won": 9,
-      "Games Lost": 11,
-      "Kills": 335,
-      "Deaths": 70,
-      "Score": 523,
-      "Skin": 85,
-      "Rank": 14
     },
     {
       "Account ID": "3AEB08EEAFF1B9DC",
@@ -168,7 +146,18 @@
       "Deaths": 36,
       "Score": 517,
       "Skin": 32,
-      "Rank": 15
+      "Rank": 13
+    },
+    {
+      "Account ID": "6837BCF2F57B6A38",
+      "Player Name": "inshanegaming13",
+      "Games Won": 6,
+      "Games Lost": 27,
+      "Kills": 388,
+      "Deaths": 78,
+      "Score": 515,
+      "Skin": 0,
+      "Rank": 14
     },
     {
       "Account ID": "A2B6D8A33470A4BF",
@@ -179,6 +168,17 @@
       "Deaths": 26,
       "Score": 514,
       "Skin": 21,
+      "Rank": 15
+    },
+    {
+      "Account ID": "5AE726D7DB6E6C20",
+      "Player Name": "eer4dotorg",
+      "Games Won": 9,
+      "Games Lost": 12,
+      "Kills": 367,
+      "Deaths": 78,
+      "Score": 513,
+      "Skin": 85,
       "Rank": 16
     },
     {
