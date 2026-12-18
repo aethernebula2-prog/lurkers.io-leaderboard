@@ -177,48 +177,70 @@ gamemodes = [
 ]
 
 
+
 for gamemode, filename in gamemodes:
 
-    response = requests.post(
-        f"{BASE_URL}/ExecuteCloudScript",
-        headers={
-            "Content-Type": "application/json",
-            "X-Authorization": session_ticket
-        },
-        json={
-            "FunctionName": "getLeaderboardNew2",
-            "FunctionParameter": {
-                "gamemode": gamemode
+    all_players = []
+    page = 0
+    first_result = None
+
+    while True:
+        response = requests.post(
+            f"{BASE_URL}/ExecuteCloudScript",
+            headers={
+                "Content-Type": "application/json",
+                "X-Authorization": session_ticket
             },
-            "RevisionSelection": "latest",
-            "GeneratePlayStreamEvent": False
-        },
-        timeout=30
-    )
+            json={
+                "FunctionName": "getLeaderboardNew2",
+                "FunctionParameter": {
+                    "gamemode": gamemode,
+                    "page": page
+                },
+                "RevisionSelection": "latest",
+                "GeneratePlayStreamEvent": False
+            },
+            timeout=30
+        )
 
-    response.raise_for_status()
-    data = response.json()
+        response.raise_for_status()
+        data = response.json()
 
-    if data.get("code") != 200:
-        print(json.dumps(data, indent=2))
-        sys.exit(1)
+        if data.get("code") != 200:
+            print(json.dumps(data, indent=2))
+            sys.exit(1)
 
-    result = data["data"]["FunctionResult"]
+        result = data["data"]["FunctionResult"]
+
+        if first_result is None:
+            first_result = result
+
+        players = result.get("value", [])
+        all_players.extend(players)
+
+        print(
+            f"{gamemode}: page {page}, "
+            f"received {len(players)} players, "
+            f"total collected {len(all_players)}"
+        )
+
+        if not result.get("hasMore", False):
+            break
+
+        page += 1
 
     output = {
         "game": "Lurkers.io",
         "gamemode": gamemode,
         "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "lastUpdated": result.get("lastUpdated"),
-        "cached": result.get("cached"),
-        "players": result["value"]
+        "lastUpdated": first_result.get("lastUpdated"),
+        "cached": first_result.get("cached"),
+        "players": all_players
     }
 
-    # Write JSON
     with open(filename, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    # Generate static HTML
     generate_static_html(
         gamemode,
         output["players"],
@@ -226,6 +248,7 @@ for gamemode, filename in gamemodes:
     )
 
     print(
-        f"Updated {len(output['players'])} players "
+        f"Updated {len(all_players)} players "
         f"for {gamemode}."
     )
+
