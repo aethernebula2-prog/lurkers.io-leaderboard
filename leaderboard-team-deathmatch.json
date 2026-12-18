@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-17T23:15:04.750940+00:00",
-  "lastUpdated": 1797549019813,
-  "cached": true,
+  "updatedAt": "2026-12-18T03:04:43.579979+00:00",
+  "lastUpdated": 1797563083055,
+  "cached": false,
   "players": [
     {
       "Account ID": "C6AAF28E9E5F2621",
@@ -77,8 +77,8 @@
       "Games Won": 15,
       "Games Lost": 46,
       "Kills": 1169,
-      "Deaths": 153,
-      "Score": 788,
+      "Deaths": 154,
+      "Score": 783,
       "Skin": 72,
       "Rank": 7
     },
@@ -182,17 +182,6 @@
       "Rank": 16
     },
     {
-      "Account ID": "5227417628D63A4E",
-      "Player Name": "GilwillbirdTThaha",
-      "Games Won": 8,
-      "Games Lost": 19,
-      "Kills": 416,
-      "Deaths": 87,
-      "Score": 507,
-      "Skin": 27,
-      "Rank": 17
-    },
-    {
       "Account ID": "91B8A8E930946EE2",
       "Player Name": "YourKnight",
       "Games Won": 8,
@@ -201,6 +190,17 @@
       "Deaths": 59,
       "Score": 502,
       "Skin": 0,
+      "Rank": 17
+    },
+    {
+      "Account ID": "5227417628D63A4E",
+      "Player Name": "GilwillbirdTThaha",
+      "Games Won": 8,
+      "Games Lost": 20,
+      "Kills": 416,
+      "Deaths": 88,
+      "Score": 501,
+      "Skin": 27,
       "Rank": 18
     }
   ]
