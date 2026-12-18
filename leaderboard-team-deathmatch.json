@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-18T03:04:43.579979+00:00",
-  "lastUpdated": 1797563083055,
+  "updatedAt": "2026-12-18T10:10:36.023685+00:00",
+  "lastUpdated": 1797588635470,
   "cached": false,
   "players": [
     {
@@ -17,6 +17,17 @@
       "Rank": 1
     },
     {
+      "Account ID": "1EEA4A65BD99F437",
+      "Player Name": "denied",
+      "Games Won": 13,
+      "Games Lost": 34,
+      "Kills": 1719,
+      "Deaths": 146,
+      "Score": 1205,
+      "Skin": 0,
+      "Rank": 2
+    },
+    {
       "Account ID": "26F04D53B39F9050",
       "Player Name": "ARRozc0nLEchexD",
       "Games Won": 4,
@@ -25,27 +36,16 @@
       "Deaths": 19,
       "Score": 1176,
       "Skin": 90,
-      "Rank": 2
-    },
-    {
-      "Account ID": "1EEA4A65BD99F437",
-      "Player Name": "denied",
-      "Games Won": 12,
-      "Games Lost": 33,
-      "Kills": 1640,
-      "Deaths": 144,
-      "Score": 1165,
-      "Skin": 0,
       "Rank": 3
     },
     {
       "Account ID": "E340F1474433376A",
       "Player Name": "Grumpy",
       "Games Won": 6,
-      "Games Lost": 12,
-      "Kills": 320,
-      "Deaths": 29,
-      "Score": 1136,
+      "Games Lost": 14,
+      "Kills": 328,
+      "Deaths": 30,
+      "Score": 1123,
       "Skin": 2,
       "Rank": 4
     },
@@ -64,23 +64,12 @@
       "Account ID": "65B41DADC9A88720",
       "Player Name": "Alexandria",
       "Games Won": 25,
-      "Games Lost": 23,
-      "Kills": 1435,
-      "Deaths": 191,
-      "Score": 803,
+      "Games Lost": 25,
+      "Kills": 1481,
+      "Deaths": 198,
+      "Score": 797,
       "Skin": 4,
       "Rank": 6
-    },
-    {
-      "Account ID": "ABC920483AE3583",
-      "Player Name": "Elmerizzz",
-      "Games Won": 15,
-      "Games Lost": 46,
-      "Kills": 1169,
-      "Deaths": 154,
-      "Score": 783,
-      "Skin": 72,
-      "Rank": 7
     },
     {
       "Account ID": "EC1D49B321638908",
@@ -91,6 +80,17 @@
       "Deaths": 27,
       "Score": 779,
       "Skin": 1,
+      "Rank": 7
+    },
+    {
+      "Account ID": "ABC920483AE3583",
+      "Player Name": "Elmerizzz",
+      "Games Won": 15,
+      "Games Lost": 48,
+      "Kills": 1179,
+      "Deaths": 160,
+      "Score": 760,
+      "Skin": 72,
       "Rank": 8
     },
     {
@@ -105,17 +105,6 @@
       "Rank": 9
     },
     {
-      "Account ID": "8F9527E5C16CA143",
-      "Player Name": "Tracolix",
-      "Games Won": 5,
-      "Games Lost": 9,
-      "Kills": 462,
-      "Deaths": 83,
-      "Score": 592,
-      "Skin": 84,
-      "Rank": 10
-    },
-    {
       "Account ID": "579A17105156C3D6",
       "Player Name": "XplayerxX123",
       "Games Won": 22,
@@ -124,6 +113,17 @@
       "Deaths": 190,
       "Score": 581,
       "Skin": 17,
+      "Rank": 10
+    },
+    {
+      "Account ID": "8F9527E5C16CA143",
+      "Player Name": "Tracolix",
+      "Games Won": 6,
+      "Games Lost": 10,
+      "Kills": 585,
+      "Deaths": 110,
+      "Score": 569,
+      "Skin": 84,
       "Rank": 11
     },
     {
@@ -152,10 +152,10 @@
       "Account ID": "5AE726D7DB6E6C20",
       "Player Name": "eer4dotorg",
       "Games Won": 9,
-      "Games Lost": 10,
-      "Kills": 330,
-      "Deaths": 69,
-      "Score": 525,
+      "Games Lost": 11,
+      "Kills": 335,
+      "Deaths": 70,
+      "Score": 523,
       "Skin": 85,
       "Rank": 14
     },
