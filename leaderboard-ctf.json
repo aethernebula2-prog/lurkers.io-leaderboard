@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-18T19:11:11.253360+00:00",
-  "lastUpdated": 1797620939126,
+  "updatedAt": "2026-12-18T20:53:00.394909+00:00",
+  "lastUpdated": 1797626954551,
   "cached": true,
   "players": [
     {
@@ -85,11 +85,11 @@
     {
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
-      "Games Won": 15,
-      "Games Lost": 20,
-      "Kills": 276,
-      "Deaths": 68,
-      "Score": 448,
+      "Games Won": 16,
+      "Games Lost": 21,
+      "Kills": 277,
+      "Deaths": 70,
+      "Score": 438,
       "Skin": 75,
       "Rank": 8
     },
@@ -229,11 +229,11 @@
       "Account ID": "1AE730D03D553A92",
       "Player Name": "LittleRascalIO",
       "Games Won": 0,
-      "Games Lost": 7,
-      "Kills": 34,
-      "Deaths": 13,
-      "Score": 261,
-      "Skin": 42,
+      "Games Lost": 9,
+      "Kills": 38,
+      "Deaths": 14,
+      "Score": 271,
+      "Skin": 24,
       "Rank": 21
     },
     {
@@ -248,6 +248,17 @@
       "Rank": 22
     },
     {
+      "Account ID": "B29A1C516EC0E584",
+      "Player Name": "mrcoelho001",
+      "Games Won": 5,
+      "Games Lost": 12,
+      "Kills": 71,
+      "Deaths": 35,
+      "Score": 232,
+      "Skin": 0,
+      "Rank": 23
+    },
+    {
       "Account ID": "18523C9F01361325",
       "Player Name": "ＴＲＹＬＥＲＣ",
       "Games Won": 6,
@@ -256,7 +267,7 @@
       "Deaths": 33,
       "Score": 227,
       "Skin": 0,
-      "Rank": 23
+      "Rank": 24
     },
     {
       "Account ID": "E0CD97A2FA36D8E0",
@@ -267,7 +278,7 @@
       "Deaths": 77,
       "Score": 227,
       "Skin": 0,
-      "Rank": 24
+      "Rank": 25
     },
     {
       "Account ID": "7536E0F5560DE8FB",
@@ -278,7 +289,7 @@
       "Deaths": 28,
       "Score": 219,
       "Skin": 0,
-      "Rank": 25
+      "Rank": 26
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
@@ -289,7 +300,7 @@
       "Deaths": 527,
       "Score": 216,
       "Skin": 87,
-      "Rank": 26
+      "Rank": 27
     },
     {
       "Account ID": "AC5771AA7292D549",
@@ -300,7 +311,7 @@
       "Deaths": 13,
       "Score": 216,
       "Skin": 82,
-      "Rank": 27
+      "Rank": 28
     },
     {
       "Account ID": "88F23DEAD3F51703",
@@ -311,7 +322,7 @@
       "Deaths": 4,
       "Score": 212,
       "Skin": 0,
-      "Rank": 28
+      "Rank": 29
     },
     {
       "Account ID": "C220BAD05A2F80B6",
@@ -322,7 +333,7 @@
       "Deaths": 80,
       "Score": 203,
       "Skin": 87,
-      "Rank": 29
+      "Rank": 30
     },
     {
       "Account ID": "DBE4953D547EB4CE",
@@ -333,7 +344,7 @@
       "Deaths": 579,
       "Score": 202,
       "Skin": 2,
-      "Rank": 30
+      "Rank": 31
     },
     {
       "Account ID": "76B6E4AE0ED605B8",
@@ -344,17 +355,6 @@
       "Deaths": 10,
       "Score": 200,
       "Skin": 88,
-      "Rank": 31
-    },
-    {
-      "Account ID": "B29A1C516EC0E584",
-      "Player Name": "mrcoelho001",
-      "Games Won": 4,
-      "Games Lost": 10,
-      "Kills": 54,
-      "Deaths": 32,
-      "Score": 197,
-      "Skin": 0,
       "Rank": 32
     },
     {
