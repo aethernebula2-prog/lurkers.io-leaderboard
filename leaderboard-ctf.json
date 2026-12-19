@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-19T19:25:05.749124+00:00",
-  "lastUpdated": 1797708302534,
-  "cached": false,
+  "updatedAt": "2026-12-19T22:38:42.206731+00:00",
+  "lastUpdated": 1797719754009,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -167,7 +167,7 @@
       "Kills": 117,
       "Deaths": 39,
       "Score": 355,
-      "Skin": 53,
+      "Skin": 71,
       "Rank": 15
     },
     {
@@ -227,13 +227,13 @@
     },
     {
       "Account ID": "1AE730D03D553A92",
-      "Player Name": "LittleRascalIO",
+      "Player Name": "XxDaggrsxX",
       "Games Won": 0,
       "Games Lost": 9,
       "Kills": 38,
       "Deaths": 14,
       "Score": 271,
-      "Skin": 35,
+      "Skin": 21,
       "Rank": 21
     },
     {
@@ -391,6 +391,17 @@
       "Rank": 35
     },
     {
+      "Account ID": "8434A213994E4C31",
+      "Player Name": "xMxBRAYANxZx",
+      "Games Won": 18,
+      "Games Lost": 19,
+      "Kills": 352,
+      "Deaths": 246,
+      "Score": 191,
+      "Skin": 77,
+      "Rank": 36
+    },
+    {
       "Account ID": "33A0C139547D2BA0",
       "Player Name": "Perifo",
       "Games Won": 2,
@@ -399,7 +410,7 @@
       "Deaths": 22,
       "Score": 190,
       "Skin": 88,
-      "Rank": 36
+      "Rank": 37
     },
     {
       "Account ID": "F3CD622722C46EDE",
@@ -410,7 +421,7 @@
       "Deaths": 78,
       "Score": 186,
       "Skin": 57,
-      "Rank": 37
+      "Rank": 38
     },
     {
       "Account ID": "8977395B2E0A26F4",
@@ -421,7 +432,7 @@
       "Deaths": 236,
       "Score": 185,
       "Skin": 86,
-      "Rank": 38
+      "Rank": 39
     },
     {
       "Account ID": "4F765CA301573B64",
@@ -432,7 +443,7 @@
       "Deaths": 82,
       "Score": 181,
       "Skin": 2,
-      "Rank": 39
+      "Rank": 40
     },
     {
       "Account ID": "F4EE58DC80678777",
@@ -443,7 +454,7 @@
       "Deaths": 16,
       "Score": 180,
       "Skin": 91,
-      "Rank": 40
+      "Rank": 41
     },
     {
       "Account ID": "BAA7D055D33B8316",
@@ -454,7 +465,7 @@
       "Deaths": 39,
       "Score": 166,
       "Skin": 1,
-      "Rank": 41
+      "Rank": 42
     },
     {
       "Account ID": "A3D7FE694AF30F90",
@@ -465,17 +476,6 @@
       "Deaths": 12,
       "Score": 166,
       "Skin": 92,
-      "Rank": 42
-    },
-    {
-      "Account ID": "8434A213994E4C31",
-      "Player Name": "xMxBRAYANxZx",
-      "Games Won": 17,
-      "Games Lost": 19,
-      "Kills": 276,
-      "Deaths": 235,
-      "Score": 164,
-      "Skin": 77,
       "Rank": 43
     },
     {
