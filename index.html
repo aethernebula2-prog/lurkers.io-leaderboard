@@ -565,6 +565,46 @@
         display: inline-block;
     }
 
+    .search-container {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        max-width: 420px;
+        margin: 18px 0;
+        background: var(--table-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    
+    #playerSearch {
+        flex: 1;
+        min-width: 0;
+        padding: 12px 15px;
+        border: none;
+        outline: none;
+        background: transparent;
+        color: var(--text-color);
+        font-size: 14px;
+    }
+    
+    #playerSearch::placeholder {
+        color: var(--secondary-text);
+    }
+    
+    #clearSearch {
+        padding: 8px 14px;
+        border: none;
+        background: transparent;
+        color: var(--secondary-text);
+        font-size: 22px;
+        cursor: pointer;
+    }
+    
+    #clearSearch:hover {
+        color: var(--text-color);
+    }
+
     #changeComparison {
         appearance: none;
         -webkit-appearance: none;
@@ -657,6 +697,18 @@
     
         <button id="viewHistoryButton">View</button>
         <button id="currentLeaderboardButton">Current</button>
+    </div>
+
+    <div class="search-container">
+        <input
+            type="text"
+            id="playerSearch"
+            placeholder="Search player name or Account ID..."
+            autocomplete="off"
+        >
+        <button id="clearSearch" type="button" title="Clear search">
+            ×
+        </button>
     </div>
         
     <div id="updated">
@@ -1297,6 +1349,8 @@ async function loadLeaderboard() {
             leaderboard.appendChild(row);
         });
 
+        filterLeaderboardRows();
+        
         if (selectedHistoryDate) {
             document.getElementById("updated").textContent =
                 "Historical leaderboard: " + selectedHistoryDate;
@@ -2058,6 +2112,40 @@ document.addEventListener("contextmenu", async function(event) {
         console.error("Failed to copy Account ID:", error);
         alert("Failed to copy Account ID.");
     }
+});
+
+const playerSearch = document.getElementById("playerSearch");
+const clearSearch = document.getElementById("clearSearch");
+
+function filterLeaderboardRows() {
+    const searchTerm = playerSearch.value.trim().toLowerCase();
+
+    const rows = document.querySelectorAll("#leaderboard tr");
+
+    rows.forEach(row => {
+        const playerCell = row.querySelector(".player-name");
+
+        if (!playerCell) return;
+
+        const playerName = playerCell.textContent.toLowerCase();
+        const accountId = (
+            playerCell.dataset.accountId || ""
+        ).toLowerCase();
+
+        const matches =
+            playerName.includes(searchTerm) ||
+            accountId.includes(searchTerm);
+
+        row.style.display = matches ? "" : "none";
+    });
+}
+
+playerSearch.addEventListener("input", filterLeaderboardRows);
+
+clearSearch.addEventListener("click", function() {
+    playerSearch.value = "";
+    filterLeaderboardRows();
+    playerSearch.focus();
 });
     
 </script>
