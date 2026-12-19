@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-19T15:38:12.248405+00:00",
-  "lastUpdated": 1797694689170,
+  "updatedAt": "2026-12-19T19:25:05.749124+00:00",
+  "lastUpdated": 1797708302534,
   "cached": false,
   "players": [
     {
@@ -127,17 +127,6 @@
       "Rank": 11
     },
     {
-      "Account ID": "21594B4669D23270",
-      "Player Name": "DuDuELmasCAPITO",
-      "Games Won": 5,
-      "Games Lost": 8,
-      "Kills": 124,
-      "Deaths": 38,
-      "Score": 364,
-      "Skin": 92,
-      "Rank": 12
-    },
-    {
       "Account ID": "427398D2482C568D",
       "Player Name": "Vortexzzz",
       "Games Won": 7,
@@ -146,7 +135,7 @@
       "Deaths": 38,
       "Score": 362,
       "Skin": 80,
-      "Rank": 13
+      "Rank": 12
     },
     {
       "Account ID": "A7FFF7E5962FFD25",
@@ -157,6 +146,17 @@
       "Deaths": 60,
       "Score": 360,
       "Skin": 81,
+      "Rank": 13
+    },
+    {
+      "Account ID": "21594B4669D23270",
+      "Player Name": "DuDuELmasCAPITO",
+      "Games Won": 5,
+      "Games Lost": 8,
+      "Kills": 124,
+      "Deaths": 39,
+      "Score": 356,
+      "Skin": 92,
       "Rank": 14
     },
     {
@@ -233,7 +233,7 @@
       "Kills": 38,
       "Deaths": 14,
       "Score": 271,
-      "Skin": 17,
+      "Skin": 35,
       "Rank": 21
     },
     {
@@ -319,8 +319,8 @@
       "Games Won": 32,
       "Games Lost": 66,
       "Kills": 976,
-      "Deaths": 537,
-      "Score": 214,
+      "Deaths": 539,
+      "Score": 213,
       "Skin": 87,
       "Rank": 29
     },
@@ -506,8 +506,8 @@
       "Games Won": 3,
       "Games Lost": 13,
       "Kills": 80,
-      "Deaths": 64,
-      "Score": 143,
+      "Deaths": 65,
+      "Score": 141,
       "Skin": 89,
       "Rank": 46
     },
@@ -579,13 +579,13 @@
     },
     {
       "Account ID": "3A0685ED57F6B716",
-      "Player Name": "player938",
+      "Player Name": "reydelasespadasyt",
       "Games Won": 2,
       "Games Lost": 6,
       "Kills": 39,
       "Deaths": 38,
       "Score": 127,
-      "Skin": 51,
+      "Skin": 21,
       "Rank": 53
     },
     {
@@ -625,10 +625,10 @@
       "Account ID": "E27F35232B2DD050",
       "Player Name": "OSCARxPROxMAX",
       "Games Won": 14,
-      "Games Lost": 22,
-      "Kills": 145,
-      "Deaths": 210,
-      "Score": 107,
+      "Games Lost": 23,
+      "Kills": 149,
+      "Deaths": 211,
+      "Score": 108,
       "Skin": 85,
       "Rank": 57
     },
