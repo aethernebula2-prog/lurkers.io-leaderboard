@@ -17,7 +17,7 @@ The leaderboard currently supports:
 * **Capture the Flag**
 * **Team Deathmatch**
 
-Each leaderboard displays up to the **top 20 players** and includes:
+Each leaderboard displays up to all players and includes:
 
 * Rank
 * Player
