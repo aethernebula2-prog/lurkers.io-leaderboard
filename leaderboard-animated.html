@@ -1,0 +1,2196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Live Lurkers leaderboard made by AethericNebula">
+
+    <style>
+
+    @font-face {
+        font-family: "Lurkers";
+        src: url("lurkers.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+    }
+
+    @font-face {
+        font-family: "ArchivoBlack";
+        src: url("ArchivoBlack-Regular.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+    }
+        
+    :root {
+        --body-bg: #111827;
+        --table-bg: #1e293b;
+        --header-bg: #111827;
+        --hover-bg: #263244;
+        --modal-bg: #111827;
+    
+        --border-color: #263244;
+        --text-color: #e2e8f0;
+        --secondary-text: #94a3b8;
+        --primary-text-color: #ffffff;
+    
+        --error-color: #ff6b6b;
+        --role-color: #FAFF1F;
+    
+        --th-color: #cbd5e1;
+        --playername-color: #ffffff;
+    
+        --button-hover: #60a5fa;
+        --header-lurkers: #ffffff;
+    }
+
+    body.light-theme {
+        --body-bg: #f3f6fa;
+        --table-bg: #ffffff;
+        --header-bg: #e8edf3;
+        --hover-bg: #f0f4f8;
+        --modal-bg: #ffffff;
+
+        --border-color: #d7dee8;
+        --text-color: #334155;
+        --secondary-text: #64748b;
+        --primary-text-color: #1e293b;
+        --error-color: #dc2626;
+        --role-color: #D7A93D;
+        --th-color: #5D6672;
+        --playername-color: #343B46;
+        --button-hover: #5D6672;
+        --header-lurkers: #334155;
+    }
+
+    body.dark-theme {
+        --body-bg: #202020;
+        --table-bg: #1a1a1a;
+        --header-bg: #2c2c2c;
+        --hover-bg: #252525;
+        --modal-bg: #171717;
+
+        --border-color: #383838;
+        --text-color: #d1d5db;
+        --secondary-text: #9ca3af;
+        --primary-text-color: #f3f4f6;
+        --error-color: #ef4444;
+        --role-color: #FAFF1F;
+        --th-color: #E4E4E4;
+        --playername-color: #ffffff;
+        --button-hover: #ffffff;
+        --header-lurkers: #ffffff;
+    }
+        
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0 auto;
+        background: var(--body-bg);
+        color: var(--text-color);
+    }
+    
+    header {
+        width: 100vw;
+        margin: 0;
+        background: var(--header-bg);
+        border-bottom: 1px solid var(--border-color);
+        padding: 18px 30px;
+    
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: var(--header-lurkers);
+    }
+    
+    .logo span {
+        color: #60a5fa;
+    }
+    
+    header nav {
+        display: flex;
+        gap: 10px;
+    }
+    
+    header nav a {
+        color: #cbd5e1;
+        text-decoration: none;
+    
+        padding: 8px 12px;
+        border-radius: 6px;
+    
+        transition: 0.2s;
+    }
+    
+    header nav a:hover {
+        background: #1e293b;
+        color: white;
+    }
+    
+    header nav a.active {
+        background: #2563eb;
+        color: white;
+    }
+
+    .content {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 40px 20px;
+    }
+    
+    
+    /* Mobile */
+    
+    @media (max-width: 650px) {
+    
+        header {
+            flex-direction: column;
+            gap: 15px;
+        }
+    
+        header nav {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+    }
+
+    h1 {
+        text-align: center;
+        color: var(--primary-text-color);
+        margin-bottom: 8px;
+    }
+
+    #updated {
+        text-align: center;
+        color: var(--secondary-text);
+        margin-bottom: 30px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        overflow: hidden;
+        border-radius: 8px;
+        background: var(--table-bg);
+        border: 1px solid var(--border-color);
+    }
+
+    th {
+        padding: 13px 10px;
+        font-size: 11px;
+        background: var(--header-bg);
+        color: var(--th-color);
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    td {
+        padding: 12px 10px;
+        border-bottom: 1px solid var(--border-color);
+        text-align: center;
+    }
+
+    tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    tbody tr:hover {
+        background: var(--hover-bg);
+    }
+
+    td:nth-child(2) {
+        text-align: left;
+        font-weight: bold;
+        font-family: "Lurkers", sans-serif;
+        color: var(--playername-color);
+    }
+
+    td:nth-child(3) {
+        font-weight: bold;
+    }
+
+    .error {
+        text-align: center;
+        color: var(--error-color);
+    }
+
+    @media (max-width: 700px) {
+        body {
+            padding: 20px 10px;
+        }
+
+        h1 {
+            font-size: 24px;
+        }
+
+        table {
+            font-size: 13px;
+        }
+
+        th, td {
+            padding: 8px 5px;
+        }
+    }
+
+    #aboutButton,
+    #settingsButton,
+    #flagsButton {
+        padding: 9px 18px;
+        background: transparent;
+        color: #8b949e;
+        border: none;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    #aboutButton:hover,
+    #settingsButton:hover,
+    #flagsButton:hover {
+        background: transparent;
+        color: var(--button-hover);
+    }
+
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: var(--modal-bg);
+    }
+
+    .modal-content {
+        position: relative;
+        width: 90%;
+        max-width: 600px;
+        margin: 10% auto;
+        padding: 25px;
+    
+        background: var(--modal-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+    
+        color: var(--text-color);
+    }
+
+    .modal-content h2 {
+        margin-top: 0;
+        color: var(--primary-text-color);
+    }
+
+    .modal-content h3 {
+        color: var(--primary-text-color);
+        margin-bottom: 5px;
+    }
+
+    .modal-content p {
+        color: var(--primary-text-color);
+        line-height: 1.6;
+    }
+
+    .close,
+    .settings-close {
+        position: absolute;
+        top: 10px;
+        right: 18px;
+        font-size: 28px;
+        color: #8b949e;
+        cursor: pointer;
+    }
+
+    .close:hover,
+    .settings-close:hover {
+        color: #ffffff;
+    }
+
+    .disclaimer {
+        font-size: 13px;
+    }
+
+    .site-header {
+        text-align: center;
+    }
+
+    h1 {
+        text-align: center;
+        color: var(--primary-text-color);
+        margin-bottom: 8px;
+    }
+
+    a {
+        color: var(--primary-text-color);
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: var(--primary-text-color);
+        text-decoration: none;
+    }
+
+    .about-link {
+        color: var(--secondary-text);
+    }
+
+    .about-link:hover {
+        color: var(--secondary-text);
+    }
+
+    body.light-theme .about-link {
+        color: #b4bfd1;
+    }
+
+    body.light-theme .about-link:hover {
+        color: #b4bfd1;
+    }
+
+    .title-link {
+        color: var(--primary-text-color);
+    }
+
+    .title-link:hover {
+        color: var(--primary-text-color);
+    }
+
+    .default-link {
+        color: var(--primary-text-color);
+    }
+
+    .default-link:hover {
+        color: var(--primary-text-color);
+    }
+        
+    .bottom-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 25px;
+    }
+
+    .player-role {
+        color: var(--role-color);
+        font-family: "Lurkers", sans-serif;
+        font-weight: bold;
+        margin-right: 6px;
+    }
+
+    .history-controls {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 22px;
+        flex-wrap: wrap;
+    }
+    
+    .history-controls input,
+    .history-controls button {
+        padding: 8px 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 6px;
+        background: var(--table-bg);
+        color: var(--text-color);
+        font-family: inherit;
+        font-size: 13px;
+    }
+    
+    .history-controls button {
+        cursor: pointer;
+    }
+    
+    .history-controls button:hover {
+        background: var(--hover-bg);
+    }
+    
+    #viewHistoryButton {
+        color: #58a6ff;
+    }
+
+    .rank-number {
+        display: block;
+        line-height: 1;
+        transform: translateY(-2px);
+    }
+    
+    .rank-change {
+        display: block;
+        margin-top: 2px;
+        font-size: 10px;
+        line-height: 1;
+    }
+    
+    .rank-change.increase {
+        color: #3fb950;
+    }
+    
+    .rank-change.decrease {
+        color: #f85149;
+    }
+
+    .rank-arrow {
+        width: 8px;
+        height: 8px;
+        vertical-align: middle;
+        fill: currentColor;
+        margin-right: 2px;
+    }
+
+    .rank-arrow.down {
+        transform: translateY(-1px);
+    }
+    
+    .rank-change.same {
+        color: var(--secondary-text);
+    }
+    
+    .rank-change.new {
+        color: #58a6ff;
+    }
+
+    .rank-change-number {
+        font-family: "ArchivoBlack", sans-serif;
+    }
+
+    .game-mode-selector {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+        margin: 18px 0 25px;
+    }
+    
+    .mode-button {
+        padding: 9px 16px;
+        background: transparent;
+        color: var(--secondary-text);
+        border: 1px solid transparent;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: 0.15s ease;
+    }
+    
+    .mode-button:hover {
+        color: var(--primary-text-color);
+        background: var(--hover-bg);
+    }
+    
+    .mode-button.active {
+        color: var(--primary-text-color);
+        background: var(--header-bg);
+        border-color: var(--border-color);
+    }
+
+    .site-footer {
+        margin-top: 30px;
+        padding: 15px 0;
+        text-align: center;
+        font-size: 12px;
+        color: var(--secondary-text);
+    }
+
+    .setting-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+    }
+
+    .setting-row + .setting-row {
+        margin-top: 12px;
+    }
+
+    .toggle {
+        position: relative;
+        display: inline-block;
+        width: 42px;
+        height: 24px;
+        flex-shrink: 0;
+    }
+    
+    .toggle input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+    
+    .toggle-slider {
+        position: absolute;
+        inset: 0;
+        cursor: pointer;
+        background: var(--secondary-text);
+        border-radius: 999px;
+        transition: 0.2s;
+    }
+    
+    .toggle-slider::before {
+        content: "";
+        position: absolute;
+        width: 18px;
+        height: 18px;
+        left: 3px;
+        top: 3px;
+        background: white;
+        border-radius: 50%;
+        transition: 0.2s;
+    }
+    
+    .toggle input:checked + .toggle-slider {
+        background: #58a6ff;
+    }
+    
+    .toggle input:checked + .toggle-slider::before {
+        transform: translateX(18px);
+    }
+
+    .sort-arrow {
+        width: 8px;
+        height: 8px;
+        margin-left: 4px;
+        vertical-align: middle;
+        fill: currentColor;
+        display: inline-block;
+    }
+
+    #changeComparison {
+        appearance: none;
+        -webkit-appearance: none;
+    
+        min-width: 130px;
+        padding: 7px 32px 7px 10px;
+    
+        font-family: inherit;
+        font-size: 13px;
+        color: var(--primary-text);
+    
+        background-color: var(--secondary-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 6px;
+    
+        cursor: pointer;
+        outline: none;
+    
+        background-image:
+            linear-gradient(45deg, transparent 50%, var(--secondary-text) 50%),
+            linear-gradient(135deg, var(--secondary-text) 50%, transparent 50%);
+        background-position:
+            calc(100% - 13px) 50%,
+            calc(100% - 9px) 50%;
+        background-size:
+            4px 4px,
+            4px 4px;
+        background-repeat: no-repeat;
+    
+        transition:
+            border-color 0.15s ease,
+            background-color 0.15s ease;
+    }
+    
+    #changeComparison:hover {
+        border-color: var(--accent-color);
+    }
+    
+    #changeComparison:focus {
+        border-color: var(--accent-color);
+    }
+    
+    #changeComparison option {
+        font-family: inherit;
+        font-size: 13px;
+        color: var(--primary-text);
+        background-color: var(--secondary-bg);
+    }
+        
+
+
+    /* Leaderboard intro animation */
+    @keyframes topRankReveal {
+        0% {
+            opacity: 0;
+            transform: translateY(10px) scale(0.985);
+            filter: brightness(1);
+        }
+        45% {
+            opacity: 1;
+            filter: brightness(1.75);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+            filter: brightness(1);
+        }
+    }
+
+    @keyframes rowReveal {
+        from { opacity: 0; transform: translateY(5px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes goldParticle {
+        0% { opacity: 0; transform: translate(0, 0) scale(.45) rotate(0deg); }
+        18% { opacity: 1; }
+        100% { opacity: 0; transform: translate(var(--particle-x), var(--particle-y)) scale(0) rotate(150deg); }
+    }
+
+    tbody tr.reveal-row td {
+        animation: rowReveal .34s ease-out both;
+    }
+
+    tbody tr.top-rank-row td {
+        position: relative;
+        overflow: visible;
+        animation: topRankReveal .85s ease-out both;
+        border-top: 1px solid var(--rank-glow);
+        border-bottom: 1px solid var(--rank-glow);
+        background: var(--rank-tint);
+        box-shadow: inset 0 1px 0 var(--rank-glow), inset 0 -1px 0 var(--rank-glow);
+    }
+
+    tbody tr.top-rank-row td:first-child {
+        border-left: 2px solid var(--rank-glow);
+        box-shadow: inset 2px 0 0 var(--rank-glow), inset 0 1px 0 var(--rank-glow), inset 0 -1px 0 var(--rank-glow);
+        border-radius: 7px 0 0 7px;
+    }
+
+    tbody tr.top-rank-row td:last-child {
+        border-right: 2px solid var(--rank-glow);
+        border-radius: 0 7px 7px 0;
+    }
+
+    tbody tr.top-rank-1 { --rank-glow: rgba(255, 205, 55, .95); --rank-tint: rgba(255, 190, 35, .12); }
+    tbody tr.top-rank-2 { --rank-glow: rgba(205, 215, 230, .9); --rank-tint: rgba(190, 205, 225, .10); }
+    tbody tr.top-rank-3 { --rank-glow: rgba(205, 132, 75, .9); --rank-tint: rgba(190, 112, 55, .10); }
+
+    .rank-particle {
+        position: absolute;
+        z-index: 5;
+        top: 50%;
+        left: var(--particle-start);
+        width: 4px;
+        height: 4px;
+        border-radius: 1px;
+        background: var(--rank-glow);
+        box-shadow: 0 0 7px 2px var(--rank-glow);
+        pointer-events: none;
+        animation: goldParticle .9s ease-out var(--particle-delay) both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        tbody tr.reveal-row td,
+        tbody tr.top-rank-row td,
+        .rank-particle {
+            animation: none !important;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        Lurkers.io <span>Hub</span>
+    </div>
+
+    <nav>
+        <a href="index.html" class="active">Leaderboard</a>
+        <a href="guide.html">Guide</a>
+        <a href="flag.html">Flags</a>
+        <a href="skins.html">Skins</a>
+    </nav>
+</header>
+
+<div class="content">
+
+    <h1 data-i18n="title">Lurkers.io Leaderboard</h1>
+    
+    <div class="game-mode-selector">
+        <button class="mode-button active" data-mode="bedwars">
+            Bedwars
+        </button>
+    
+        <button class="mode-button" data-mode="ctf">
+            Capture the Flag
+        </button>
+    
+        <button class="mode-button" data-mode="team-deathmatch">
+            Team Deathmatch
+        </button>
+    </div>
+
+    <div class="history-controls">
+        <select id="historyDate">
+            <option value="">Loading dates...</option>
+        </select>
+    
+        <button id="viewHistoryButton">View</button>
+        <button id="currentLeaderboardButton">Current</button>
+    </div>
+        
+    <div id="updated">
+        <span id="updatedLabel" data-i18n="loadingLeaderboard">Loading leaderboard...</span>
+    </div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th data-i18n="rank">Rank</th>
+                <th data-i18n="player">Player</th>
+                <th data-sort="score">
+                    <span data-i18n="score">Score</span>
+                    <svg class="sort-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                        <polygon fill="currentColor" points="5,1 8,4 2,4"></polygon>
+                        <polygon fill="currentColor" points="2,5 8,5 5,8"></polygon>
+                    </svg>
+                </th>
+                <th data-sort="kills">
+                    <span data-i18n="kills">Kills</span>
+                    <svg class="sort-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                        <polygon fill="currentColor" points="5,1 8,4 2,4"></polygon>
+                        <polygon fill="currentColor" points="2,5 8,5 5,8"></polygon>
+                    </svg>
+                </th>
+                <th data-sort="deaths">
+                    <span data-i18n="deaths">Deaths</span>
+                    <svg class="sort-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                        <polygon fill="currentColor" points="5,1 8,4 2,4"></polygon>
+                        <polygon fill="currentColor" points="2,5 8,5 5,8"></polygon>
+                    </svg>
+                </th>
+                <th data-sort="kd">
+                    <span data-i18n="kd">K/D Ratio</span>
+                    <svg class="sort-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                        <polygon fill="currentColor" points="5,1 8,4 2,4"></polygon>
+                        <polygon fill="currentColor" points="2,5 8,5 5,8"></polygon>
+                    </svg>
+                </th>
+                <th data-sort="totalGames">
+                    <span data-i18n="totalgames">Total Games</span>
+                    <svg class="sort-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                        <polygon fill="currentColor" points="5,1 8,4 2,4"></polygon>
+                        <polygon fill="currentColor" points="2,5 8,5 5,8"></polygon>
+                    </svg>
+                </th>
+                <th data-sort="wins">
+                    <span data-i18n="wins">Games Won</span>
+                    <svg class="sort-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                        <polygon fill="currentColor" points="5,1 8,4 2,4"></polygon>
+                        <polygon fill="currentColor" points="2,5 8,5 5,8"></polygon>
+                    </svg>
+                </th>
+                <th data-sort="losses">
+                    <span data-i18n="losses">Games Lost</span>
+                    <svg class="sort-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                        <polygon fill="currentColor" points="5,1 8,4 2,4"></polygon>
+                        <polygon fill="currentColor" points="2,5 8,5 5,8"></polygon>
+                    </svg>
+                </th>
+                <th data-sort="winRate">
+                    <span data-i18n="winRate">Win Rate</span>
+                      <svg class="sort-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                        <polygon fill="currentColor" points="5,1 8,4 2,4"></polygon>
+                        <polygon fill="currentColor" points="2,5 8,5 5,8"></polygon>
+                    </svg>
+                </th>
+            </tr>
+        </thead>
+    
+        <tbody id="leaderboard">
+        </tbody>
+    </table>
+    
+    <div class="bottom-buttons">
+        <button id="aboutButton" data-i18n="about">About</button>
+        <button id="settingsButton" data-i18n="settings">Settings</button>
+        <button id="flagsButton" data-i18n="flags">Flags</button>
+    </div>
+    
+        <div id="aboutModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+    
+                <h2 data-i18n="about">About</h2>
+    
+                <h3 data-i18n="scorecalculation">Score calculation</h3>
+                
+                <p data-i18n="scorecalculateformula">
+                    (Win Rate × 100) + (K/D Ratio × 100)
+                </p>
+                
+                <small style="color: #8b949e;" data-i18n="scorenote">
+                    If K/D Ratio is N/A, it is treated as 1.00 for calculation. For reference only, statistics are calculated by Lurkers.io
+                </small>
+    
+                <h3 data-i18n="datasource">Data source</h3>
+                <p data-i18n="datafrom">
+                    Data sourced from Lurkers.io via PlayFab
+                </p>
+    
+                <h3 data-i18n="build">Build</h3>
+    
+                <p data-i18n="createdbyaethericnebula">
+                    Created by AethericNebula
+                </p>
+            </div>
+        </div>
+    
+        <div id="settingsModal" class="modal">
+            <div class="modal-content">
+                <span class="settings-close">&times;</span>
+    
+                <h2 data-i18n="settings">Settings</h2>
+    
+                <h3 data-i18n="languages">Languages</h3>
+    
+                <label>
+                    <input type="radio" name="language" value="en" checked>
+                    English
+                </label>
+    
+                <br>
+    
+                <label>
+                    <input type="radio" name="language" value="zh">
+                    简体中文
+                </label>
+            
+                <br>
+    
+                <label>
+                    <input type="radio" name="language" value="ja">
+                    日本語
+                </label>
+    
+                <br>
+    
+                <label>
+                    <input type="radio" name="language" value="es">
+                    Español
+                </label>
+    
+                <br>
+    
+                <label>
+                    <input type="radio" name="language" value="de">
+                    Deutsch
+                </label>
+    
+                <br>
+    
+                <label>
+                    <input type="radio" name="language" value="fr">
+                    Français
+                </label>
+    
+                <br>
+    
+                <label>
+                    <input type="radio" name="language" value="it">
+                    Italiano
+                </label>
+    
+                <br>
+    
+                <label>
+                    <input type="radio" name="language" value="ru">
+                    Русский
+                </label>
+    
+                <br>
+    
+                <label>
+                    <input type="radio" name="language" value="pt">
+                    Português
+                </label>
+    
+                <h3 data-i18n="theme">Theme</h3>
+    
+                <label>
+                    <input type="radio" name="theme" value="dark-blue" checked>
+                    <span data-i18n="darkblue">Default</span>
+                </label>
+    
+                <br>
+    
+                <label>
+                    <input type="radio" name="theme" value="light">
+                    <span data-i18n="lighttheme">Light</span>
+                </label>
+    
+                <br>
+    
+                <label>
+                    <input type="radio" name="theme" value="dark">
+                    <span data-i18n="darktheme">Dark</span>
+                </label>
+    
+                <h3 data-i18n="othersettings">Other Settings</h3>
+    
+                <div class="setting-row">
+                    <span class="setting-label" data-i18n="showallchanges">
+                        Show All Changes
+                    </span>
+                
+                    <label class="toggle">
+                        <input type="checkbox" id="showAllChanges">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+    
+                <div class="setting-row" id="changeComparisonSetting">
+                    <span class="setting-label" data-i18n="compareChangesAgainst">
+                        Compare changes against
+                    </span>
+                
+                    <select id="changeComparison">
+                        <option value="1" data-i18n="newest">newest</option>
+                        <option value="2" data-i18n="oneDayAgo">yesterday</option>
+                    </select>
+                </div>
+        </div>
+    </div>  
+
+</div>
+
+<footer class="site-footer">
+    Hosted by GitHub Pages · Data provided by PlayFab
+</footer>
+
+    
+<script>
+async function loadAvailableHistoryDates() {
+    const dateSelect = document.getElementById("historyDate");
+
+    try {
+        // Detect the GitHub repository from the GitHub Pages URL.
+        const owner = location.hostname.split(".")[0];
+        const pathParts = location.pathname.split("/").filter(Boolean);
+
+        const repo = pathParts.length > 0
+            ? pathParts[0]
+            : `${owner}.github.io`;
+
+        const apiUrl =
+            `https://api.github.com/repos/${owner}/${repo}/contents/history`;
+
+        const response = await fetch(apiUrl);
+
+        if (!response.ok) {
+            throw new Error(`GitHub API HTTP ${response.status}`);
+        }
+
+        const files = await response.json();
+
+        const dates = files
+            .filter(file =>
+                file.type === "file" &&
+                /^\d{4}-\d{2}-\d{2}\.json$/.test(file.name)
+            )
+            .map(file => file.name.replace(".json", ""))
+            .sort()
+            .reverse();
+
+        dateSelect.innerHTML = "";
+
+        if (dates.length === 0) {
+            dateSelect.innerHTML =
+                '<option value="">No history available</option>';
+            return;
+        }
+
+        dateSelect.innerHTML =
+            '<option value="">Select a date...</option>';
+
+        dates.forEach(date => {
+            const option = document.createElement("option");
+            option.value = date;
+            option.textContent = date;
+            dateSelect.appendChild(option);
+        });
+
+    } catch (error) {
+        console.error("Failed to load history dates:", error);
+
+        dateSelect.innerHTML =
+            '<option value="">Could not load dates</option>';
+    }
+}
+    
+let hasPlayedLeaderboardIntro = false;
+
+async function loadLeaderboard() {
+    try {
+        const [response, rolesResponse, previousHistory] = await Promise.all([
+            fetch(
+                (selectedHistoryDate
+                    ? `history/${selectedHistoryDate}.json`
+                    : leaderboardFiles[currentGamemode]
+                ) + "?cache=" + Date.now()
+            ),
+            fetch(
+                "roles.json?cache=" + Date.now()
+            ),
+            selectedHistoryDate
+                ? Promise.resolve(null)
+                : loadPreviousHistory(
+                    Number(localStorage.getItem("changeComparison") || 2)
+                )
+        ]);
+
+        if (!response.ok) {
+            throw new Error("Leaderboard HTTP " + response.status);
+        }
+
+        if (!rolesResponse.ok) {
+            throw new Error("Roles HTTP " + rolesResponse.status);
+        }
+
+        const data = await response.json();
+        const roles = await rolesResponse.json();
+
+        const leaderboardData = selectedHistoryDate
+            ? data[historyModes[currentGamemode]]
+            : data;
+        
+        if (!leaderboardData || !Array.isArray(leaderboardData.players)) {
+            throw new Error(
+                "Invalid leaderboard data for " +
+                currentGamemode +
+                (selectedHistoryDate ? " on " + selectedHistoryDate : "")
+            );
+        }
+        
+        const previousPlayers =
+            previousHistory
+                ? previousHistory[historyModes[currentGamemode]]?.players || []
+                : [];
+
+        const previousRanks = {};
+
+        previousPlayers.forEach((player, index) => {
+            previousRanks[player["Account ID"]] = index + 1;
+        });
+
+        const previousPlayersById = {};
+
+        previousPlayers.forEach(player => {
+            previousPlayersById[player["Account ID"]] = player;
+        });
+
+        const leaderboard = document.getElementById("leaderboard");
+        leaderboard.innerHTML = "";
+
+        const currentRanks = {};
+
+        leaderboardData.players.forEach((player, index) => {
+            currentRanks[player["Account ID"]] = index + 1;
+        });
+
+        let sortedPlayers = [...leaderboardData.players];
+
+        if (sortColumn) {
+            sortedPlayers.sort((a, b) => {
+                let valueA;
+                let valueB;
+        
+                switch (sortColumn) {
+                    case "score":
+                        valueA = a["Score"];
+                        valueB = b["Score"];
+                        break;
+        
+                    case "kills":
+                        valueA = a["Kills"];
+                        valueB = b["Kills"];
+                        break;
+        
+                    case "deaths":
+                        valueA = a["Deaths"];
+                        valueB = b["Deaths"];
+                        break;
+        
+                    case "kd":
+                        valueA = a["Deaths"] === 0
+                            ? Infinity
+                            : a["Kills"] / a["Deaths"];
+        
+                        valueB = b["Deaths"] === 0
+                            ? Infinity
+                            : b["Kills"] / b["Deaths"];
+                        break;
+        
+                    case "wins":
+                        valueA = a["Games Won"];
+                        valueB = b["Games Won"];
+                        break;
+        
+                    case "losses":
+                        valueA = a["Games Lost"];
+                        valueB = b["Games Lost"];
+                        break;
+        
+                    case "totalGames":
+                        valueA =
+                            a["Games Won"] + a["Games Lost"];
+        
+                        valueB =
+                            b["Games Won"] + b["Games Lost"];
+                        break;
+        
+                    case "winRate":
+                        const totalA =
+                            a["Games Won"] + a["Games Lost"];
+        
+                        const totalB =
+                            b["Games Won"] + b["Games Lost"];
+        
+                        valueA = totalA === 0
+                            ? 0
+                            : a["Games Won"] / totalA;
+        
+                        valueB = totalB === 0
+                            ? 0
+                            : b["Games Won"] / totalB;
+                        break;
+        
+                    default:
+                        return 0;
+                }
+        
+                if (valueA < valueB) {
+                    return sortDirection === "asc" ? -1 : 1;
+                }
+
+                if (valueA > valueB) {
+                    return sortDirection === "asc" ? 1 : -1;
+                }
+        
+                return 0;
+            });
+        }
+
+        sortedPlayers.forEach((player, index) => {
+            const row = document.createElement("tr");
+            const currentRank = currentRanks[player["Account ID"]];
+
+            if (!hasPlayedLeaderboardIntro) {
+                row.classList.add("reveal-row");
+                if (currentRank >= 1 && currentRank <= 3) {
+                    row.classList.add("top-rank-row", `top-rank-${currentRank}`);
+                    row.style.animationDelay = `${(currentRank - 1) * 0.48}s`;
+                } else {
+                    row.style.animationDelay = `${1.45 + Math.min(index - 3, 24) * 0.045}s`;
+                }
+            }
+            const playerId = player["Account ID"];
+            const previousRank = previousRanks[playerId];
+            const previousPlayer = previousPlayersById[playerId];
+            console.log(
+                "DEBUG:",
+                player["Player Name"],
+                playerId,
+                "Kills:", previousPlayer?.["Kills"],
+                "Deaths:", previousPlayer?.["Deaths"],
+                "Score:", previousPlayer?.["Score"],
+                "Games Won:", previousPlayer?.["Games Won"],
+                "Games Lost:", previousPlayer?.["Games Lost"]
+            );
+                                    
+            let rankChangeHtml = "";
+
+            if (!selectedHistoryDate && previousRank === undefined) {
+                rankChangeHtml = `
+                    <span class="rank-change new rank-change-number" data-i18n="new">NEW</span>
+                `;
+            } else if (!selectedHistoryDate && currentRank < previousRank) {
+                rankChangeHtml = `
+                    <span class="rank-change increase">
+                        <svg class="rank-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                            <polygon points="5,1 9,8 1,8"></polygon>
+                        </svg>
+                        <span class="rank-change-number">${previousRank - currentRank}</span>
+                    </span>
+                `;
+            } else if (!selectedHistoryDate && currentRank > previousRank) {
+                rankChangeHtml = `
+                    <span class="rank-change decrease">
+                        <svg class="rank-arrow down" viewBox="0 0 10 10" aria-hidden="true">
+                            <polygon points="1,2 9,2 5,9"></polygon>
+                        </svg>
+                        <span class="rank-change-number">${currentRank - previousRank}</span>
+                    </span>
+                `;
+            } else if (!selectedHistoryDate) {
+                rankChangeHtml = `
+                    <span class="rank-change same">
+                        <svg class="rank-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                            <rect x="1" y="2.5" width="8" height="1.2"></rect>
+                            <rect x="1" y="6.3" width="8" height="1.2"></rect>
+                        </svg>
+                    </span>
+                `;
+            }
+
+            const kd = player["Deaths"] === 0
+                    ? null
+                    : player["Kills"] / player["Deaths"];
+
+            const previousKd =
+                previousPlayer && previousPlayer["Deaths"] !== 0
+                    ? previousPlayer["Kills"] / previousPlayer["Deaths"]
+                    : null;
+
+            const totalGames =
+                player["Games Won"] + player["Games Lost"];
+
+            const winRate = totalGames === 0
+                    ? 0
+                    : (player["Games Won"] / totalGames) * 100;
+
+            const previousTotalGames =
+                previousPlayer
+                    ? previousPlayer["Games Won"] + previousPlayer["Games Lost"]
+                    : 0;
+            
+            const previousWinRate =
+                previousPlayer && previousTotalGames > 0
+                    ? (previousPlayer["Games Won"] / previousTotalGames) * 100
+                    : null;
+
+            // Use Account ID to find the player's role
+            const roleInfo = roles[playerId];
+
+            // Only display the role if this Account ID exists in roles.json
+            const roleHtml = roleInfo
+                ? `<span class="player-role">[${escapeHtml(roleInfo.role)}]</span>`
+                : "";
+
+            row.innerHTML = `
+                <td>
+                    <span class="rank-number">${currentRank}</span>
+                    ${selectedHistoryDate ? "" : rankChangeHtml}
+                </td>
+
+                <td
+                    class="player-name"
+                    data-account-id="${escapeHtml(playerId)}"
+                    title="Right-click to copy Account ID: ${escapeHtml(playerId)}"
+                >
+                    ${roleHtml}${escapeHtml(player["Player Name"])}
+                </td>
+
+                <td>
+                    <span class="stat-value">
+                        ${player["Score"].toLocaleString()}
+                    </span>
+                    ${!selectedHistoryDate && showAllChanges
+                        ? formatChange(
+                            player["Score"],
+                            previousPlayer?.["Score"]
+                        )
+                        : ""}
+                </td>
+
+                <td>
+                    <span class="stat-value">
+                        ${player["Kills"].toLocaleString()}
+                    </span>
+                    ${!selectedHistoryDate && showAllChanges
+                        ? formatChange(
+                            player["Kills"],
+                            previousPlayer?.["Kills"]
+                        )
+                        : ""}
+                </td>
+
+                <td>
+                    <span class="stat-value">
+                        ${player["Deaths"].toLocaleString()}
+                    </span>
+                    ${!selectedHistoryDate && showAllChanges
+                        ? formatChange(
+                            player["Deaths"],
+                            previousPlayer?.["Deaths"],
+                            0,
+                            "",
+                            true
+                        )
+                        : ""}
+                </td>
+
+                <td>
+                    <span class="stat-value">
+                        ${kd === null ? "N/A" : kd.toFixed(2)}
+                    </span>
+                    ${!selectedHistoryDate && showAllChanges && kd !== null && previousKd !== null
+                        ? formatChange(kd, previousKd, 2)
+                        : ""}
+                </td>
+
+                <td>
+                    <span class="rank-number">${totalGames}</span>
+                    ${!selectedHistoryDate && showAllChanges && previousPlayer
+                        ? formatChange(
+                            totalGames,
+                            previousPlayer["Games Won"] + previousPlayer["Games Lost"]
+                        )
+                        : ""}
+                </td>
+
+                <td>
+                    <span class="stat-value">
+                        ${player["Games Won"].toLocaleString()}
+                    </span>
+                    ${!selectedHistoryDate && showAllChanges
+                        ? formatChange(
+                            player["Games Won"],
+                            previousPlayer?.["Games Won"]
+                        )
+                        : ""}
+                </td>
+
+                <td>
+                    <span class="stat-value">
+                        ${player["Games Lost"].toLocaleString()}
+                    </span>
+                    ${!selectedHistoryDate && showAllChanges
+                        ? formatChange(
+                            player["Games Lost"],
+                            previousPlayer?.["Games Lost"],
+                            0,
+                            "",
+                            true
+                        )
+                        : ""}
+                </td>
+
+                <td>
+                    <span class="stat-value">
+                        ${winRate.toFixed(2)}%
+                    </span>
+                    ${!selectedHistoryDate && showAllChanges && previousWinRate !== null
+                        ? formatChange(winRate, previousWinRate, 2, "%")
+                        : ""}
+                </td>
+            `;
+
+            if (!hasPlayedLeaderboardIntro) {
+                row.querySelectorAll("td").forEach(cell => {
+                    cell.style.animationDelay = row.style.animationDelay || "0s";
+                });
+            }
+
+            leaderboard.appendChild(row);
+
+            if (!hasPlayedLeaderboardIntro && currentRank >= 1 && currentRank <= 3) {
+                row.querySelectorAll("td").forEach((cell, cellIndex) => {
+                    for (let particleIndex = 0; particleIndex < 2; particleIndex++) {
+                        const particle = document.createElement("span");
+                        particle.className = "rank-particle";
+                        particle.style.setProperty(
+                            "--particle-start",
+                            particleIndex === 0 ? "12%" : "88%"
+                        );
+                        particle.style.setProperty(
+                            "--particle-x",
+                            `${(particleIndex === 0 ? -1 : 1) * (10 + ((cellIndex * 7 + particleIndex * 11) % 24))}px`
+                        );
+                        particle.style.setProperty(
+                            "--particle-y",
+                            `${-12 - ((cellIndex * 5 + particleIndex * 9) % 22)}px`
+                        );
+                        particle.style.setProperty(
+                            "--particle-delay",
+                            `${(currentRank - 1) * 0.48 + (cellIndex % 4) * 0.025}s`
+                        );
+                        cell.appendChild(particle);
+                    }
+                });
+            }
+        });
+
+        if (!hasPlayedLeaderboardIntro) {
+            hasPlayedLeaderboardIntro = true;
+        }
+
+        if (selectedHistoryDate) {
+            document.getElementById("updated").textContent =
+                "Historical leaderboard: " + selectedHistoryDate;
+        } else if (leaderboardData.updatedAt) {
+            const date = new Date(leaderboardData.updatedAt);
+        
+            document.getElementById("updated").textContent =
+                "Last fetched: " + date.toLocaleString();
+        }
+
+    } catch (error) {
+        console.error(error);
+
+        document.getElementById("updatedLabel").textContent =
+            "Failed to load leaderboard.";
+    }
+}
+
+async function loadPreviousHistory(daysAgo = 1) {
+    const now = new Date();
+
+    // Get current Vancouver time
+    const vancouverTime = new Date(
+        now.toLocaleString("en-US", {
+            timeZone: "America/Vancouver"
+        })
+    );
+
+    // Today's snapshot time: 20:30 Vancouver time
+    const snapshotTime = new Date(vancouverTime);
+
+    snapshotTime.setHours(20, 30, 0, 0);
+
+    // If today's snapshot has not happened yet,
+    // the latest snapshot is yesterday's.
+    if (vancouverTime < snapshotTime) {
+        snapshotTime.setDate(snapshotTime.getDate() - 1);
+    }
+
+    // Go back the requested number of snapshots
+    snapshotTime.setDate(
+        snapshotTime.getDate() - (daysAgo - 1)
+    );
+
+    // Convert the snapshot time to UTC
+    const utcTime = new Date(
+        snapshotTime.toLocaleString("en-US", {
+            timeZone: "UTC"
+        })
+    );
+
+    const dateString =
+        utcTime.getUTCFullYear() + "-" +
+        String(utcTime.getUTCMonth() + 1).padStart(2, "0") + "-" +
+        String(utcTime.getUTCDate()).padStart(2, "0");
+
+    console.log("daysAgo:", daysAgo);
+    console.log("Loading history:", dateString);
+
+    try {
+        const response = await fetch(
+            `history/${dateString}.json?cache=${Date.now()}`
+        );
+
+        if (response.ok) {
+            return await response.json();
+        }
+    } catch (error) {
+        console.error("Failed to load history:", error);
+    }
+
+    return null;
+}
+    
+function escapeHtml(text) {
+    const div = document.createElement("div");
+    div.textContent = text;
+    return div.innerHTML;
+}
+
+function formatChange(current, previous, decimals = 0, suffix = "", reverse = false) {
+    console.log("CHANGE:", current, previous);
+    if (previous === undefined || previous === null) {
+        return "";
+    }
+
+    const change = current - previous;
+
+    if (change === 0) {
+        return `
+            <span class="rank-change same">
+                <svg class="rank-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                    <rect x="1" y="2.5" width="8" height="1.2"></rect>
+                    <rect x="1" y="6.3" width="8" height="1.2"></rect>
+                </svg>
+            </span>
+        `;
+    }
+
+    const arrow = change > 0
+        ? `
+            <svg class="rank-arrow" viewBox="0 0 10 10" aria-hidden="true">
+                <polygon points="5,1 9,8 1,8"></polygon>
+            </svg>
+        `
+        : `
+            <svg class="rank-arrow down" viewBox="0 0 10 10" aria-hidden="true">
+                <polygon points="1,2 9,2 5,9"></polygon>
+            </svg>
+        `;
+
+    return `
+        <span class="rank-change ${
+            (change > 0) !== reverse ? "increase" : "decrease"
+        }">
+            ${arrow}
+            <span class="rank-change-number">
+                ${Math.abs(change).toFixed(decimals)}${suffix}
+            </span>
+        </span>
+    `;
+}
+
+const translations = {
+    en: {
+        title: "Lurkers.io Leaderboard",
+        rank: "Rank",
+        player: "Player",
+        score: "Score",
+        kills: "Kills",
+        deaths: "Deaths",
+        kd: "K/D Ratio",
+        winRate: "Win Rate",
+        wins: "Games Won",
+        losses: "Games Lost",
+        settings: "Settings",
+        about: "About",
+        scorecalculation: "Score Calculation",
+        build: "Build",
+        createdbyaethericnebula: "Created by AethericNebula",
+        datafrom: "Data sourced from Lurkers.io via PlayFab",
+        scorecalculateformula: "(Win Rate × 100) + (K/D Ratio × 100)",
+        datasource: "Data source",
+        scorenote: "If K/D Ratio is N/A, it is treated as 1.00 for calculation. For reference only, statistics are calculated by Lurkers.io",
+        theme: "Theme",
+        darkblue: "Default",
+        lighttheme: "Light",
+        languages: "Languages",
+        gamemode: "Gamemode",
+        darktheme: "Dark",
+        new: "NEW",
+        showallchanges: "Show All Changes",
+        othersettings: "Other Settings",
+        totalgames: "Total Games",
+        compareChangesAgainst: "Compare Changes Against:",
+        oneDayAgo: "yesterday",
+        newest: "newest",
+        flags: "Flaglist"
+    },
+
+    zh: {
+        title: "Lurkers.io 排行榜",
+        rank: "排名",
+        player: "玩家",
+        score: "分数",
+        kills: "击杀",
+        deaths: "死亡",
+        kd: "K/D 比率",
+        winRate: "胜率",
+        wins: "胜场",
+        losses: "负场",
+        settings: "设置",
+        about: "关于",
+        scorecalculation: "分数计算方式",
+        build: "开发说明",
+        createdbyaethericnebula: "开发者：以太星云",
+        datafrom: "数据源自Lurkers.io，通过PlayFab提供",
+        scorecalculateformula: "(胜率 × 100) + (K/D 比率 × 100)",
+        datasource: "数据来源",
+        scorenote: "若 K/D 比率显示为 N/A，计算时将按 1.00 计。本统计数据仅供参考，由 Lurkers.io 提供计算",
+        theme: "主题",
+        darkblue: "默认",
+        lighttheme: "浅色",
+        languages: "语言",
+        gamemode: "游戏模式",
+        darktheme: "黑暗",
+        new: "NEW",
+        showallchanges: "显示所有变化",
+        othersettings: "其他设置",
+        totalgames: "总场数",
+        compareChangesAgainst: "变化比较：",
+        oneDayAgo: "昨天",
+        newest: "最新",
+        flags: "旗帜列表"
+    },
+    
+    ja: {
+        title: "Lurkers.io 順位表",
+        rank: "順位",
+        player: "プレイヤー",
+        score: "スコア",
+        kills: "キル",
+        deaths: "デス",
+        kd: "キルレ",
+        winRate: "勝率",
+        wins: "勝利数",
+        losses: "敗北数",
+        settings: "設定",
+        about: "について",
+        scorecalculation: "得点計算",
+        build: "開発",
+        version: "最新バージョン",
+        datafrom: "PlayFab経由でLurkers.ioから取得したデータ",
+        scorecalculateformula: "(胜率 × 100) + (キルレ × 100)",
+        datasource: "データ供給元",
+        scorenote: "K/D比率がN/Aの場合、計算上は1.00として扱われます。この統計は参考値であり、Lurkers.ioによって算出されています",
+        theme: "テーマ",
+        darkblue: "しょきせってい",
+        lighttheme: "ライトモード",
+        languages: "言語",
+        gamemode: "ゲームモード",
+        darktheme: "ダークテーマ",
+        new: "NEW",
+        showallchanges: "すべての変化を表示",
+        othersettings: "その他の設定",
+        totalgames: "総ゲーム数",
+        compareChangesAgainst: "変化の比較",
+        oneDayAgo: "昨日",
+        newest: "最新",
+        flags: "国旗の一覧"
+    },
+
+    es:{
+        title: "Clasificación de Lurkers.io",
+        rank: "Posición",
+        player: "Jugador",
+        score: "Puntos",
+        kills: "Bajas",
+        deaths: "Muertes",
+        kd: "Ratio K/D",
+        winRate: "% de Victorias",
+        wins: "Victorias",
+        losses: "Derrotas",
+        settings: "Opciones",
+        about: "Acerca de",
+        scorecalculation: "Cálculo de la puntuación",
+        build: "Desarrollo",
+        createdbyaethericnebula: "Desarrollado por AethericNebula",
+        datafrom: "Datos obtenidos de Lurkers.io mediante PlayFab",
+        scorecalculateformula: "(% de Victorias × 100) + (Ratio K/D × 100)",
+        datasource: "Fuente de datos",
+        scorenote: "Si el ratio K/D aparece como N/A, se calculará como 1.00. Estas estadísticas son solo de referencia y son calculadas por Lurkers.io",
+        theme: "Tema",
+        darkblue: "Defecto",
+        lighttheme: "Claro",
+        languages: "Idiomas",
+        gamemode: "Modo de Juego",
+        darktheme: "Oscuro",
+        new: "NUEVO",
+        showallchanges: "Mostrar todos los Cambios",
+        othersettings: "Otros Ajustes",
+        totalgames: "Partidas Totales",
+        compareChangesAgainst: "Comparar Cambios:",
+        oneDayAgo: "ayer",
+        newest: "más reciente",
+        flags: "Lista de Banderas"
+    },
+
+    de:{
+        title: "Lurkers.io Bestenliste",
+        rank: "Platz",
+        player: "Spieler",
+        score: "Punkte",
+        kills: "Abschüsse",
+        deaths: "Tode",
+        kd: "K/D Rate",
+        winRate: "Siegquote",
+        wins: "Siege",
+        losses: "Niederlagen",
+        settings: "Einstellungen",
+        about: "Über uns",
+        scorecalculation: "Punkte Berechnung",
+        build: "Entwicklung",
+        createdbyaethericnebula: "Entwickelt von AethericNebula",
+        datafrom: "Daten von Lurkers.io über PlayFab bezogen",
+        scorecalculateformula: "(Siegquote × 100) + (K/D Rate × 100)",
+        datasource: "Datenquelle",
+        scorenote: "Wird das K/D Rate als N/A angezeigt, wird es als 1,00 berechnet. Diese Statistiken dienen nur als Richtwert und werden von Lurkers.io berechnet",
+        theme: "Farbschema",
+        darkblue: "Voreinstellung",
+        lighttheme: "Hell",
+        languages: "Sprachen",
+        gamemode: "Spielmodus",
+        darktheme: "Dunkel",
+        new: "NEU",
+        showallchanges: "Alle Änderungen Anzeigen",
+        othersettings: "Weitere Einstellungen",
+        totalgames: "Spiele Insgesamt",
+        compareChangesAgainst: "Änderungen Vergleichen:",
+        oneDayAgo: "gestern",
+        newest: "neueste",
+        flags: "Liste der Flaggen"
+    },
+
+    fr: {
+        title: "Classement de Lurkers.io",
+        rank: "Rang",
+        player: "Joueurs",
+        score: "Score",
+        kills: "Élim.",
+        deaths: "Morts",
+        kd: "Ratio É/M",
+        winRate: "% de Vict.",
+        wins: "Vict.",
+        losses: "Déf.",
+        settings: "Options",
+        about: "À propos",
+        scorecalculation: "Calcul du Score",
+        build: "Développement",
+        createdbyaethericnebula: "Développé par AethericNebula",
+        datafrom: "Données provenant de Lurkers.io via PlayFab",
+        scorecalculateformula: "(% de Vict. × 100) + (Ratio É/M × 100)",
+        datasource: "Source des données",
+        scorenote: "Si le ratio K/D est N/A, il est traité comme 1,00 pour le calcul. À titre de référence uniquement, les statistiques sont calculées par Lurkers.io",
+        theme: "Thèmes",
+        darkblue: "Défaut",
+        lighttheme: "Mode Clair",
+        languages: "Langues",
+        gamemode: "Mode de Jeu",
+        darktheme: "Mode Sombre",
+        new: "NEW",
+        showallchanges: "Afficher tous les Changements",
+        othersettings: "Plus de Paramètres",
+        totalgames: "Parties Totales",
+        compareChangesAgainst: "Comparer les Changements:",
+        oneDayAgo: "hier",
+        newest: "plus récent",
+        flags: "Liste des Drapeaux"
+    },
+
+    it: {
+        title: "Classifica di Lurkers.io",
+        rank: "Classifica",
+        player: "Giocatore",
+        score: "Punteggio",
+        kills: "Uccisioni",
+        deaths: "Morti",
+        kd: "Rapporto K/D",
+        winRate: "Win Rate",
+        wins: "Partite Vinte",
+        losses: "Partite Perse",
+        settings: "Impostazioni",
+        about: "Informazioni",
+        scorecalculation: "Calcolo del Punteggio",
+        build: "Build",
+        createdbyaethericnebula: "Creato da AethericNebula",
+        datafrom: "Dati provenienti da Lurkers.io tramite PlayFab",
+        scorecalculateformula: "(Win Rate × 100) + (Rapporto K/D × 100)",
+        datasource: "Fonte dei Dati",
+        scorenote: "Se il rapporto K/D è N/A, viene considerato come 1,00 per il calcolo. Solo a scopo informativo, le statistiche sono calcolate da Lurkers.io",
+        theme: "Tema",
+        darkblue: "Predefinito",
+        lighttheme: "Chiaro",
+        languages: "Lingue",
+        gamemode: "Modalità di Gioco",
+        darktheme: "Scuro",
+        new: "NUOVO",
+        showallchanges: "Mostra tutte le Variazioni",
+        othersettings: "Ulteriori Impostazioni",
+        totalgames: "Partite Totali",
+        compareChangesAgainst: "Confronta le Variazioni:",
+        oneDayAgo: "ieri",
+        newest: "più recente",
+        flags: "Lista delle Bandiere"
+    },
+
+    ru: {
+        title: "Таблица Лидеров Lurkers.io",
+        rank: "Рейтинг",
+        player: "Игрок",
+        score: "Очко",
+        kills: "Киллы",
+        deaths: "Смерти",
+        kd: "Соотношение K/D",
+        winRate: "Процент Побед",
+        wins: "Победы",
+        losses: "Поражения",
+        settings: "Настройки",
+        about: "О cайте",
+        scorecalculation: "Расчёт Oчков",
+        build: "Разработка",
+        createdbyaethericnebula: "Разработано AethericNebula",
+        datafrom: "Данные получены из Lurkers.io через PlayFab",
+        scorecalculateformula: "(Процент Побед × 100) + (Соотношение K/D × 100)",
+        datasource: "Источник данных",
+        scorenote: "Если соотношение K/D указано как N/A, для расчётов оно принимается равным 1,00. Только для справки: статистика рассчитывается Lurkers.io",
+        theme: "Тема",
+        darkblue: "По Умолчанию",
+        lighttheme: "Светлая Pежим",
+        languages: "Языки",
+        gamemode: "Pежим Игры",
+        darktheme: "Тёмный Pежим",
+        new: "NEW",
+        showallchanges: "Показывать все Изменения",
+        othersettings: "Дополнительные Настройки",
+        totalgames: "Всего Игр",
+        compareChangesAgainst: "Сравнение Изменений:",
+        oneDayAgo: "вчера",
+        newest: "cамый новый",
+        flags: "Список Флагов"
+    },
+
+    pt: {
+        title: "Placar do Lurkers.io",
+        rank: "Classificação",
+        player: "Jogador",
+        score: "Pontuação",
+        kills: "Abates",
+        deaths: "Mortes",
+        kd: "Proporção K/D",
+        winRate: "Taxa de Vitória",
+        wins: "Vitórias",
+        losses: "Derrotas",
+        settings: "Configurações",
+        about: "Sobre Nós",
+        scorecalculation: "Cálculo da Pontuação",
+        build: "Desenvolvimento",
+        createdbyaethericnebula: "Desenvolvido por AethericNebula",
+        datafrom: "Dados obtidos do Lurkers.io via PlayFab",
+        scorecalculateformula: "(Taxa de Vitória × 100) + (Proporção K/D × 100)",
+        datasource: "Fonte dos Dados",
+        scorenote: "Se a proporção K/D for N/A, ela será considerada como 1,00 para o cálculo. Apenas para referência, as estatísticas são calculadas pelo Lurkers.io",
+        theme: "Tema",
+        darkblue: "Padrão",
+        lighttheme: "Tema Claro",
+        languages: "Idiomas",
+        gamemode: "Modo de Jogo",
+        darktheme: "Tema Escuro",
+        new: "NOVO",
+        showallchanges: "Mostrar Todas as Alterações",
+        othersettings: "Outras Configurações",
+        totalgames: "Total de Partidas",
+        compareChangesAgainst: "Comparar Alterações com:",
+        oneDayAgo: "ontem",
+        newest: "Mais Recente",
+        flags: "Lista de Bandeiras"
+    }
+};
+
+function linkifyLurkers() {
+    const walker = document.createTreeWalker(
+        document.body,
+        NodeFilter.SHOW_TEXT
+    );
+
+    const textNodes = [];
+
+    while (walker.nextNode()) {
+        const node = walker.currentNode;
+
+        if (node.parentElement.closest("a")) {
+            continue;
+        }
+
+        if (node.parentElement.closest("header")) {
+            continue;
+        }
+
+        if (node.nodeValue.includes("Lurkers.io")) {
+            textNodes.push(node);
+        }
+    }
+
+    textNodes.forEach(node => {
+        const fragment = document.createDocumentFragment();
+        const parts = node.nodeValue.split("Lurkers.io");
+
+        parts.forEach((part, index) => {
+            if (part) {
+                fragment.appendChild(document.createTextNode(part));
+            }
+
+            if (index < parts.length - 1) {
+                const link = document.createElement("a");
+                link.href = "https://lurkers.io";
+                link.textContent = "Lurkers.io";
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+
+                if (node.parentElement.closest("#aboutModal")) {
+                    link.classList.add("about-link");
+                } else if (node.parentElement.closest("h1")) {
+                    link.classList.add("title-link");
+                } else {
+                    link.classList.add("default-link");
+                }
+
+                fragment.appendChild(link);
+            }
+        });
+
+        node.parentNode.replaceChild(fragment, node);
+    });
+}
+
+function setLanguage(language) {
+    currentLanguage = language;
+
+    localStorage.setItem("language", language);
+
+    document.querySelectorAll("[data-i18n]").forEach(element => {
+        const key = element.dataset.i18n;
+        element.textContent = translations[language][key];
+    });
+    
+    document.querySelector(`input[name="language"][value="${language}"]`).checked = true;
+
+    linkifyLurkers();
+}
+
+document.querySelectorAll('input[name="language"]').forEach(input => {
+    input.addEventListener("change", function() {
+        setLanguage(this.value);
+    });
+});
+
+const leaderboardFiles = {
+    "Bedwars": "leaderboard-bedwars.json",
+    "Capture The Flag": "leaderboard-ctf.json",
+    "Team Deathmatch": "leaderboard-team-deathmatch.json"
+};
+
+const historyModes = {
+    "Bedwars": "bedwars",
+    "Capture The Flag": "ctf",
+    "Team Deathmatch": "team-deathmatch"
+};
+
+document.querySelectorAll(".mode-button").forEach(button => {
+    button.addEventListener("click", function() {
+        const mode = this.dataset.mode;
+
+        if (mode === "bedwars") {
+            currentGamemode = "Bedwars";
+        } else if (mode === "ctf") {
+            currentGamemode = "Capture The Flag";
+        } else if (mode === "team-deathmatch") {
+            currentGamemode = "Team Deathmatch";
+        }
+
+        localStorage.setItem("gamemode", currentGamemode);
+
+        document.querySelectorAll(".mode-button").forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+        loadLeaderboard();
+    });
+});
+
+document.querySelectorAll('input[name="theme"]').forEach(input => {
+    input.addEventListener("change", function() {
+        const theme = this.value;
+
+        localStorage.setItem("theme", theme);
+
+        document.body.classList.remove(
+            "light-theme",
+            "dark-theme"
+        );
+
+        if (theme === "light") {
+            document.body.classList.add("light-theme");
+        } else if (theme === "dark") {
+            document.body.classList.add("dark-theme");
+        }
+    });
+});
+
+let selectedHistoryDate = null;
+let currentLanguage = localStorage.getItem("language") || "en";
+let currentGamemode =
+    localStorage.getItem("gamemode") || "Bedwars";
+let showAllChanges =
+    localStorage.getItem("showAllChanges") === "true";
+let sortColumn = null;
+let sortDirection = "desc";
+
+const savedTheme =
+    localStorage.getItem("theme") || "dark-blue";
+
+document.querySelectorAll("th[data-sort]").forEach(th => {
+    th.addEventListener("click", function () {
+        const column = this.dataset.sort;
+
+        if (sortColumn === column) {
+            sortDirection =
+                sortDirection === "desc" ? "asc" : "desc";
+        } else {
+            sortColumn = column;
+            sortDirection = "desc";
+        }
+
+        loadLeaderboard();
+    });
+});
+
+document.querySelectorAll(".mode-button").forEach(button => {
+    button.classList.toggle(
+        "active",
+        button.dataset.mode === {
+            "Bedwars": "bedwars",
+            "Capture The Flag": "ctf",
+            "Team Deathmatch": "team-deathmatch"
+        }[currentGamemode]
+    );
+});
+
+document.querySelector(
+    `input[name="theme"][value="${savedTheme}"]`
+).checked = true;
+
+if (savedTheme === "light") {
+    document.body.classList.add("light-theme");
+} else if (savedTheme === "dark") {
+    document.body.classList.add("dark-theme");
+}
+
+const changeComparison =
+    document.getElementById("changeComparison");
+
+const changeComparisonSetting =
+    document.getElementById("changeComparisonSetting");
+
+changeComparison.value =
+    localStorage.getItem("changeComparison") || "2";
+
+document.getElementById("showAllChanges").checked =
+    showAllChanges;
+
+changeComparisonSetting.style.display =
+    showAllChanges ? "flex" : "none";
+
+document.getElementById("showAllChanges")
+    .addEventListener("change", function () {
+        showAllChanges = this.checked;
+
+        localStorage.setItem(
+            "showAllChanges",
+            showAllChanges
+        );
+
+        if (showAllChanges) {
+            changeComparisonSetting.style.display = "flex";
+        } else {
+            changeComparisonSetting.style.display = "none";
+
+            localStorage.setItem(
+                "changeComparison",
+                "2"
+            );
+
+            changeComparison.value = "2";
+        }
+
+        loadLeaderboard();
+    });
+
+changeComparison.addEventListener("change", function () {
+    localStorage.setItem(
+        "changeComparison",
+        this.value
+    );
+
+    loadLeaderboard();
+});
+
+const historyDateInput = document.getElementById("historyDate");
+
+document.getElementById("viewHistoryButton")
+    .addEventListener("click", function () {
+        const date = historyDateInput.value;
+
+        if (!date) {
+            alert("Please select a history date.");
+            return;
+        }
+
+        selectedHistoryDate = date;
+        loadLeaderboard();
+    });
+
+document.getElementById("currentLeaderboardButton")
+    .addEventListener("click", function () {
+        selectedHistoryDate = null;
+        historyDateInput.value = "";
+        loadLeaderboard();
+    });
+
+setLanguage(currentLanguage);
+loadAvailableHistoryDates();
+loadLeaderboard();
+
+const aboutButton = document.getElementById("aboutButton");
+const aboutModal = document.getElementById("aboutModal");
+const closeButton = document.querySelector(".close");
+
+const settingsButton = document.getElementById("settingsButton");
+const settingsModal = document.getElementById("settingsModal");
+const settingsCloseButton = document.querySelector(".settings-close");
+
+const flagsButton = document.getElementById("flagsButton");
+
+aboutButton.onclick = function() {
+    aboutModal.style.display = "block";
+};
+
+closeButton.onclick = function() {
+    aboutModal.style.display = "none";
+};
+
+settingsButton.onclick = function() {
+    settingsModal.style.display = "block";
+};
+
+settingsCloseButton.onclick = function() {
+    settingsModal.style.display = "none";
+};
+
+flagsButton.addEventListener("click", () => {
+    window.location.href = "flag.html";
+});
+
+window.onclick = function(event) {
+    if (event.target === aboutModal) {
+        aboutModal.style.display = "none";
+    }
+    
+    if (event.target === settingsModal) {
+        settingsModal.style.display = "none";
+    }
+};
+
+document.addEventListener("contextmenu", async function(event) {
+    const playerName = event.target.closest(".player-name");
+
+    if (!playerName) return;
+
+    event.preventDefault();
+
+    const accountId = playerName.dataset.accountId;
+
+    try {
+        await navigator.clipboard.writeText(accountId);
+        alert("Account ID copied:\n" + accountId);
+    } catch (error) {
+        console.error("Failed to copy Account ID:", error);
+        alert("Failed to copy Account ID.");
+    }
+});
+    
+</script>
+
+</body>
+</html>
