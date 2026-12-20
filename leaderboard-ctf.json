@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-19T22:38:42.206731+00:00",
-  "lastUpdated": 1797719754009,
+  "updatedAt": "2026-12-20T01:31:53.170688+00:00",
+  "lastUpdated": 1797730189441,
   "cached": true,
   "players": [
     {
@@ -63,11 +63,11 @@
     {
       "Account ID": "F9DAB58869743B7E",
       "Player Name": "centuryegg",
-      "Games Won": 8,
-      "Games Lost": 8,
-      "Kills": 320,
-      "Deaths": 57,
-      "Score": 611,
+      "Games Won": 9,
+      "Games Lost": 11,
+      "Kills": 373,
+      "Deaths": 65,
+      "Score": 618,
       "Skin": 79,
       "Rank": 6
     },
@@ -449,10 +449,10 @@
       "Account ID": "F4EE58DC80678777",
       "Player Name": "AethericNebula",
       "Games Won": 3,
-      "Games Lost": 4,
-      "Kills": 22,
-      "Deaths": 16,
-      "Score": 180,
+      "Games Lost": 5,
+      "Kills": 26,
+      "Deaths": 20,
+      "Score": 167,
       "Skin": 91,
       "Rank": 41
     },
@@ -583,8 +583,8 @@
       "Games Won": 2,
       "Games Lost": 6,
       "Kills": 39,
-      "Deaths": 38,
-      "Score": 127,
+      "Deaths": 39,
+      "Score": 125,
       "Skin": 21,
       "Rank": 53
     },
@@ -809,17 +809,6 @@
       "Rank": 73
     },
     {
-      "Account ID": "D267A8A6DC2CA213",
-      "Player Name": "XxROSAxX",
-      "Games Won": 6,
-      "Games Lost": 8,
-      "Kills": 2,
-      "Deaths": 9,
-      "Score": 65,
-      "Skin": 5,
-      "Rank": 74
-    },
-    {
       "Account ID": "606C2DB4142F6422",
       "Player Name": "DoxxD",
       "Games Won": 5,
@@ -828,6 +817,17 @@
       "Deaths": 86,
       "Score": 60,
       "Skin": 87,
+      "Rank": 74
+    },
+    {
+      "Account ID": "D267A8A6DC2CA213",
+      "Player Name": "XxROSAxX",
+      "Games Won": 6,
+      "Games Lost": 9,
+      "Kills": 2,
+      "Deaths": 10,
+      "Score": 60,
+      "Skin": 5,
       "Rank": 75
     },
     {
