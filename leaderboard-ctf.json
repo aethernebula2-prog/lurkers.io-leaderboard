@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-20T13:55:51.366387+00:00",
-  "lastUpdated": 1797774894031,
-  "cached": true,
+  "updatedAt": "2026-12-20T18:03:09.125684+00:00",
+  "lastUpdated": 1797789785891,
+  "cached": false,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -99,8 +99,8 @@
       "Games Won": 18,
       "Games Lost": 22,
       "Kills": 308,
-      "Deaths": 78,
-      "Score": 439,
+      "Deaths": 79,
+      "Score": 434,
       "Skin": 75,
       "Rank": 9
     },
@@ -238,13 +238,13 @@
     },
     {
       "Account ID": "1AE730D03D553A92",
-      "Player Name": "XxItzAbduoxXD",
+      "Player Name": "XxProDaggerxX",
       "Games Won": 0,
       "Games Lost": 9,
       "Kills": 38,
       "Deaths": 14,
       "Score": 271,
-      "Skin": 17,
+      "Skin": 69,
       "Rank": 22
     },
     {
@@ -292,23 +292,23 @@
       "Rank": 26
     },
     {
-      "Account ID": "B29A1C516EC0E584",
-      "Player Name": "mrcoelho001",
-      "Games Won": 5,
-      "Games Lost": 12,
-      "Kills": 71,
-      "Deaths": 36,
-      "Score": 226,
-      "Skin": 0,
-      "Rank": 27
-    },
-    {
       "Account ID": "7536E0F5560DE8FB",
       "Player Name": "panCC",
       "Games Won": 4,
       "Games Lost": 5,
       "Kills": 49,
       "Deaths": 28,
+      "Score": 219,
+      "Skin": 0,
+      "Rank": 27
+    },
+    {
+      "Account ID": "B29A1C516EC0E584",
+      "Player Name": "mrcoelho001",
+      "Games Won": 5,
+      "Games Lost": 13,
+      "Kills": 71,
+      "Deaths": 37,
       "Score": 219,
       "Skin": 0,
       "Rank": 28
@@ -607,7 +607,7 @@
       "Kills": 39,
       "Deaths": 39,
       "Score": 125,
-      "Skin": 29,
+      "Skin": 59,
       "Rank": 55
     },
     {
@@ -728,7 +728,7 @@
       "Kills": 3,
       "Deaths": 7,
       "Score": 92,
-      "Skin": 85,
+      "Skin": 21,
       "Rank": 66
     },
     {
@@ -865,7 +865,7 @@
     },
     {
       "Account ID": "D1833878C54DC6A0",
-      "Player Name": "BENJAXDXDXD",
+      "Player Name": "BENJAXDXDXD0",
       "Games Won": 4,
       "Games Lost": 14,
       "Kills": 11,
@@ -878,10 +878,10 @@
       "Account ID": "2E6A895D9893339B",
       "Player Name": "vipphong67vn2",
       "Games Won": 0,
-      "Games Lost": 7,
-      "Kills": 19,
-      "Deaths": 45,
-      "Score": 42,
+      "Games Lost": 8,
+      "Kills": 22,
+      "Deaths": 49,
+      "Score": 44,
       "Skin": 86,
       "Rank": 80
     },
