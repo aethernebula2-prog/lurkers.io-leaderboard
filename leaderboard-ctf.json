@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-20T18:03:09.125684+00:00",
-  "lastUpdated": 1797789785891,
+  "updatedAt": "2026-12-20T22:00:03.417029+00:00",
+  "lastUpdated": 1797803999877,
   "cached": false,
   "players": [
     {
@@ -108,10 +108,10 @@
       "Account ID": "87505AD9A7EF0A95",
       "Player Name": "ofiara1985",
       "Games Won": 5,
-      "Games Lost": 13,
+      "Games Lost": 15,
       "Kills": 161,
-      "Deaths": 40,
-      "Score": 430,
+      "Deaths": 42,
+      "Score": 408,
       "Skin": 0,
       "Rank": 10
     },
@@ -244,7 +244,7 @@
       "Kills": 38,
       "Deaths": 14,
       "Score": 271,
-      "Skin": 69,
+      "Skin": 17,
       "Rank": 22
     },
     {
@@ -526,10 +526,10 @@
       "Account ID": "BA2195FCCF3E9D05",
       "Player Name": "ksawi111",
       "Games Won": 6,
-      "Games Lost": 15,
+      "Games Lost": 16,
       "Kills": 110,
       "Deaths": 97,
-      "Score": 141,
+      "Score": 140,
       "Skin": 86,
       "Rank": 48
     },
@@ -567,17 +567,6 @@
       "Rank": 51
     },
     {
-      "Account ID": "D8CEA9E259294A58",
-      "Player Name": "Kyouki",
-      "Games Won": 3,
-      "Games Lost": 16,
-      "Kills": 91,
-      "Deaths": 78,
-      "Score": 132,
-      "Skin": 76,
-      "Rank": 52
-    },
-    {
       "Account ID": "BB602027712773FC",
       "Player Name": "googlemap60",
       "Games Won": 6,
@@ -586,6 +575,17 @@
       "Deaths": 47,
       "Score": 131,
       "Skin": 93,
+      "Rank": 52
+    },
+    {
+      "Account ID": "D8CEA9E259294A58",
+      "Player Name": "Kyouki",
+      "Games Won": 3,
+      "Games Lost": 18,
+      "Kills": 94,
+      "Deaths": 82,
+      "Score": 128,
+      "Skin": 76,
       "Rank": 53
     },
     {
@@ -601,13 +601,13 @@
     },
     {
       "Account ID": "3A0685ED57F6B716",
-      "Player Name": "GATITO400304",
+      "Player Name": "reydelasespadasyt",
       "Games Won": 2,
       "Games Lost": 6,
       "Kills": 39,
       "Deaths": 39,
       "Score": 125,
-      "Skin": 59,
+      "Skin": 13,
       "Rank": 55
     },
     {
@@ -690,11 +690,11 @@
     {
       "Account ID": "41CAB31A2E951180",
       "Player Name": "buscoa",
-      "Games Won": 22,
-      "Games Lost": 27,
-      "Kills": 119,
-      "Deaths": 225,
-      "Score": 97,
+      "Games Won": 23,
+      "Games Lost": 31,
+      "Kills": 136,
+      "Deaths": 238,
+      "Score": 99,
       "Skin": 79,
       "Rank": 63
     },
