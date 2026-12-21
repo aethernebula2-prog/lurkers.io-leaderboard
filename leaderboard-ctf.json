@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-20T22:00:03.417029+00:00",
-  "lastUpdated": 1797803999877,
+  "updatedAt": "2026-12-21T00:57:45.379588+00:00",
+  "lastUpdated": 1797814661862,
   "cached": false,
   "players": [
     {
@@ -292,28 +292,6 @@
       "Rank": 26
     },
     {
-      "Account ID": "7536E0F5560DE8FB",
-      "Player Name": "panCC",
-      "Games Won": 4,
-      "Games Lost": 5,
-      "Kills": 49,
-      "Deaths": 28,
-      "Score": 219,
-      "Skin": 0,
-      "Rank": 27
-    },
-    {
-      "Account ID": "B29A1C516EC0E584",
-      "Player Name": "mrcoelho001",
-      "Games Won": 5,
-      "Games Lost": 13,
-      "Kills": 71,
-      "Deaths": 37,
-      "Score": 219,
-      "Skin": 0,
-      "Rank": 28
-    },
-    {
       "Account ID": "AC5771AA7292D549",
       "Player Name": "SHADOW603",
       "Games Won": 1,
@@ -322,7 +300,7 @@
       "Deaths": 13,
       "Score": 216,
       "Skin": 82,
-      "Rank": 29
+      "Rank": 27
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
@@ -333,7 +311,18 @@
       "Deaths": 540,
       "Score": 213,
       "Skin": 87,
-      "Rank": 30
+      "Rank": 28
+    },
+    {
+      "Account ID": "B29A1C516EC0E584",
+      "Player Name": "mrcoelho001",
+      "Games Won": 5,
+      "Games Lost": 14,
+      "Kills": 71,
+      "Deaths": 38,
+      "Score": 213,
+      "Skin": 0,
+      "Rank": 29
     },
     {
       "Account ID": "88F23DEAD3F51703",
@@ -344,7 +333,7 @@
       "Deaths": 4,
       "Score": 212,
       "Skin": 0,
-      "Rank": 31
+      "Rank": 30
     },
     {
       "Account ID": "3999491AF5C65FB7",
@@ -355,7 +344,7 @@
       "Deaths": 77,
       "Score": 203,
       "Skin": 6,
-      "Rank": 32
+      "Rank": 31
     },
     {
       "Account ID": "C220BAD05A2F80B6",
@@ -366,7 +355,7 @@
       "Deaths": 80,
       "Score": 203,
       "Skin": 87,
-      "Rank": 33
+      "Rank": 32
     },
     {
       "Account ID": "DBE4953D547EB4CE",
@@ -377,7 +366,7 @@
       "Deaths": 642,
       "Score": 202,
       "Skin": 2,
-      "Rank": 34
+      "Rank": 33
     },
     {
       "Account ID": "76B6E4AE0ED605B8",
@@ -388,6 +377,17 @@
       "Deaths": 10,
       "Score": 200,
       "Skin": 88,
+      "Rank": 34
+    },
+    {
+      "Account ID": "7536E0F5560DE8FB",
+      "Player Name": "panCC",
+      "Games Won": 4,
+      "Games Lost": 6,
+      "Kills": 66,
+      "Deaths": 41,
+      "Score": 200,
+      "Skin": 0,
       "Rank": 35
     },
     {
@@ -398,7 +398,7 @@
       "Kills": 128,
       "Deaths": 91,
       "Score": 196,
-      "Skin": 92,
+      "Skin": 1,
       "Rank": 36
     },
     {
@@ -603,11 +603,11 @@
       "Account ID": "3A0685ED57F6B716",
       "Player Name": "reydelasespadasyt",
       "Games Won": 2,
-      "Games Lost": 6,
+      "Games Lost": 7,
       "Kills": 39,
       "Deaths": 39,
-      "Score": 125,
-      "Skin": 13,
+      "Score": 122,
+      "Skin": 21,
       "Rank": 55
     },
     {
@@ -864,6 +864,17 @@
       "Rank": 78
     },
     {
+      "Account ID": "2E6A895D9893339B",
+      "Player Name": "vipphong67vn2",
+      "Games Won": 0,
+      "Games Lost": 9,
+      "Kills": 27,
+      "Deaths": 58,
+      "Score": 46,
+      "Skin": 86,
+      "Rank": 79
+    },
+    {
       "Account ID": "D1833878C54DC6A0",
       "Player Name": "BENJAXDXDXD0",
       "Games Won": 4,
@@ -872,17 +883,6 @@
       "Deaths": 47,
       "Score": 45,
       "Skin": 88,
-      "Rank": 79
-    },
-    {
-      "Account ID": "2E6A895D9893339B",
-      "Player Name": "vipphong67vn2",
-      "Games Won": 0,
-      "Games Lost": 8,
-      "Kills": 22,
-      "Deaths": 49,
-      "Score": 44,
-      "Skin": 86,
       "Rank": 80
     },
     {
