@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-22T04:46:20.062064+00:00",
-  "lastUpdated": 1797914776403,
+  "updatedAt": "2026-12-22T12:17:35.242989+00:00",
+  "lastUpdated": 1797941851737,
   "cached": false,
   "players": [
     {
@@ -238,13 +238,13 @@
     },
     {
       "Account ID": "1AE730D03D553A92",
-      "Player Name": "LittleRascalIO",
+      "Player Name": "XxItzAbduoxXD",
       "Games Won": 0,
       "Games Lost": 9,
       "Kills": 38,
       "Deaths": 14,
       "Score": 271,
-      "Skin": 26,
+      "Skin": 17,
       "Rank": 22
     },
     {
@@ -293,12 +293,12 @@
     },
     {
       "Account ID": "1B1AC92E26EF59A9",
-      "Player Name": "TheWhiteSkull",
-      "Games Won": 33,
+      "Player Name": "MrPurified",
+      "Games Won": 34,
       "Games Lost": 66,
-      "Kills": 977,
-      "Deaths": 540,
-      "Score": 214,
+      "Kills": 1027,
+      "Deaths": 547,
+      "Score": 221,
       "Skin": 87,
       "Rank": 27
     },
@@ -380,17 +380,6 @@
       "Rank": 34
     },
     {
-      "Account ID": "3F701730A4116DDF",
-      "Player Name": "junogplaysoff10",
-      "Games Won": 20,
-      "Games Lost": 16,
-      "Kills": 128,
-      "Deaths": 91,
-      "Score": 196,
-      "Skin": 92,
-      "Rank": 35
-    },
-    {
       "Account ID": "8434A213994E4C31",
       "Player Name": "xMxBRAYANxZx",
       "Games Won": 18,
@@ -399,7 +388,7 @@
       "Deaths": 246,
       "Score": 191,
       "Skin": 77,
-      "Rank": 36
+      "Rank": 35
     },
     {
       "Account ID": "33A0C139547D2BA0",
@@ -410,7 +399,7 @@
       "Deaths": 22,
       "Score": 190,
       "Skin": 88,
-      "Rank": 37
+      "Rank": 36
     },
     {
       "Account ID": "F3CD622722C46EDE",
@@ -421,7 +410,7 @@
       "Deaths": 78,
       "Score": 186,
       "Skin": 57,
-      "Rank": 38
+      "Rank": 37
     },
     {
       "Account ID": "8977395B2E0A26F4",
@@ -432,7 +421,7 @@
       "Deaths": 257,
       "Score": 186,
       "Skin": 86,
-      "Rank": 39
+      "Rank": 38
     },
     {
       "Account ID": "4F765CA301573B64",
@@ -443,6 +432,17 @@
       "Deaths": 82,
       "Score": 181,
       "Skin": 2,
+      "Rank": 39
+    },
+    {
+      "Account ID": "3F701730A4116DDF",
+      "Player Name": "junogplaysoff10",
+      "Games Won": 26,
+      "Games Lost": 26,
+      "Kills": 128,
+      "Deaths": 99,
+      "Score": 179,
+      "Skin": 92,
       "Rank": 40
     },
     {
@@ -450,9 +450,9 @@
       "Player Name": "nono67",
       "Games Won": 2,
       "Games Lost": 4,
-      "Kills": 47,
-      "Deaths": 32,
-      "Score": 180,
+      "Kills": 50,
+      "Deaths": 37,
+      "Score": 168,
       "Skin": 6,
       "Rank": 41
     },
@@ -589,28 +589,6 @@
       "Rank": 53
     },
     {
-      "Account ID": "BB602027712773FC",
-      "Player Name": "googlemap60",
-      "Games Won": 6,
-      "Games Lost": 12,
-      "Kills": 46,
-      "Deaths": 47,
-      "Score": 131,
-      "Skin": 93,
-      "Rank": 54
-    },
-    {
-      "Account ID": "8B36889367E28140",
-      "Player Name": "levi89",
-      "Games Won": 9,
-      "Games Lost": 7,
-      "Kills": 59,
-      "Deaths": 80,
-      "Score": 130,
-      "Skin": 75,
-      "Rank": 55
-    },
-    {
       "Account ID": "D8CEA9E259294A58",
       "Player Name": "Kyouki",
       "Games Won": 3,
@@ -619,7 +597,7 @@
       "Deaths": 82,
       "Score": 128,
       "Skin": 76,
-      "Rank": 56
+      "Rank": 54
     },
     {
       "Account ID": "CFAA9436603FB0C8",
@@ -630,6 +608,28 @@
       "Deaths": 56,
       "Score": 127,
       "Skin": 76,
+      "Rank": 55
+    },
+    {
+      "Account ID": "BB602027712773FC",
+      "Player Name": "googlemap60",
+      "Games Won": 6,
+      "Games Lost": 15,
+      "Kills": 47,
+      "Deaths": 49,
+      "Score": 124,
+      "Skin": 93,
+      "Rank": 56
+    },
+    {
+      "Account ID": "8B36889367E28140",
+      "Player Name": "levi89",
+      "Games Won": 9,
+      "Games Lost": 8,
+      "Kills": 59,
+      "Deaths": 82,
+      "Score": 124,
+      "Skin": 75,
       "Rank": 57
     },
     {
@@ -710,17 +710,6 @@
       "Rank": 64
     },
     {
-      "Account ID": "41CAB31A2E951180",
-      "Player Name": "buscoa",
-      "Games Won": 23,
-      "Games Lost": 33,
-      "Kills": 136,
-      "Deaths": 241,
-      "Score": 97,
-      "Skin": 79,
-      "Rank": 65
-    },
-    {
       "Account ID": "BCAC513A8EB67637",
       "Player Name": "WouahhMarax",
       "Games Won": 4,
@@ -729,6 +718,17 @@
       "Deaths": 13,
       "Score": 97,
       "Skin": 2,
+      "Rank": 65
+    },
+    {
+      "Account ID": "41CAB31A2E951180",
+      "Player Name": "buscoa",
+      "Games Won": 23,
+      "Games Lost": 34,
+      "Kills": 137,
+      "Deaths": 244,
+      "Score": 96,
+      "Skin": 79,
       "Rank": 66
     },
     {
@@ -864,6 +864,17 @@
       "Rank": 78
     },
     {
+      "Account ID": "2E6A895D9893339B",
+      "Player Name": "vipphong67vn2",
+      "Games Won": 1,
+      "Games Lost": 11,
+      "Kills": 39,
+      "Deaths": 73,
+      "Score": 61,
+      "Skin": 86,
+      "Rank": 79
+    },
+    {
       "Account ID": "5653C215CB88A16F",
       "Player Name": "5653C215CB88A16F",
       "Games Won": 13,
@@ -872,7 +883,7 @@
       "Deaths": 95,
       "Score": 59,
       "Skin": 92,
-      "Rank": 79
+      "Rank": 80
     },
     {
       "Account ID": "606C2DB4142F6422",
@@ -883,7 +894,7 @@
       "Deaths": 93,
       "Score": 58,
       "Skin": 87,
-      "Rank": 80
+      "Rank": 81
     },
     {
       "Account ID": "D267A8A6DC2CA213",
@@ -894,7 +905,7 @@
       "Deaths": 11,
       "Score": 55,
       "Skin": 5,
-      "Rank": 81
+      "Rank": 82
     },
     {
       "Account ID": "D1833878C54DC6A0",
@@ -905,17 +916,6 @@
       "Deaths": 47,
       "Score": 45,
       "Skin": 88,
-      "Rank": 82
-    },
-    {
-      "Account ID": "2E6A895D9893339B",
-      "Player Name": "vipphong67vn2",
-      "Games Won": 0,
-      "Games Lost": 10,
-      "Kills": 27,
-      "Deaths": 66,
-      "Score": 40,
-      "Skin": 86,
       "Rank": 83
     },
     {
