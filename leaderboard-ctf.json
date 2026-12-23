@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-22T19:44:28.645442+00:00",
-  "lastUpdated": 1797968665662,
-  "cached": false,
+  "updatedAt": "2026-12-23T00:01:53.074886+00:00",
+  "lastUpdated": 1797983687344,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -97,10 +97,10 @@
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
       "Games Won": 18,
-      "Games Lost": 23,
+      "Games Lost": 24,
       "Kills": 318,
-      "Deaths": 83,
-      "Score": 427,
+      "Deaths": 84,
+      "Score": 421,
       "Skin": 75,
       "Rank": 9
     },
@@ -118,11 +118,11 @@
     {
       "Account ID": "AF846BBF6717F539",
       "Player Name": "123xXPLAYERXx67XD67",
-      "Games Won": 7,
-      "Games Lost": 18,
-      "Kills": 288,
-      "Deaths": 79,
-      "Score": 392,
+      "Games Won": 8,
+      "Games Lost": 19,
+      "Kills": 297,
+      "Deaths": 84,
+      "Score": 383,
       "Skin": 86,
       "Rank": 11
     },
@@ -205,7 +205,7 @@
     },
     {
       "Account ID": "3CE0911D365503CE",
-      "Player Name": "XPERS0X",
+      "Player Name": "PERS0",
       "Games Won": 7,
       "Games Lost": 5,
       "Kills": 59,
@@ -237,17 +237,6 @@
       "Rank": 21
     },
     {
-      "Account ID": "1AE730D03D553A92",
-      "Player Name": "LittleRascalIO",
-      "Games Won": 0,
-      "Games Lost": 9,
-      "Kills": 38,
-      "Deaths": 14,
-      "Score": 271,
-      "Skin": 26,
-      "Rank": 22
-    },
-    {
       "Account ID": "B7EE2DDAE32E1BB1",
       "Player Name": "TongTuLenhHau2027",
       "Games Won": 1,
@@ -256,6 +245,17 @@
       "Deaths": 12,
       "Score": 266,
       "Skin": 91,
+      "Rank": 22
+    },
+    {
+      "Account ID": "1AE730D03D553A92",
+      "Player Name": "LittleRascalIO",
+      "Games Won": 0,
+      "Games Lost": 9,
+      "Kills": 38,
+      "Deaths": 15,
+      "Score": 253,
+      "Skin": 26,
       "Rank": 23
     },
     {
@@ -264,8 +264,8 @@
       "Games Won": 2,
       "Games Lost": 8,
       "Kills": 38,
-      "Deaths": 16,
-      "Score": 257,
+      "Deaths": 17,
+      "Score": 243,
       "Skin": 0,
       "Rank": 24
     },
@@ -380,17 +380,6 @@
       "Rank": 34
     },
     {
-      "Account ID": "8434A213994E4C31",
-      "Player Name": "xMxBRAYANxZx",
-      "Games Won": 18,
-      "Games Lost": 19,
-      "Kills": 352,
-      "Deaths": 246,
-      "Score": 191,
-      "Skin": 77,
-      "Rank": 35
-    },
-    {
       "Account ID": "33A0C139547D2BA0",
       "Player Name": "Perifo",
       "Games Won": 2,
@@ -399,6 +388,17 @@
       "Deaths": 22,
       "Score": 190,
       "Skin": 88,
+      "Rank": 35
+    },
+    {
+      "Account ID": "8434A213994E4C31",
+      "Player Name": "xMxBRAYANxZx",
+      "Games Won": 18,
+      "Games Lost": 20,
+      "Kills": 384,
+      "Deaths": 268,
+      "Score": 190,
+      "Skin": 77,
       "Rank": 36
     },
     {
@@ -523,6 +523,17 @@
       "Rank": 47
     },
     {
+      "Account ID": "CD351B4225733D45",
+      "Player Name": "kingofthefrog",
+      "Games Won": 3,
+      "Games Lost": 13,
+      "Kills": 89,
+      "Deaths": 68,
+      "Score": 149,
+      "Skin": 89,
+      "Rank": 48
+    },
+    {
       "Account ID": "AC5771AA7292D549",
       "Player Name": "SHADOW603",
       "Games Won": 1,
@@ -531,17 +542,6 @@
       "Deaths": 21,
       "Score": 145,
       "Skin": 86,
-      "Rank": 48
-    },
-    {
-      "Account ID": "CD351B4225733D45",
-      "Player Name": "kingofthefrog",
-      "Games Won": 3,
-      "Games Lost": 13,
-      "Kills": 80,
-      "Deaths": 65,
-      "Score": 141,
-      "Skin": 89,
       "Rank": 49
     },
     {
