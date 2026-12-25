@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2026-12-25T15:19:35.160448+00:00",
-  "lastUpdated": 1798211960107,
+  "updatedAt": "2026-12-25T20:59:31.707148+00:00",
+  "lastUpdated": 1798231849691,
   "cached": true,
   "players": [
     {
@@ -32,9 +32,9 @@
       "Player Name": "EdgySea",
       "Games Won": 16,
       "Games Lost": 15,
-      "Kills": 1274,
-      "Deaths": 98,
-      "Score": 1351,
+      "Kills": 1322,
+      "Deaths": 100,
+      "Score": 1373,
       "Skin": 6,
       "Rank": 3
     },
@@ -94,6 +94,17 @@
       "Rank": 8
     },
     {
+      "Account ID": "BCB12272EE55B9D2",
+      "Player Name": "WAYVIL",
+      "Games Won": 23,
+      "Games Lost": 29,
+      "Kills": 1517,
+      "Deaths": 172,
+      "Score": 926,
+      "Skin": 75,
+      "Rank": 9
+    },
+    {
       "Account ID": "8DAADB1EDBEAE7EC",
       "Player Name": "Ecttttt",
       "Games Won": 12,
@@ -102,17 +113,6 @@
       "Deaths": 56,
       "Score": 920,
       "Skin": 77,
-      "Rank": 9
-    },
-    {
-      "Account ID": "BCB12272EE55B9D2",
-      "Player Name": "WAYVIL",
-      "Games Won": 23,
-      "Games Lost": 28,
-      "Kills": 1452,
-      "Deaths": 170,
-      "Score": 899,
-      "Skin": 75,
       "Rank": 10
     },
     {
@@ -156,7 +156,7 @@
       "Kills": 1311,
       "Deaths": 224,
       "Score": 624,
-      "Skin": 17,
+      "Skin": 73,
       "Rank": 14
     },
     {
@@ -633,17 +633,6 @@
       "Rank": 57
     },
     {
-      "Account ID": "B2E14130644E77DD",
-      "Player Name": "KIWAWIA",
-      "Games Won": 2,
-      "Games Lost": 6,
-      "Kills": 43,
-      "Deaths": 15,
-      "Score": 311,
-      "Skin": 2,
-      "Rank": 58
-    },
-    {
       "Account ID": "3A0685ED57F6B716",
       "Player Name": "reydelasespadasyt",
       "Games Won": 19,
@@ -652,7 +641,7 @@
       "Deaths": 381,
       "Score": 308,
       "Skin": 21,
-      "Rank": 59
+      "Rank": 58
     },
     {
       "Account ID": "E48D718E01D57F27",
@@ -663,7 +652,7 @@
       "Deaths": 361,
       "Score": 307,
       "Skin": 88,
-      "Rank": 60
+      "Rank": 59
     },
     {
       "Account ID": "8D9EFE00DC47E9E1",
@@ -674,7 +663,7 @@
       "Deaths": 137,
       "Score": 307,
       "Skin": 56,
-      "Rank": 61
+      "Rank": 60
     },
     {
       "Account ID": "142F38DEDA45AB75",
@@ -685,7 +674,7 @@
       "Deaths": 46,
       "Score": 303,
       "Skin": 0,
-      "Rank": 62
+      "Rank": 61
     },
     {
       "Account ID": "5D13E387EDF1C575",
@@ -696,7 +685,7 @@
       "Deaths": 24,
       "Score": 300,
       "Skin": 77,
-      "Rank": 63
+      "Rank": 62
     },
     {
       "Account ID": "6978B52D92938CA4",
@@ -707,7 +696,7 @@
       "Deaths": 6,
       "Score": 295,
       "Skin": 0,
-      "Rank": 64
+      "Rank": 63
     },
     {
       "Account ID": "7715917961D1FCC5",
@@ -718,7 +707,7 @@
       "Deaths": 32,
       "Score": 294,
       "Skin": 6,
-      "Rank": 65
+      "Rank": 64
     },
     {
       "Account ID": "AF2EF5468CBF2836",
@@ -729,7 +718,7 @@
       "Deaths": 35,
       "Score": 289,
       "Skin": 86,
-      "Rank": 66
+      "Rank": 65
     },
     {
       "Account ID": "42A4EE7168959FF7",
@@ -740,6 +729,17 @@
       "Deaths": 518,
       "Score": 285,
       "Skin": 32,
+      "Rank": 66
+    },
+    {
+      "Account ID": "B2E14130644E77DD",
+      "Player Name": "KIWAWIA",
+      "Games Won": 2,
+      "Games Lost": 7,
+      "Kills": 50,
+      "Deaths": 19,
+      "Score": 285,
+      "Skin": 2,
       "Rank": 67
     },
     {
@@ -1041,7 +1041,7 @@
     },
     {
       "Account ID": "9E3F28BDA7A830EA",
-      "Player Name": "lunedis6849",
+      "Player Name": "Lunedis",
       "Games Won": 7,
       "Games Lost": 11,
       "Kills": 32,
@@ -1448,13 +1448,13 @@
     },
     {
       "Account ID": "B4E6DF21440933D0",
-      "Player Name": "UzayMuhafiz",
+      "Player Name": "ShadowExE",
       "Games Won": 2,
       "Games Lost": 20,
       "Kills": 238,
       "Deaths": 177,
       "Score": 143,
-      "Skin": 21,
+      "Skin": 32,
       "Rank": 132
     },
     {
@@ -1594,9 +1594,9 @@
       "Player Name": "maceraci",
       "Games Won": 2,
       "Games Lost": 20,
-      "Kills": 300,
-      "Deaths": 254,
-      "Score": 127,
+      "Kills": 322,
+      "Deaths": 275,
+      "Score": 126,
       "Skin": 87,
       "Rank": 145
     },
@@ -1641,7 +1641,7 @@
       "Kills": 15,
       "Deaths": 15,
       "Score": 116,
-      "Skin": 35,
+      "Skin": 17,
       "Rank": 149
     },
     {
