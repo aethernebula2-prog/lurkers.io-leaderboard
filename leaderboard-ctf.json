@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-26T18:32:06.487509+00:00",
-  "lastUpdated": 1798309417018,
+  "updatedAt": "2026-12-26T22:32:22.767634+00:00",
+  "lastUpdated": 1798324027237,
   "cached": true,
   "players": [
     {
@@ -108,10 +108,10 @@
       "Account ID": "E1A5CECEFC5F4469",
       "Player Name": "l2501",
       "Games Won": 7,
-      "Games Lost": 14,
+      "Games Lost": 15,
       "Kills": 186,
-      "Deaths": 42,
-      "Score": 476,
+      "Deaths": 43,
+      "Score": 464,
       "Skin": 0,
       "Rank": 10
     },
@@ -255,7 +255,7 @@
       "Kills": 59,
       "Deaths": 25,
       "Score": 294,
-      "Skin": 90,
+      "Skin": 91,
       "Rank": 23
     },
     {
@@ -328,10 +328,10 @@
       "Account ID": "1B1AC92E26EF59A9",
       "Player Name": "MrPurified",
       "Games Won": 34,
-      "Games Lost": 68,
+      "Games Lost": 69,
       "Kills": 1136,
-      "Deaths": 631,
-      "Score": 213,
+      "Deaths": 632,
+      "Score": 212,
       "Skin": 87,
       "Rank": 30
     },
@@ -600,17 +600,6 @@
       "Rank": 54
     },
     {
-      "Account ID": "E48D718E01D57F27",
-      "Player Name": "xxherobrineprimezzzxx",
-      "Games Won": 3,
-      "Games Lost": 9,
-      "Kills": 38,
-      "Deaths": 31,
-      "Score": 147,
-      "Skin": 88,
-      "Rank": 55
-    },
-    {
       "Account ID": "CD351B4225733D45",
       "Player Name": "kingofthefrog",
       "Games Won": 3,
@@ -619,7 +608,7 @@
       "Deaths": 69,
       "Score": 146,
       "Skin": 89,
-      "Rank": 56
+      "Rank": 55
     },
     {
       "Account ID": "BAA7D055D33B8316",
@@ -630,7 +619,7 @@
       "Deaths": 48,
       "Score": 146,
       "Skin": 1,
-      "Rank": 57
+      "Rank": 56
     },
     {
       "Account ID": "D8CEA9E259294A58",
@@ -641,7 +630,7 @@
       "Deaths": 117,
       "Score": 140,
       "Skin": 76,
-      "Rank": 58
+      "Rank": 57
     },
     {
       "Account ID": "7A73E6BD0522C43C",
@@ -652,7 +641,7 @@
       "Deaths": 51,
       "Score": 137,
       "Skin": 6,
-      "Rank": 59
+      "Rank": 58
     },
     {
       "Account ID": "4496D942C5211631",
@@ -663,7 +652,7 @@
       "Deaths": 22,
       "Score": 137,
       "Skin": 92,
-      "Rank": 60
+      "Rank": 59
     },
     {
       "Account ID": "4348187702E40D84",
@@ -674,6 +663,17 @@
       "Deaths": 49,
       "Score": 137,
       "Skin": 86,
+      "Rank": 60
+    },
+    {
+      "Account ID": "E48D718E01D57F27",
+      "Player Name": "xxherobrineprimezzzxx",
+      "Games Won": 3,
+      "Games Lost": 10,
+      "Kills": 38,
+      "Deaths": 34,
+      "Score": 134,
+      "Skin": 88,
       "Rank": 61
     },
     {
@@ -688,17 +688,6 @@
       "Rank": 62
     },
     {
-      "Account ID": "BA2195FCCF3E9D05",
-      "Player Name": "ksawi111",
-      "Games Won": 6,
-      "Games Lost": 19,
-      "Kills": 110,
-      "Deaths": 101,
-      "Score": 132,
-      "Skin": 86,
-      "Rank": 63
-    },
-    {
       "Account ID": "BB602027712773FC",
       "Player Name": "googlemap60",
       "Games Won": 8,
@@ -707,6 +696,17 @@
       "Deaths": 50,
       "Score": 130,
       "Skin": 93,
+      "Rank": 63
+    },
+    {
+      "Account ID": "BA2195FCCF3E9D05",
+      "Player Name": "ksawi111",
+      "Games Won": 6,
+      "Games Lost": 20,
+      "Kills": 110,
+      "Deaths": 102,
+      "Score": 130,
+      "Skin": 86,
       "Rank": 64
     },
     {
@@ -723,11 +723,11 @@
     {
       "Account ID": "E27F35232B2DD050",
       "Player Name": "OSCARxPROxMAX",
-      "Games Won": 18,
-      "Games Lost": 31,
-      "Kills": 253,
-      "Deaths": 277,
-      "Score": 128,
+      "Games Won": 19,
+      "Games Lost": 34,
+      "Kills": 268,
+      "Deaths": 295,
+      "Score": 126,
       "Skin": 85,
       "Rank": 66
     },
