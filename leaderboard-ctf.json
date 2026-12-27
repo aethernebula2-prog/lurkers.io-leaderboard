@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-26T22:32:22.767634+00:00",
-  "lastUpdated": 1798324027237,
-  "cached": true,
+  "updatedAt": "2026-12-27T02:06:11.104134+00:00",
+  "lastUpdated": 1798337167229,
+  "cached": false,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -86,10 +86,10 @@
       "Account ID": "F9DAB58869743B7E",
       "Player Name": "centuryegg",
       "Games Won": 9,
-      "Games Lost": 11,
-      "Kills": 373,
-      "Deaths": 65,
-      "Score": 618,
+      "Games Lost": 13,
+      "Kills": 394,
+      "Deaths": 66,
+      "Score": 637,
       "Skin": 79,
       "Rank": 8
     },
@@ -110,8 +110,8 @@
       "Games Won": 7,
       "Games Lost": 15,
       "Kills": 186,
-      "Deaths": 43,
-      "Score": 464,
+      "Deaths": 44,
+      "Score": 454,
       "Skin": 0,
       "Rank": 10
     },
@@ -145,7 +145,7 @@
       "Kills": 60,
       "Deaths": 18,
       "Score": 376,
-      "Skin": 1,
+      "Skin": 47,
       "Rank": 13
     },
     {
@@ -864,17 +864,6 @@
       "Rank": 78
     },
     {
-      "Account ID": "41CAB31A2E951180",
-      "Player Name": "buscoa",
-      "Games Won": 31,
-      "Games Lost": 44,
-      "Kills": 162,
-      "Deaths": 304,
-      "Score": 94,
-      "Skin": 79,
-      "Rank": 79
-    },
-    {
       "Account ID": "2223B3AF3BFADC50",
       "Player Name": "Americanguy12",
       "Games Won": 2,
@@ -883,6 +872,17 @@
       "Deaths": 13,
       "Score": 94,
       "Skin": 11,
+      "Rank": 79
+    },
+    {
+      "Account ID": "41CAB31A2E951180",
+      "Player Name": "buscoa",
+      "Games Won": 31,
+      "Games Lost": 44,
+      "Kills": 162,
+      "Deaths": 308,
+      "Score": 93,
+      "Skin": 79,
       "Rank": 80
     },
     {
@@ -930,6 +930,17 @@
       "Rank": 84
     },
     {
+      "Account ID": "501B4C585B2532",
+      "Player Name": "allerym",
+      "Games Won": 5,
+      "Games Lost": 11,
+      "Kills": 25,
+      "Deaths": 48,
+      "Score": 83,
+      "Skin": 5,
+      "Rank": 85
+    },
+    {
       "Account ID": "F01B322B49358921",
       "Player Name": "yggdrasilll",
       "Games Won": 6,
@@ -938,7 +949,7 @@
       "Deaths": 8,
       "Score": 83,
       "Skin": 85,
-      "Rank": 85
+      "Rank": 86
     },
     {
       "Account ID": "982B3CDCA98CD664",
@@ -949,17 +960,6 @@
       "Deaths": 45,
       "Score": 80,
       "Skin": 1,
-      "Rank": 86
-    },
-    {
-      "Account ID": "501B4C585B2532",
-      "Player Name": "allerym",
-      "Games Won": 5,
-      "Games Lost": 9,
-      "Kills": 20,
-      "Deaths": 46,
-      "Score": 79,
-      "Skin": 5,
       "Rank": 87
     },
     {

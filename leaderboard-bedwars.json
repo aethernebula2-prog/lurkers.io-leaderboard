@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-26T22:32:19.370949+00:00",
-  "lastUpdated": 1798324331709,
-  "cached": false,
+  "updatedAt": "2026-12-27T02:06:07.132225+00:00",
+  "lastUpdated": 1798337051320,
+  "cached": true,
   "players": [
     {
       "Account ID": "E02F69C271B7F1B5",
@@ -404,11 +404,11 @@
     {
       "Account ID": "7688F4197BAD69F4",
       "Player Name": "Kaloz110",
-      "Games Won": 32,
-      "Games Lost": 27,
-      "Kills": 537,
-      "Deaths": 166,
-      "Score": 377,
+      "Games Won": 33,
+      "Games Lost": 28,
+      "Kills": 559,
+      "Deaths": 170,
+      "Score": 382,
       "Skin": 90,
       "Rank": 37
     },
@@ -526,9 +526,9 @@
       "Account ID": "B7EE2DDAE32E1BB1",
       "Player Name": "TongTuLenhHau2027",
       "Games Won": 20,
-      "Games Lost": 22,
-      "Kills": 326,
-      "Deaths": 128,
+      "Games Lost": 23,
+      "Kills": 330,
+      "Deaths": 129,
       "Score": 302,
       "Skin": 91,
       "Rank": 48
@@ -633,6 +633,17 @@
       "Rank": 57
     },
     {
+      "Account ID": "3CE0911D365503CE",
+      "Player Name": "XPERS0X",
+      "Games Won": 112,
+      "Games Lost": 176,
+      "Kills": 1623,
+      "Deaths": 747,
+      "Score": 256,
+      "Skin": 91,
+      "Rank": 58
+    },
+    {
       "Account ID": "40F4116AE25796FD",
       "Player Name": "73wf77476fw7dq8",
       "Games Won": 14,
@@ -641,17 +652,6 @@
       "Deaths": 107,
       "Score": 253,
       "Skin": 83,
-      "Rank": 58
-    },
-    {
-      "Account ID": "3CE0911D365503CE",
-      "Player Name": "XPERS0X",
-      "Games Won": 112,
-      "Games Lost": 174,
-      "Kills": 1589,
-      "Deaths": 740,
-      "Score": 253,
-      "Skin": 91,
       "Rank": 59
     },
     {
@@ -1084,17 +1084,6 @@
       "Rank": 98
     },
     {
-      "Account ID": "86E5714803B13CC0",
-      "Player Name": "SUPERRODRIGO2",
-      "Games Won": 35,
-      "Games Lost": 57,
-      "Kills": 552,
-      "Deaths": 415,
-      "Score": 171,
-      "Skin": 93,
-      "Rank": 99
-    },
-    {
       "Account ID": "2A43C6597829CEE6",
       "Player Name": "LlicoLlicoJuega",
       "Games Won": 8,
@@ -1103,7 +1092,7 @@
       "Deaths": 105,
       "Score": 168,
       "Skin": 88,
-      "Rank": 100
+      "Rank": 99
     },
     {
       "Account ID": "E26B68B1138C5F8D",
@@ -1114,6 +1103,17 @@
       "Deaths": 62,
       "Score": 168,
       "Skin": 81,
+      "Rank": 100
+    },
+    {
+      "Account ID": "86E5714803B13CC0",
+      "Player Name": "SUPERRODRIGO2",
+      "Games Won": 35,
+      "Games Lost": 58,
+      "Kills": 556,
+      "Deaths": 428,
+      "Score": 167,
+      "Skin": 93,
       "Rank": 101
     },
     {
@@ -1601,17 +1601,6 @@
       "Rank": 145
     },
     {
-      "Account ID": "F01B322B49358921",
-      "Player Name": "yggdrasilll",
-      "Games Won": 136,
-      "Games Lost": 148,
-      "Kills": 540,
-      "Deaths": 654,
-      "Score": 130,
-      "Skin": 85,
-      "Rank": 146
-    },
-    {
       "Account ID": "CC9ECFA618B21485",
       "Player Name": "rainbows",
       "Games Won": 35,
@@ -1620,7 +1609,7 @@
       "Deaths": 629,
       "Score": 130,
       "Skin": 92,
-      "Rank": 147
+      "Rank": 146
     },
     {
       "Account ID": "33790A6ABC9E519F",
@@ -1631,7 +1620,7 @@
       "Deaths": 150,
       "Score": 129,
       "Skin": 92,
-      "Rank": 148
+      "Rank": 147
     },
     {
       "Account ID": "A2AAE73C1D7CB65",
@@ -1642,7 +1631,7 @@
       "Deaths": 280,
       "Score": 129,
       "Skin": 6,
-      "Rank": 149
+      "Rank": 148
     },
     {
       "Account ID": "F54CF4F88688504B",
@@ -1653,6 +1642,17 @@
       "Deaths": 92,
       "Score": 129,
       "Skin": 90,
+      "Rank": 149
+    },
+    {
+      "Account ID": "F01B322B49358921",
+      "Player Name": "yggdrasilll",
+      "Games Won": 139,
+      "Games Lost": 153,
+      "Kills": 540,
+      "Deaths": 657,
+      "Score": 129,
+      "Skin": 85,
       "Rank": 150
     },
     {
@@ -1681,10 +1681,10 @@
       "Account ID": "BB602027712773FC",
       "Player Name": "googlemap60",
       "Games Won": 17,
-      "Games Lost": 67,
+      "Games Lost": 68,
       "Kills": 267,
       "Deaths": 250,
-      "Score": 127,
+      "Score": 126,
       "Skin": 93,
       "Rank": 153
     },
@@ -1883,7 +1883,7 @@
       "Kills": 64,
       "Deaths": 78,
       "Score": 110,
-      "Skin": 1,
+      "Skin": 47,
       "Rank": 171
     },
     {
