@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-27T09:37:45.544274+00:00",
-  "lastUpdated": 1798364262123,
-  "cached": false,
+  "updatedAt": "2026-12-27T16:43:38.972853+00:00",
+  "lastUpdated": 1798389696430,
+  "cached": true,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -160,6 +160,17 @@
       "Rank": 14
     },
     {
+      "Account ID": "21594B4669D23270",
+      "Player Name": "DuDuELmasCAPITO",
+      "Games Won": 8,
+      "Games Lost": 11,
+      "Kills": 170,
+      "Deaths": 52,
+      "Score": 369,
+      "Skin": 92,
+      "Rank": 15
+    },
+    {
       "Account ID": "427398D2482C568D",
       "Player Name": "Vortexzzz",
       "Games Won": 7,
@@ -168,17 +179,6 @@
       "Deaths": 38,
       "Score": 362,
       "Skin": 80,
-      "Rank": 15
-    },
-    {
-      "Account ID": "21594B4669D23270",
-      "Player Name": "DuDuELmasCAPITO",
-      "Games Won": 6,
-      "Games Lost": 9,
-      "Kills": 132,
-      "Deaths": 41,
-      "Score": 361,
-      "Skin": 92,
       "Rank": 16
     },
     {
@@ -281,6 +281,17 @@
       "Rank": 25
     },
     {
+      "Account ID": "5B10B7AB2F3EEC6D",
+      "Player Name": "hocsinhkogioi",
+      "Games Won": 13,
+      "Games Lost": 18,
+      "Kills": 319,
+      "Deaths": 133,
+      "Score": 281,
+      "Skin": 90,
+      "Rank": 26
+    },
+    {
       "Account ID": "2E6E2CEA33E88BC",
       "Player Name": "3tienty",
       "Games Won": 2,
@@ -289,17 +300,6 @@
       "Deaths": 11,
       "Score": 278,
       "Skin": 88,
-      "Rank": 26
-    },
-    {
-      "Account ID": "5B10B7AB2F3EEC6D",
-      "Player Name": "hocsinhkogioi",
-      "Games Won": 12,
-      "Games Lost": 15,
-      "Kills": 264,
-      "Deaths": 114,
-      "Score": 276,
-      "Skin": 90,
       "Rank": 27
     },
     {
@@ -336,6 +336,17 @@
       "Rank": 30
     },
     {
+      "Account ID": "1B1AC92E26EF59A9",
+      "Player Name": "BlackCrow",
+      "Games Won": 36,
+      "Games Lost": 70,
+      "Kills": 1238,
+      "Deaths": 693,
+      "Score": 212,
+      "Skin": 93,
+      "Rank": 31
+    },
+    {
       "Account ID": "88F23DEAD3F51703",
       "Player Name": "NEYMAR3422",
       "Games Won": 3,
@@ -344,17 +355,6 @@
       "Deaths": 4,
       "Score": 212,
       "Skin": 0,
-      "Rank": 31
-    },
-    {
-      "Account ID": "1B1AC92E26EF59A9",
-      "Player Name": "MrPurified",
-      "Games Won": 35,
-      "Games Lost": 70,
-      "Kills": 1148,
-      "Deaths": 647,
-      "Score": 210,
-      "Skin": 87,
       "Rank": 32
     },
     {
@@ -589,6 +589,17 @@
       "Rank": 53
     },
     {
+      "Account ID": "69F76E7AC39599C1",
+      "Player Name": "SniperJapaness",
+      "Games Won": 3,
+      "Games Lost": 6,
+      "Kills": 102,
+      "Deaths": 85,
+      "Score": 153,
+      "Skin": 8,
+      "Rank": 54
+    },
+    {
       "Account ID": "98429EAF5EBF147F",
       "Player Name": "biological",
       "Games Won": 0,
@@ -597,7 +608,7 @@
       "Deaths": 17,
       "Score": 152,
       "Skin": 79,
-      "Rank": 54
+      "Rank": 55
     },
     {
       "Account ID": "BAA7D055D33B8316",
@@ -608,7 +619,7 @@
       "Deaths": 58,
       "Score": 150,
       "Skin": 1,
-      "Rank": 55
+      "Rank": 56
     },
     {
       "Account ID": "CD351B4225733D45",
@@ -619,7 +630,18 @@
       "Deaths": 69,
       "Score": 146,
       "Skin": 89,
-      "Rank": 56
+      "Rank": 57
+    },
+    {
+      "Account ID": "D8CEA9E259294A58",
+      "Player Name": "Kyouki",
+      "Games Won": 6,
+      "Games Lost": 25,
+      "Kills": 158,
+      "Deaths": 126,
+      "Score": 144,
+      "Skin": 76,
+      "Rank": 58
     },
     {
       "Account ID": "F4EE58DC80678777",
@@ -630,18 +652,7 @@
       "Deaths": 40,
       "Score": 140,
       "Skin": 91,
-      "Rank": 57
-    },
-    {
-      "Account ID": "D8CEA9E259294A58",
-      "Player Name": "Kyouki",
-      "Games Won": 6,
-      "Games Lost": 24,
-      "Kills": 141,
-      "Deaths": 117,
-      "Score": 140,
-      "Skin": 76,
-      "Rank": 58
+      "Rank": 59
     },
     {
       "Account ID": "7A73E6BD0522C43C",
@@ -652,7 +663,7 @@
       "Deaths": 51,
       "Score": 137,
       "Skin": 6,
-      "Rank": 59
+      "Rank": 60
     },
     {
       "Account ID": "4496D942C5211631",
@@ -663,7 +674,7 @@
       "Deaths": 22,
       "Score": 137,
       "Skin": 92,
-      "Rank": 60
+      "Rank": 61
     },
     {
       "Account ID": "4348187702E40D84",
@@ -674,7 +685,7 @@
       "Deaths": 49,
       "Score": 137,
       "Skin": 86,
-      "Rank": 61
+      "Rank": 62
     },
     {
       "Account ID": "E48D718E01D57F27",
@@ -685,7 +696,7 @@
       "Deaths": 34,
       "Score": 134,
       "Skin": 88,
-      "Rank": 62
+      "Rank": 63
     },
     {
       "Account ID": "B259980CE59E2DF7",
@@ -696,7 +707,7 @@
       "Deaths": 191,
       "Score": 133,
       "Skin": 91,
-      "Rank": 63
+      "Rank": 64
     },
     {
       "Account ID": "BB602027712773FC",
@@ -707,7 +718,7 @@
       "Deaths": 50,
       "Score": 130,
       "Skin": 93,
-      "Rank": 64
+      "Rank": 65
     },
     {
       "Account ID": "BA2195FCCF3E9D05",
@@ -718,7 +729,7 @@
       "Deaths": 102,
       "Score": 130,
       "Skin": 86,
-      "Rank": 65
+      "Rank": 66
     },
     {
       "Account ID": "55AA717AC30A9BA9",
@@ -729,7 +740,7 @@
       "Deaths": 12,
       "Score": 129,
       "Skin": 1,
-      "Rank": 66
+      "Rank": 67
     },
     {
       "Account ID": "E27F35232B2DD050",
@@ -740,17 +751,6 @@
       "Deaths": 295,
       "Score": 126,
       "Skin": 85,
-      "Rank": 67
-    },
-    {
-      "Account ID": "69F76E7AC39599C1",
-      "Player Name": "SniperJapaness",
-      "Games Won": 2,
-      "Games Lost": 4,
-      "Kills": 40,
-      "Deaths": 44,
-      "Score": 124,
-      "Skin": 8,
       "Rank": 68
     },
     {
@@ -854,13 +854,13 @@
     },
     {
       "Account ID": "B4E6DF21440933D0",
-      "Player Name": "GrimAnihilator",
+      "Player Name": "UzayMuhafiz",
       "Games Won": 8,
       "Games Lost": 11,
       "Kills": 68,
       "Deaths": 114,
       "Score": 101,
-      "Skin": 49,
+      "Skin": 21,
       "Rank": 78
     },
     {
@@ -985,17 +985,6 @@
       "Rank": 89
     },
     {
-      "Account ID": "2E6A895D9893339B",
-      "Player Name": "vipphong67vn2",
-      "Games Won": 4,
-      "Games Lost": 32,
-      "Kills": 99,
-      "Deaths": 169,
-      "Score": 69,
-      "Skin": 86,
-      "Rank": 90
-    },
-    {
       "Account ID": "2C8A9CCB127ACD99",
       "Player Name": "alexpiai",
       "Games Won": 8,
@@ -1004,6 +993,17 @@
       "Deaths": 106,
       "Score": 67,
       "Skin": 7,
+      "Rank": 90
+    },
+    {
+      "Account ID": "2E6A895D9893339B",
+      "Player Name": "vipphong67vn2",
+      "Games Won": 4,
+      "Games Lost": 38,
+      "Kills": 118,
+      "Deaths": 213,
+      "Score": 64,
+      "Skin": 86,
       "Rank": 91
     },
     {
