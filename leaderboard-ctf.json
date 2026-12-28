@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-27T21:10:54.756967+00:00",
-  "lastUpdated": 1798405762425,
-  "cached": true,
+  "updatedAt": "2026-12-28T01:48:13.463360+00:00",
+  "lastUpdated": 1798422489133,
+  "cached": false,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -116,15 +116,26 @@
       "Rank": 10
     },
     {
+      "Account ID": "21594B4669D23270",
+      "Player Name": "DuDuELmasCAPITO",
+      "Games Won": 13,
+      "Games Lost": 13,
+      "Kills": 501,
+      "Deaths": 118,
+      "Score": 474,
+      "Skin": 92,
+      "Rank": 11
+    },
+    {
       "Account ID": "E1A5CECEFC5F4469",
       "Player Name": "l2501",
       "Games Won": 8,
       "Games Lost": 15,
       "Kills": 195,
-      "Deaths": 46,
-      "Score": 458,
+      "Deaths": 47,
+      "Score": 449,
       "Skin": 0,
-      "Rank": 11
+      "Rank": 12
     },
     {
       "Account ID": "891AEC8338452106",
@@ -132,20 +143,9 @@
       "Games Won": 18,
       "Games Lost": 24,
       "Kills": 337,
-      "Deaths": 87,
-      "Score": 430,
+      "Deaths": 89,
+      "Score": 421,
       "Skin": 75,
-      "Rank": 12
-    },
-    {
-      "Account ID": "21594B4669D23270",
-      "Player Name": "DuDuELmasCAPITO",
-      "Games Won": 12,
-      "Games Lost": 13,
-      "Kills": 363,
-      "Deaths": 101,
-      "Score": 407,
-      "Skin": 92,
       "Rank": 13
     },
     {
@@ -582,9 +582,9 @@
       "Player Name": "XxISAelinsanoX",
       "Games Won": 5,
       "Games Lost": 6,
-      "Kills": 40,
-      "Deaths": 35,
-      "Score": 159,
+      "Kills": 41,
+      "Deaths": 37,
+      "Score": 156,
       "Skin": 90,
       "Rank": 53
     },
@@ -1098,10 +1098,10 @@
       "Account ID": "2B0E465C542160D",
       "Player Name": "maggie0011",
       "Games Won": 1,
-      "Games Lost": 6,
+      "Games Lost": 7,
       "Kills": 0,
-      "Deaths": 41,
-      "Score": 14,
+      "Deaths": 53,
+      "Score": 12,
       "Skin": 19,
       "Rank": 100
     }
