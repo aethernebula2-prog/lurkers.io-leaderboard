@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2026-12-29T02:41:30.985202+00:00",
-  "lastUpdated": 1798511769516,
-  "cached": true,
+  "updatedAt": "2026-12-29T10:13:17.355333+00:00",
+  "lastUpdated": 1798539193353,
+  "cached": false,
   "players": [
     {
       "Account ID": "2BDAFBAE6FC712F1",
@@ -360,11 +360,11 @@
     {
       "Account ID": "1B1AC92E26EF59A9",
       "Player Name": "BlackCrow",
-      "Games Won": 36,
-      "Games Lost": 73,
-      "Kills": 1255,
-      "Deaths": 713,
-      "Score": 209,
+      "Games Won": 37,
+      "Games Lost": 75,
+      "Kills": 1258,
+      "Deaths": 719,
+      "Score": 208,
       "Skin": 93,
       "Rank": 33
     },
@@ -558,11 +558,11 @@
     {
       "Account ID": "BE6C6D7AAFA1B0DF",
       "Player Name": "Tonyxx",
-      "Games Won": 6,
+      "Games Won": 7,
       "Games Lost": 1,
-      "Kills": 82,
-      "Deaths": 96,
-      "Score": 171,
+      "Kills": 97,
+      "Deaths": 107,
+      "Score": 178,
       "Skin": 79,
       "Rank": 51
     },
@@ -875,6 +875,17 @@
       "Rank": 79
     },
     {
+      "Account ID": "41CAB31A2E951180",
+      "Player Name": "buscoa",
+      "Games Won": 34,
+      "Games Lost": 47,
+      "Kills": 194,
+      "Deaths": 336,
+      "Score": 99,
+      "Skin": 79,
+      "Rank": 80
+    },
+    {
       "Account ID": "BCAC513A8EB67637",
       "Player Name": "WouahhMarax",
       "Games Won": 4,
@@ -883,17 +894,6 @@
       "Deaths": 13,
       "Score": 97,
       "Skin": 2,
-      "Rank": 80
-    },
-    {
-      "Account ID": "41CAB31A2E951180",
-      "Player Name": "buscoa",
-      "Games Won": 34,
-      "Games Lost": 46,
-      "Kills": 179,
-      "Deaths": 329,
-      "Score": 96,
-      "Skin": 79,
       "Rank": 81
     },
     {
@@ -990,8 +990,8 @@
       "Games Won": 1,
       "Games Lost": 5,
       "Kills": 10,
-      "Deaths": 16,
-      "Score": 79,
+      "Deaths": 17,
+      "Score": 75,
       "Skin": 93,
       "Rank": 90
     },
