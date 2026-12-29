@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2026-12-29T18:24:33.242195+00:00",
-  "lastUpdated": 1798568545712,
+  "updatedAt": "2026-12-29T23:59:46.706187+00:00",
+  "lastUpdated": 1798588423587,
   "cached": true,
   "players": [
     {
@@ -273,10 +273,10 @@
       "Account ID": "891AEC8338452106",
       "Player Name": "hueto2",
       "Games Won": 53,
-      "Games Lost": 52,
+      "Games Lost": 53,
       "Kills": 738,
-      "Deaths": 133,
-      "Score": 605,
+      "Deaths": 135,
+      "Score": 596,
       "Skin": 75,
       "Rank": 25
     },
@@ -644,6 +644,17 @@
       "Rank": 58
     },
     {
+      "Account ID": "3CE0911D365503CE",
+      "Player Name": "XPERS0X",
+      "Games Won": 125,
+      "Games Lost": 190,
+      "Kills": 1826,
+      "Deaths": 787,
+      "Score": 271,
+      "Skin": 91,
+      "Rank": 59
+    },
+    {
       "Account ID": "5D13E387EDF1C575",
       "Player Name": "xloboxsangrientoxx",
       "Games Won": 10,
@@ -652,17 +663,6 @@
       "Deaths": 61,
       "Score": 270,
       "Skin": 77,
-      "Rank": 59
-    },
-    {
-      "Account ID": "3CE0911D365503CE",
-      "Player Name": "XPERS0X",
-      "Games Won": 125,
-      "Games Lost": 186,
-      "Kills": 1789,
-      "Deaths": 780,
-      "Score": 269,
-      "Skin": 91,
       "Rank": 60
     },
     {
@@ -754,6 +754,17 @@
       "Rank": 68
     },
     {
+      "Account ID": "9E3F28BDA7A830EA",
+      "Player Name": "Lunedis",
+      "Games Won": 61,
+      "Games Lost": 100,
+      "Kills": 1000,
+      "Deaths": 488,
+      "Score": 242,
+      "Skin": 62,
+      "Rank": 69
+    },
+    {
       "Account ID": "8DAADB1EDBEAE7EC",
       "Player Name": "Ecttttt",
       "Games Won": 11,
@@ -762,7 +773,7 @@
       "Deaths": 85,
       "Score": 242,
       "Skin": 77,
-      "Rank": 69
+      "Rank": 70
     },
     {
       "Account ID": "AA4D5DABDBA3614A",
@@ -773,17 +784,6 @@
       "Deaths": 195,
       "Score": 241,
       "Skin": 0,
-      "Rank": 70
-    },
-    {
-      "Account ID": "9E3F28BDA7A830EA",
-      "Player Name": "Lunedis",
-      "Games Won": 59,
-      "Games Lost": 100,
-      "Kills": 971,
-      "Deaths": 482,
-      "Score": 238,
-      "Skin": 62,
       "Rank": 71
     },
     {
@@ -930,17 +930,6 @@
       "Rank": 84
     },
     {
-      "Account ID": "B35AF7290BDBCD54",
-      "Player Name": "tegin",
-      "Games Won": 1,
-      "Games Lost": 14,
-      "Kills": 104,
-      "Deaths": 53,
-      "Score": 202,
-      "Skin": 93,
-      "Rank": 85
-    },
-    {
       "Account ID": "AE70B6DE994064A6",
       "Player Name": "xHamza77",
       "Games Won": 16,
@@ -949,7 +938,7 @@
       "Deaths": 113,
       "Score": 201,
       "Skin": 91,
-      "Rank": 86
+      "Rank": 85
     },
     {
       "Account ID": "5B10B7AB2F3EEC6D",
@@ -960,7 +949,7 @@
       "Deaths": 133,
       "Score": 200,
       "Skin": 90,
-      "Rank": 87
+      "Rank": 86
     },
     {
       "Account ID": "88F23DEAD3F51703",
@@ -971,7 +960,7 @@
       "Deaths": 47,
       "Score": 199,
       "Skin": 0,
-      "Rank": 88
+      "Rank": 87
     },
     {
       "Account ID": "ABC920483AE3583",
@@ -982,7 +971,7 @@
       "Deaths": 108,
       "Score": 196,
       "Skin": 72,
-      "Rank": 89
+      "Rank": 88
     },
     {
       "Account ID": "F5D9CC51B72C1D2D",
@@ -993,6 +982,17 @@
       "Deaths": 47,
       "Score": 195,
       "Skin": 91,
+      "Rank": 89
+    },
+    {
+      "Account ID": "B35AF7290BDBCD54",
+      "Player Name": "tegin",
+      "Games Won": 1,
+      "Games Lost": 15,
+      "Kills": 110,
+      "Deaths": 58,
+      "Score": 195,
+      "Skin": 93,
       "Rank": 90
     },
     {
@@ -1164,10 +1164,10 @@
       "Account ID": "86E5714803B13CC0",
       "Player Name": "SUPERRODRIGO2",
       "Games Won": 35,
-      "Games Lost": 60,
-      "Kills": 579,
-      "Deaths": 440,
-      "Score": 168,
+      "Games Lost": 61,
+      "Kills": 580,
+      "Deaths": 444,
+      "Score": 167,
       "Skin": 93,
       "Rank": 106
     },
@@ -1217,13 +1217,13 @@
     },
     {
       "Account ID": "968DD88E444BABE0",
-      "Player Name": "hоsam2",
+      "Player Name": "exexx",
       "Games Won": 17,
       "Games Lost": 25,
       "Kills": 306,
       "Deaths": 251,
       "Score": 162,
-      "Skin": 67,
+      "Skin": 17,
       "Rank": 111
     },
     {
@@ -1661,8 +1661,8 @@
       "Games Won": 7,
       "Games Lost": 2,
       "Kills": 41,
-      "Deaths": 71,
-      "Score": 135,
+      "Deaths": 72,
+      "Score": 134,
       "Skin": 4,
       "Rank": 151
     },
@@ -1975,14 +1975,14 @@
       "Rank": 179
     },
     {
-      "Account ID": "7618C2CC0E18A666",
-      "Player Name": "XxISAelinsanoX",
-      "Games Won": 2,
-      "Games Lost": 4,
-      "Kills": 32,
-      "Deaths": 39,
+      "Account ID": "41DD522ED962761F",
+      "Player Name": "metety",
+      "Games Won": 15,
+      "Games Lost": 10,
+      "Kills": 219,
+      "Deaths": 396,
       "Score": 115,
-      "Skin": 90,
+      "Skin": 2,
       "Rank": 180
     }
   ]
