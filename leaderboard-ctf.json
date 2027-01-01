@@ -1,8 +1,31 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Capture The Flag",
-  "updatedAt": "2027-01-01T03:23:16.183240+00:00",
-  "lastUpdated": 1798773236577,
+  "updatedAt": "2027-01-01T11:57:22.516814+00:00",
+  "lastUpdated": 1798804393604,
   "cached": true,
-  "players": []
+  "players": [
+    {
+      "Account ID": "A9FDD7F68B2AD494",
+      "Player Name": "243601978",
+      "Games Won": 3,
+      "Games Lost": 3,
+      "Kills": 137,
+      "Deaths": 32,
+      "Score": 478,
+      "Skin": 8,
+      "Rank": 1
+    },
+    {
+      "Account ID": "366E3D07DAB73FEB",
+      "Player Name": "1144386895",
+      "Games Won": 1,
+      "Games Lost": 5,
+      "Kills": 21,
+      "Deaths": 45,
+      "Score": 63,
+      "Skin": 84,
+      "Rank": 2
+    }
+  ]
 }
