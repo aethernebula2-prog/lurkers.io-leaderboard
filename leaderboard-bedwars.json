@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Bedwars",
-  "updatedAt": "2027-01-01T11:57:22.388978+00:00",
-  "lastUpdated": 1798804584587,
+  "updatedAt": "2027-01-01T19:22:30.635148+00:00",
+  "lastUpdated": 1798830802137,
   "cached": true,
   "players": [
     {
@@ -39,6 +39,17 @@
       "Rank": 3
     },
     {
+      "Account ID": "DF9EAA4554CCF97A",
+      "Player Name": "BlueSharkPRO",
+      "Games Won": 5,
+      "Games Lost": 2,
+      "Kills": 82,
+      "Deaths": 32,
+      "Score": 327,
+      "Skin": 1,
+      "Rank": 4
+    },
+    {
       "Account ID": "9C48B42BC0CF516",
       "Player Name": "junogplays2",
       "Games Won": 2,
@@ -47,7 +58,7 @@
       "Deaths": 14,
       "Score": 276,
       "Skin": 0,
-      "Rank": 4
+      "Rank": 5
     },
     {
       "Account ID": "F378B5973D96E0F8",
@@ -58,18 +69,29 @@
       "Deaths": 33,
       "Score": 199,
       "Skin": 77,
-      "Rank": 5
+      "Rank": 6
+    },
+    {
+      "Account ID": "61F03D1B678CB3AF",
+      "Player Name": "Player1745e",
+      "Games Won": 4,
+      "Games Lost": 4,
+      "Kills": 77,
+      "Deaths": 52,
+      "Score": 198,
+      "Skin": 1,
+      "Rank": 7
     },
     {
       "Account ID": "774B32AB7D0139BE",
       "Player Name": "Ketothedino",
-      "Games Won": 2,
-      "Games Lost": 5,
-      "Kills": 80,
-      "Deaths": 62,
-      "Score": 157,
+      "Games Won": 3,
+      "Games Lost": 7,
+      "Kills": 94,
+      "Deaths": 81,
+      "Score": 146,
       "Skin": 93,
-      "Rank": 6
+      "Rank": 8
     },
     {
       "Account ID": "F6E3108599CCFFA5",
@@ -80,18 +102,18 @@
       "Deaths": 60,
       "Score": 140,
       "Skin": 21,
-      "Rank": 7
+      "Rank": 9
     },
     {
       "Account ID": "19EED22076FBC54F",
       "Player Name": "JCDMM",
-      "Games Won": 15,
-      "Games Lost": 6,
-      "Kills": 78,
-      "Deaths": 140,
+      "Games Won": 20,
+      "Games Lost": 7,
+      "Kills": 101,
+      "Deaths": 189,
       "Score": 127,
       "Skin": 92,
-      "Rank": 8
+      "Rank": 10
     },
     {
       "Account ID": "CC9ECFA618B21485",
@@ -102,7 +124,40 @@
       "Deaths": 50,
       "Score": 120,
       "Skin": 93,
-      "Rank": 9
+      "Rank": 11
+    },
+    {
+      "Account ID": "9E3F28BDA7A830EA",
+      "Player Name": "Lunedis",
+      "Games Won": 1,
+      "Games Lost": 5,
+      "Kills": 27,
+      "Deaths": 26,
+      "Score": 120,
+      "Skin": 62,
+      "Rank": 12
+    },
+    {
+      "Account ID": "D090066FCD5C24E7",
+      "Player Name": "haloo1233",
+      "Games Won": 5,
+      "Games Lost": 3,
+      "Kills": 27,
+      "Deaths": 53,
+      "Score": 113,
+      "Skin": 17,
+      "Rank": 13
+    },
+    {
+      "Account ID": "25FB6DD0F3E0417",
+      "Player Name": "alirezeaipour",
+      "Games Won": 1,
+      "Games Lost": 6,
+      "Kills": 25,
+      "Deaths": 49,
+      "Score": 65,
+      "Skin": 2,
+      "Rank": 14
     },
     {
       "Account ID": "F9DAB58869743B7E",
@@ -110,10 +165,10 @@
       "Games Won": 16,
       "Games Lost": 21,
       "Kills": 0,
-      "Deaths": 28,
+      "Deaths": 29,
       "Score": 43,
       "Skin": 75,
-      "Rank": 10
+      "Rank": 15
     },
     {
       "Account ID": "3F701730A4116DDF",
@@ -124,7 +179,7 @@
       "Deaths": 12,
       "Score": 41,
       "Skin": 92,
-      "Rank": 11
+      "Rank": 16
     },
     {
       "Account ID": "98429EAF5EBF147F",
@@ -135,7 +190,18 @@
       "Deaths": 34,
       "Score": 37,
       "Skin": 79,
-      "Rank": 12
+      "Rank": 17
+    },
+    {
+      "Account ID": "53DB79603C9E7494",
+      "Player Name": "HEANDLESS",
+      "Games Won": 0,
+      "Games Lost": 7,
+      "Kills": 2,
+      "Deaths": 12,
+      "Score": 16,
+      "Skin": 90,
+      "Rank": 18
     }
   ]
 }

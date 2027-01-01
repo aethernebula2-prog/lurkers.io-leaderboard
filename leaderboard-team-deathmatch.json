@@ -1,8 +1,42 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2027-01-01T11:57:22.627907+00:00",
-  "lastUpdated": 1798804598911,
-  "cached": true,
-  "players": []
+  "updatedAt": "2027-01-01T19:22:31.179805+00:00",
+  "lastUpdated": 1798831350914,
+  "cached": false,
+  "players": [
+    {
+      "Account ID": "5AE726D7DB6E6C20",
+      "Player Name": "eer4dotorg",
+      "Games Won": 1,
+      "Games Lost": 6,
+      "Kills": 95,
+      "Deaths": 34,
+      "Score": 293,
+      "Skin": 85,
+      "Rank": 1
+    },
+    {
+      "Account ID": "8ECD45BFBBC8A428",
+      "Player Name": "dingyc",
+      "Games Won": 1,
+      "Games Lost": 11,
+      "Kills": 400,
+      "Deaths": 195,
+      "Score": 213,
+      "Skin": 19,
+      "Rank": 2
+    },
+    {
+      "Account ID": "3DAA7E5450C066C8",
+      "Player Name": "mob000",
+      "Games Won": 1,
+      "Games Lost": 5,
+      "Kills": 0,
+      "Deaths": 4,
+      "Score": 16,
+      "Skin": 21,
+      "Rank": 3
+    }
+  ]
 }
