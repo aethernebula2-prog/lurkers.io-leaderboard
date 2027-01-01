@@ -1,0 +1,26 @@
+{
+  "bedwars": {
+    "game": "Lurkers.io",
+    "gamemode": "Bedwars",
+    "updatedAt": "2027-01-01T03:23:15.852998+00:00",
+    "lastUpdated": 1798773234949,
+    "cached": true,
+    "players": []
+  },
+  "ctf": {
+    "game": "Lurkers.io",
+    "gamemode": "Capture The Flag",
+    "updatedAt": "2027-01-01T03:23:16.183240+00:00",
+    "lastUpdated": 1798773236577,
+    "cached": true,
+    "players": []
+  },
+  "team-deathmatch": {
+    "game": "Lurkers.io",
+    "gamemode": "Team Deathmatch",
+    "updatedAt": "2027-01-01T03:23:16.293056+00:00",
+    "lastUpdated": 1798773238921,
+    "cached": true,
+    "players": []
+  }
+}
