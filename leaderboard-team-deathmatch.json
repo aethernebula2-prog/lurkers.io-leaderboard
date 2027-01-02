@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2027-01-02T00:58:23.900412+00:00",
-  "lastUpdated": 1798851467617,
+  "updatedAt": "2027-01-02T07:30:09.897650+00:00",
+  "lastUpdated": 1798874466968,
   "cached": true,
   "players": [
     {
@@ -17,15 +17,26 @@
       "Rank": 1
     },
     {
+      "Account ID": "A55919F351FC38EB",
+      "Player Name": "Bakers",
+      "Games Won": 3,
+      "Games Lost": 4,
+      "Kills": 147,
+      "Deaths": 56,
+      "Score": 305,
+      "Skin": 72,
+      "Rank": 2
+    },
+    {
       "Account ID": "42A4EE7168959FF7",
       "Player Name": "Kingofburgers",
       "Games Won": 4,
-      "Games Lost": 2,
-      "Kills": 78,
-      "Deaths": 20,
-      "Score": 456,
+      "Games Lost": 7,
+      "Kills": 111,
+      "Deaths": 43,
+      "Score": 294,
       "Skin": 32,
-      "Rank": 2
+      "Rank": 3
     },
     {
       "Account ID": "5AE726D7DB6E6C20",
@@ -36,7 +47,18 @@
       "Deaths": 34,
       "Score": 293,
       "Skin": 85,
-      "Rank": 3
+      "Rank": 4
+    },
+    {
+      "Account ID": "8ECD45BFBBC8A428",
+      "Player Name": "hoosaku",
+      "Games Won": 3,
+      "Games Lost": 13,
+      "Kills": 590,
+      "Deaths": 223,
+      "Score": 283,
+      "Skin": 19,
+      "Rank": 5
     },
     {
       "Account ID": "5DEB204107FE8910",
@@ -47,29 +69,18 @@
       "Deaths": 20,
       "Score": 228,
       "Skin": 0,
-      "Rank": 4
-    },
-    {
-      "Account ID": "8ECD45BFBBC8A428",
-      "Player Name": "dingyc",
-      "Games Won": 1,
-      "Games Lost": 11,
-      "Kills": 400,
-      "Deaths": 195,
-      "Score": 213,
-      "Skin": 19,
-      "Rank": 5
+      "Rank": 6
     },
     {
       "Account ID": "3E098D931E193F9F",
       "Player Name": "vanbey1",
-      "Games Won": 3,
-      "Games Lost": 8,
+      "Games Won": 5,
+      "Games Lost": 14,
       "Kills": 0,
-      "Deaths": 6,
-      "Score": 27,
+      "Deaths": 13,
+      "Score": 26,
       "Skin": 49,
-      "Rank": 6
+      "Rank": 7
     },
     {
       "Account ID": "3DAA7E5450C066C8",
@@ -80,7 +91,7 @@
       "Deaths": 4,
       "Score": 16,
       "Skin": 21,
-      "Rank": 7
+      "Rank": 8
     }
   ]
 }
