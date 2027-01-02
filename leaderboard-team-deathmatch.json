@@ -1,9 +1,9 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2027-01-02T14:55:49.374345+00:00",
-  "lastUpdated": 1798901568501,
-  "cached": true,
+  "updatedAt": "2027-01-02T19:46:58.919040+00:00",
+  "lastUpdated": 1798919218454,
+  "cached": false,
   "players": [
     {
       "Account ID": "2A5986D58DF2141A",
@@ -17,15 +17,37 @@
       "Rank": 1
     },
     {
-      "Account ID": "8ECD45BFBBC8A428",
-      "Player Name": "chaihuuu",
-      "Games Won": 4,
-      "Games Lost": 15,
-      "Kills": 713,
-      "Deaths": 245,
-      "Score": 312,
-      "Skin": 19,
+      "Account ID": "6A7D005A4027EAA3",
+      "Player Name": "aslanmn321116",
+      "Games Won": 2,
+      "Games Lost": 5,
+      "Kills": 93,
+      "Deaths": 28,
+      "Score": 360,
+      "Skin": 2,
       "Rank": 2
+    },
+    {
+      "Account ID": "42A4EE7168959FF7",
+      "Player Name": "Kingofburgers",
+      "Games Won": 4,
+      "Games Lost": 8,
+      "Kills": 142,
+      "Deaths": 48,
+      "Score": 329,
+      "Skin": 32,
+      "Rank": 3
+    },
+    {
+      "Account ID": "8ECD45BFBBC8A428",
+      "Player Name": "chaihuu",
+      "Games Won": 4,
+      "Games Lost": 16,
+      "Kills": 714,
+      "Deaths": 247,
+      "Score": 309,
+      "Skin": 0,
+      "Rank": 4
     },
     {
       "Account ID": "A55919F351FC38EB",
@@ -36,18 +58,7 @@
       "Deaths": 56,
       "Score": 305,
       "Skin": 72,
-      "Rank": 3
-    },
-    {
-      "Account ID": "42A4EE7168959FF7",
-      "Player Name": "Kingofburgers",
-      "Games Won": 4,
-      "Games Lost": 7,
-      "Kills": 111,
-      "Deaths": 43,
-      "Score": 294,
-      "Skin": 32,
-      "Rank": 4
+      "Rank": 5
     },
     {
       "Account ID": "5AE726D7DB6E6C20",
@@ -58,7 +69,7 @@
       "Deaths": 34,
       "Score": 293,
       "Skin": 85,
-      "Rank": 5
+      "Rank": 6
     },
     {
       "Account ID": "5DEB204107FE8910",
@@ -69,7 +80,18 @@
       "Deaths": 20,
       "Score": 228,
       "Skin": 0,
-      "Rank": 6
+      "Rank": 7
+    },
+    {
+      "Account ID": "19EED22076FBC54F",
+      "Player Name": "CHUPANERVIOS",
+      "Games Won": 2,
+      "Games Lost": 4,
+      "Kills": 36,
+      "Deaths": 52,
+      "Score": 102,
+      "Skin": 2,
+      "Rank": 8
     },
     {
       "Account ID": "3E098D931E193F9F",
@@ -80,7 +102,7 @@
       "Deaths": 13,
       "Score": 26,
       "Skin": 49,
-      "Rank": 7
+      "Rank": 9
     },
     {
       "Account ID": "3DAA7E5450C066C8",
@@ -91,7 +113,7 @@
       "Deaths": 4,
       "Score": 16,
       "Skin": 21,
-      "Rank": 8
+      "Rank": 10
     }
   ]
 }
