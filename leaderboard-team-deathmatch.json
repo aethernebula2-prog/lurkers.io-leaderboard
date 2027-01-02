@@ -1,8 +1,8 @@
 {
   "game": "Lurkers.io",
   "gamemode": "Team Deathmatch",
-  "updatedAt": "2027-01-02T07:30:09.897650+00:00",
-  "lastUpdated": 1798874466968,
+  "updatedAt": "2027-01-02T14:55:49.374345+00:00",
+  "lastUpdated": 1798901568501,
   "cached": true,
   "players": [
     {
@@ -17,6 +17,17 @@
       "Rank": 1
     },
     {
+      "Account ID": "8ECD45BFBBC8A428",
+      "Player Name": "chaihuuu",
+      "Games Won": 4,
+      "Games Lost": 15,
+      "Kills": 713,
+      "Deaths": 245,
+      "Score": 312,
+      "Skin": 19,
+      "Rank": 2
+    },
+    {
       "Account ID": "A55919F351FC38EB",
       "Player Name": "Bakers",
       "Games Won": 3,
@@ -25,7 +36,7 @@
       "Deaths": 56,
       "Score": 305,
       "Skin": 72,
-      "Rank": 2
+      "Rank": 3
     },
     {
       "Account ID": "42A4EE7168959FF7",
@@ -36,7 +47,7 @@
       "Deaths": 43,
       "Score": 294,
       "Skin": 32,
-      "Rank": 3
+      "Rank": 4
     },
     {
       "Account ID": "5AE726D7DB6E6C20",
@@ -47,17 +58,6 @@
       "Deaths": 34,
       "Score": 293,
       "Skin": 85,
-      "Rank": 4
-    },
-    {
-      "Account ID": "8ECD45BFBBC8A428",
-      "Player Name": "hoosaku",
-      "Games Won": 3,
-      "Games Lost": 13,
-      "Kills": 590,
-      "Deaths": 223,
-      "Score": 283,
-      "Skin": 19,
       "Rank": 5
     },
     {
